@@ -26,7 +26,9 @@ each with an `output` there. A cleaned drawing reaches it as one part:
 the reversed version is made here for the first time, the same way as the one colour, both from the
 redrawn version's cleaned copy when the chosen logo has one (`drawn.md`, "Other versions of it"). Run
 `metamorfiles_check_logo` on each. Declare them in DESIGN.md `logos` with their
-grounds and clear space; the face a logo is set in is listed in `fonts` with `logo: true`.
+grounds and clear space; the face a logo is set in is listed in `fonts` with `logo: true`. Every
+colour the final files paint is one of DESIGN.md's `colors`: one the drawing gave beyond the palette
+joins them, named for its job in the logo.
 
 The brand's mark is the chosen route's own mark (the file marked `mark: true` in the route's files),
 or the mascot the user chose, in its cleaned file, when they asked for the mascot as the brand's icon.

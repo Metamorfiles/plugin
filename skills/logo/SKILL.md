@@ -106,8 +106,8 @@ itself: `references/drawn.md`, "The user's own logo".
 Run `metamorfiles_check_logo` on every route's logo and act on what it reports:
 `references/checks.md`. Before the review, a piece is made again only for a failure Studio measures
 and reports: an opaque result, letters the check says the model redrew, or a trace the result says
-falls short (a colour of the route's palette left out, a colour, shade or gradient the prompt
-didn't ask for, a trace that strays from its drawing); how to make each again is in `references/vector.md`
+falls short (a colour of the drawing left out, an area whose colour drifts, a trace that strays
+from its drawing); how to make each again is in `references/vector.md`
 and `references/checks.md`. Its look is the reviewer's to judge, so a maker draws a piece again only
 for what the check reports. After the review, it changes only as the `review` skill's Run it, step
 4, says.

@@ -27,16 +27,18 @@ read it.
 
 ## The trace's result
 
-The result lists each colour with its share and how much of the drawing the trace keeps, and names
-any colour the drawing has beyond the ones listed. Act on those colours against the route's own
-palette (the brief's and the chosen direction's colours, and any other the prompt asked for), never
-by looking at the drawing:
-- **A colour of that palette the trace left out:** traced again from the drawing, which Studio keeps
-  in `.metamorfiles/traces/` (named as `drawing` in the record `<file>.svg.json`), with it listed or
-  with more `inks`:
+The result lists each colour with its share and how much of the drawing the trace keeps, names any
+colour the drawing has beyond the traced ones, and any area whose colour drifts across it. Act on what
+it reports, never by looking at the drawing:
+- **A colour of the drawing's own** (listed as "its own"): a flat area the drawing gave the design,
+  such as a darker tone that turns a fold or an underside, kept as drawn. Once the piece is the
+  brand's logo or mark, it joins DESIGN.md's colours (`final.md`).
+- **A colour the trace left out** (named beyond the traced ones): traced again from the drawing, which
+  Studio keeps in `.metamorfiles/traces/` (named as `drawing` in the record `<file>.svg.json`), with
+  more `inks`, and listed in `colors` when the prompt named it:
   `metamorfiles_import_image { path: "<the drawing>", folder: "brand/process/logo", trace: { colors: [...], inks: 12 } }`.
-- **Any other colour, a shade of a palette colour, or a gradient the result names:** the model added
-  it where flat colour was meant, so the drawing is made again, the prompt asking for flat colour.
+- **An area whose colour drifts** (a gradient or soft shading): flat colour can't hold it, so the
+  drawing is made again, the prompt asking for flat colour.
 - **A trace the result says strays from its drawing:** drawn again with the fix the result names in
   the prompt, never adjusted by hand.
 
