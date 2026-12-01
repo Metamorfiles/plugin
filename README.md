@@ -23,7 +23,7 @@ Install the Metamorfiles Studio plugin for me from github.com/metamorfiles/plugi
 3. When you're done, tell me to start a new session. If activation didn't run, tell me: "Start a new session and run /metamorfiles:activate, or run it yourself in a terminal: npx metamorfiles@latest activate". In apps other than Claude Code, say "activate Metamorfiles" instead of /metamorfiles:activate.
 ```
 
-Then paste your download key into the page that opens. That's it.
+Then paste your download key into the page that opens, and connect the AI image source Studio draws with (your ChatGPT plan, OpenRouter or a provider key) on the page it goes on to. That's it.
 
 ### Claude Code
 
@@ -86,7 +86,7 @@ Start a new session after installing. Then activate once per computer; every AI 
 - In any app, say "activate Metamorfiles", or just ask for a design.
 - Or run `npx metamorfiles@latest activate` in a terminal.
 
-A page served by Studio on your own computer opens in your browser. Paste the download key from your purchase email and click **Activate**. Studio downloads in about a minute. The key never passes through the chat.
+A page served by Studio on your own computer opens in your browser. Paste the download key from your purchase email and click **Activate**. Studio downloads in about a minute, then the page asks you to connect an image source, or Later. The key never passes through the chat.
 
 ## AI images (optional)
 
