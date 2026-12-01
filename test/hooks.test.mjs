@@ -59,12 +59,13 @@ const previewError = {
   tool_response: blocks({ warnings: ["error: headline overflows its box", "warning: low contrast"] }),
 };
 const previewClean = { ...previewError, tool_response: blocks({ warnings: [] }) };
-const batchClean = {
-  tool_name: "mcp__metamorfiles__metamorfiles_render_batch",
-  tool_response: blocks({ status: "done", checks: { errors: 0, filesWithFindings: 0, first: [] } }),
+const exportClean = {
+  tool_name: "mcp__metamorfiles__metamorfiles_export_page",
+  tool_response: blocks({ status: "done", checks: "All files passed the checks." }),
 };
-const batchError = {
-  ...batchClean,
+const exportRunning = { ...exportClean, tool_name: "mcp__metamorfiles__metamorfiles_export_status", tool_response: blocks({ status: "exporting", done: 2, total: 8 }) };
+const exportError = {
+  ...exportClean,
   tool_response: blocks({
     status: "done",
     checks: { errors: 2, filesWithFindings: 1, first: ["post-1.png: error: label cut", "post-1.png: error: logo clipped"] },
@@ -79,15 +80,16 @@ const expectations = [
     assert.match(out.reason, /headline overflows/);
     assert.equal(out.hookSpecificOutput.hookEventName, "PostToolUse");
   }],
-  [batchError, (out) => {
+  [exportError, (out) => {
     assert.equal(out.decision, "block");
     assert.match(out.reason, /2 check errors across 1 file/);
   }],
-  [batchClean, (out) => {
+  [exportClean, (out) => {
     assert.equal(out.decision, undefined);
     assert.match(out.hookSpecificOutput.additionalContext, /independent review/);
   }],
   [previewClean, null],
+  [exportRunning, null],
   [otherTool, null],
 ];
 
@@ -114,12 +116,32 @@ for (const file of ["hooks/hooks.json", "com.github.copilot/hooks/hooks.json"]) 
       rmSync(home, { recursive: true, force: true });
       const inactive = JSON.parse(run(shell, notice.command, { env: { ...env, METAMORFILES_HOME: home } }));
       assert.match(inactive.systemMessage, /isn't activated/);
+      assert.doesNotMatch(inactive.systemMessage, /\/metamorfiles:/);
       const cli = join(home, "kit", "node_modules", "metamorfiles", "dist");
       mkdirSync(cli, { recursive: true });
       writeFileSync(join(cli, "cli.js"), "");
       assert.equal(run(shell, notice.command, { env: { ...env, METAMORFILES_HOME: home } }), "");
       passed += 2;
     }
+  }
+}
+
+// Claude Code's reviewer call is put in the foreground, whatever the agent asked; nothing else is touched.
+{
+  const [foreground] = JSON.parse(readFileSync(join(plugin, "hooks/hooks.json"), "utf8")).hooks.PreToolUse[0].hooks;
+  const call = (input) => ({ tool_name: "Agent", tool_input: { description: "Review", prompt: "Review pages/launch", ...input } });
+  for (const shell of Object.keys(shells)) {
+    const env = { CLAUDE_PLUGIN_ROOT: root };
+    for (const input of [{ subagent_type: "metamorfiles:design-reviewer" }, { subagent_type: "design-reviewer", run_in_background: true }]) {
+      const out = JSON.parse(run(shell, foreground.command, { env, input: JSON.stringify(call(input)) }));
+      assert.equal(out.hookSpecificOutput.hookEventName, "PreToolUse");
+      assert.equal(out.hookSpecificOutput.updatedInput.run_in_background, false);
+      assert.equal(out.hookSpecificOutput.updatedInput.prompt, "Review pages/launch");
+    }
+    for (const input of [{ subagent_type: "Explore" }, { subagent_type: "metamorfiles:design-reviewer", run_in_background: false }]) {
+      assert.equal(run(shell, foreground.command, { env, input: JSON.stringify(call(input)) }), "");
+    }
+    passed += 4;
   }
 }
 
@@ -137,10 +159,18 @@ for (const shell of Object.keys(shells)) {
   const blocked = JSON.parse(run(shell, cursorHook.command, { env, cwd: plugin, input: JSON.stringify(asCursor(previewError)) }));
   assert.match(blocked.additional_context, /headline overflows/);
   assert.equal(blocked.decision, undefined);
-  const delivered = JSON.parse(run(shell, cursorHook.command, { env, cwd: plugin, input: JSON.stringify(asCursor(batchClean)) }));
+  const delivered = JSON.parse(run(shell, cursorHook.command, { env, cwd: plugin, input: JSON.stringify(asCursor(exportClean)) }));
   assert.match(delivered.additional_context, /independent review/);
   assert.equal(run(shell, cursorHook.command, { env, cwd: plugin, input: JSON.stringify(asCursor(previewClean)) }), "");
   passed += 3;
+
+  // The same activation notice, as context for Cursor's agent, since Cursor can't show a hook's message.
+  const [cursorNotice] = cursor.hooks.sessionStart;
+  const home = join(scratch, "cursor-home");
+  rmSync(home, { recursive: true, force: true });
+  const inactive = JSON.parse(run(shell, cursorNotice.command, { env: { ...env, METAMORFILES_HOME: home }, cwd: plugin }));
+  assert.match(inactive.additional_context, /isn't activated/);
+  passed++;
 }
 
 rmSync(scratch, { recursive: true, force: true });

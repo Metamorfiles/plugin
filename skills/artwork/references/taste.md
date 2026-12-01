@@ -1,0 +1,17 @@
+# Artwork taste
+
+What strong print and packaging artwork looks like. It describes; the brief, the direction and the
+category decide what the piece is.
+
+## Strong
+
+- **A picture that owns the face:** an illustration, a pattern or a scene drawn for this object,
+  wrapping it edge to edge.
+- **The brand's own hand:** the same line, fills, palette and character as the rest of the imagery,
+  so the pack and the posters are plainly one brand.
+- **One hero, read from a distance:** the brand or the product name leads, everything else is
+  clearly smaller.
+- **Type that belongs to the picture:** set where the picture left room, in the brand's faces, at
+  sizes a shopper reads.
+- **A system across a range:** flavours or variants as the same layout with a changed colour and
+  picture, so the shelf reads as a family.

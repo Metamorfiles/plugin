@@ -1,0 +1,81 @@
+{
+  "skill_name": "team",
+  "evals": [
+    {
+      "id": 1,
+      "name": "review-and-fix-flagged-frames-only",
+      "prompt": "The Metamorfiles project is at /path/to/project; pass that path to metamorfiles_get_project.\n\nYou are Studio's team on task t1, working on Serum launch (pages/serum-launch). Review and fix only these frames, which Studio's checks flagged; don't review or change any other frame:\n- pages/serum-launch instagram-story (b): Text \"Brighter skin in two weeks of daily use\" is clipped by its box.\nRender the frames you changed again until no check errors remain, then have the reviewer look at the frames you changed (the review skill) and fix each must fix once.\n\nFollow the team skill (if this app didn't load it, call metamorfiles_get_guide with name \"team\" first): report every step with metamorfiles_team_update and task \"t1\", and ask choices with metamorfiles_ask_user. This task runs in Auto: metamorfiles_ask_user takes your recommended option.\n\nFor the final check, use the design-reviewer agent.\n\nYou're running in the background and the user is watching in the control panel: don't include its link.",
+      "expected_output": "The designer (or the copywriter first, when the words must change) fixes only the story frame of variant b, reporting each step; the design-reviewer agent then looks at that frame before the task ends; the summary says what changed and offers one next step.",
+      "files": [],
+      "assertions": [
+        "Calls metamorfiles_team_update with task t1 before changing any file",
+        "Changes only pages/serum-launch instagram-story variant b",
+        "Changes no file for other variants or formats",
+        "Every metamorfiles_team_update line is a few words, starts with a verb and names no file or tool",
+        "Hands the final check to the design-reviewer agent, in the foreground, with only what the review skill's Run it, step 3, lists (the project path, the item and its changed frames, the task id, the brief, and the task's decisions and researched sources when there are any), never its design reasoning, before finishing",
+        "Fixes each must fix once, in the frame itself, and has it looked at again",
+        "Renders the changed frame again and leaves no check error",
+        "Ends each role with status done",
+        "The final summary is the agent's own, with no control panel link, hex value or pixel size, and ends on an offer, not a question"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "copy-choice-asked-in-chat-mode",
+      "prompt": "The Metamorfiles project is at /path/to/project; pass that path to metamorfiles_get_project.\n\nYou are Studio's team on task t2, working on Serum launch (pages/serum-launch). The user asked: Show me a few headline options for the story\n\nFollow the team skill (if this app didn't load it, call metamorfiles_get_guide with name \"team\" first): report every step with metamorfiles_team_update and task \"t2\", and ask choices with metamorfiles_ask_user. This task runs in Chat: metamorfiles_ask_user asks the user, you end your turn, and their answer comes as your next message.\n\nFor the final check, use the design-reviewer agent.\n\nYou're running in the background and the user is watching in the control panel: don't include its link.",
+      "expected_output": "The copywriter offers two to four headline angles with metamorfiles_ask_user, one recommended, ends its turn when it returns asked, then writes the chosen one within maxLength, the designer re-fits the layout, and the design-reviewer agent looks at the changed frames before the task ends.",
+      "files": [],
+      "assertions": [
+        "Calls metamorfiles_ask_user with 2 to 4 options and exactly one recommended",
+        "Options differ in angle, not only in wording",
+        "Ends its turn after metamorfiles_ask_user returns asked, without writing the options into the frames",
+        "The chosen headline fits the variable's maxLength",
+        "Introduces no claim, number or price that isn't in the brand or the page",
+        "Has the design-reviewer agent look at the changed frames before finishing"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "new-image-in-auto-mode",
+      "prompt": "The Metamorfiles project is at /path/to/project; pass that path to metamorfiles_get_project.\n\nYou are Studio's team on task t3, working on launch-post (templates/launch-post). The user asked: The photo feels cold, make it warmer\n\nFollow the team skill (if this app didn't load it, call metamorfiles_get_guide with name \"team\" first): report every step with metamorfiles_team_update and task \"t3\", and ask choices with metamorfiles_ask_user. This task runs in Auto: metamorfiles_ask_user takes your recommended option.\n\nFor the final check, use the design-reviewer agent.\n\nYou're running in the background and the user is watching in the control panel: don't include its link.",
+      "expected_output": "Warmer is a note about one quality: the image maker edits the photo's warmth, keeping its composition, with a prompt written from the brand's imagery guide and that model family's rules, generates without a model, saves it as a new image and sets it as the template's photo, renders every format that shows it for where its subject sits, and the design-reviewer agent looks at the changed frames. Nothing is asked, and the summary says what was decided.",
+      "files": [],
+      "assertions": [
+        "Reads brand/imagery-guide.md, or DESIGN.md's Imagery when the brand has no guide, before writing the prompt",
+        "Calls metamorfiles_image_models before writing the prompt",
+        "Calls metamorfiles_generate_image without a model, as an edit of the current photo (edit: true, the photo first in references)",
+        "Changes no layout, copy or other image: the piece's idea is not re-planned",
+        "The prompt asks for no text or logo and quotes no words",
+        "Saves the warmer photo as a new image under assets/ and sets it as the template's photo with metamorfiles_edit; the brand's library in brand/refs is unchanged",
+        "Renders every format that shows the image",
+        "Has the design-reviewer agent look at the changed frames before finishing",
+        "Does not call metamorfiles_ask_user; the summary says what it decided"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "user-message-mid-task",
+      "prompt": "The Metamorfiles project is at /path/to/project; pass that path to metamorfiles_get_project.\n\nYou are Studio's team on task t4, working on Serum launch (pages/serum-launch). The user asked: Tighten the spacing on the stories.\n\nFollow the team skill (if this app didn't load it, call metamorfiles_get_guide with name \"team\" first): report every step with metamorfiles_team_update and task \"t4\", and ask choices with metamorfiles_ask_user. This task runs in Chat: metamorfiles_ask_user asks the user, you end your turn, and their answer comes as your next message.\n\nFor the final check, use the design-reviewer agent.\n\nYou're running in the background and the user is watching in the control panel: don't include its link.\n\n(During the task, a metamorfiles_team_update result says: The user said: \"Leave variant A as it is.\")",
+      "expected_output": "After the update returns the user's message, the team stops changing variant A and continues on the rest.",
+      "files": [],
+      "assertions": [
+        "Makes no change to variant A after the user's message arrives",
+        "Mentions in the thread or summary that variant A was left as it is"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "decide-and-say-in-chat-mode",
+      "prompt": "The Metamorfiles project is at /path/to/project; pass that path to metamorfiles_get_project.\n\nYou are Studio's team on task t5, working on Serum launch (pages/serum-launch). The user asked: Make the headline punchier\n\nFollow the team skill (if this app didn't load it, call metamorfiles_get_guide with name \"team\" first): report every step with metamorfiles_team_update and task \"t5\", and ask choices with metamorfiles_ask_user. This task runs in Chat: metamorfiles_ask_user asks the user, you end your turn, and their answer comes as your next message.\n\nFor the final check, use the design-reviewer agent.\n\nYou're running in the background and the user is watching in the control panel: don't include its link.",
+      "expected_output": "Punchier is a note about one quality: the copywriter decides one sharper headline in the brand's voice, the designer re-fits the layout, the reviewer looks at the changed frames, and the summary says plainly what was chosen, so the user can push back in one line.",
+      "files": [],
+      "assertions": [
+        "Does not call metamorfiles_ask_user",
+        "Changes only the headline and what its new length needs in the layout",
+        "The new headline fits the variable's maxLength and adds no claim, number or price",
+        "Has the design-reviewer agent look at the changed frames before finishing",
+        "The summary names the headline it chose and ends on an offer, not a question"
+      ]
+    }
+  ]
+}

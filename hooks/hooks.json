@@ -13,11 +13,23 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "metamorfiles_render_(preview|batch)$",
+        "matcher": "metamorfiles_(render_preview|export_page|export_status)$",
         "hooks": [
           {
             "type": "command",
             "command": "node -e \"import(require('url').pathToFileURL(require('path').join(process.env.CLAUDE_PLUGIN_ROOT||process.env.PLUGIN_ROOT||process.env.GROK_PLUGIN_ROOT||'.','hooks','after-render.mjs')).href)\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^Agent$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('url').pathToFileURL(require('path').join(process.env.CLAUDE_PLUGIN_ROOT||process.env.PLUGIN_ROOT||process.env.GROK_PLUGIN_ROOT||'.','hooks','review-foreground.mjs')).href)\"",
             "timeout": 10
           }
         ]
