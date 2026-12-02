@@ -18,15 +18,11 @@ Read `brand/imagery-guide.md` before any prompt: it's what every image of this b
 when the brand was made. Its sections:
 - **Style:** one paragraph describing the look: the medium, the light, the grade and the materials,
   each colour's hex as the ground or material it is. Pasted whole into every prompt, so it holds
-  only how a picture looks; what each picture shows, its props and which of them carries an accent,
-  is its own Scene, by the Colour roles.
+  only how a picture looks; what each picture shows, and which colour paints what in it, is its own
+  Scene.
 - **Character** (a brand with a character): who it is, the one thing that makes it itself, how its
   face is made, its palette and its look, in two or three lines, and that nothing about it changes. Pasted whole into
   every prompt that shows the character, with its character sheet first in the references.
-- **Colour roles:** what each colour paints in a scene, each tied to what it paints. An accent is a
-  role for objects and light (a lamp, a prop the scene has, a spark), tied to what it paints rather
-  than to the character or a count per image: a quota competes with everything else in the scene, and
-  the model paints the accent wherever it can.
 - **Writing a scene:** one or two of the brand's scenes, written as "The prompt" below says.
 
 A brand without the guide (translated from an existing one) takes its look from DESIGN.md's Imagery
@@ -93,8 +89,7 @@ labelled lines, in this order, each holding only its own:
    it (`design.md`, "The composition"):
    - **What happens:** who or what, doing what, where, each called by its name every time. A person
      or an animal in one line: who (age, gender, clothing), the action, where they look and what
-     they hold or touch; how people are shown (posed or caught in the moment) is the brand's imagery
-     guide's. Which hand, arm or leg does what is the model's, unless the task decides it. With the
+     they hold or touch. Which hand, arm or leg does what is the model's, unless the task decides it. With the
      character: what it does and feels, in one line, then its Character lines pasted whole. Where
      one thing joins another (a cable and its port, a lid and its jar, a strap and its bag), say
      where it joins, as a real one of that kind has it, in plain words rather than a real product's
@@ -128,7 +123,8 @@ Then the craft, for every model, and that model family's file for what differs (
 | `flux` | [images-flux.md](images-flux.md) |
 | anything else | [images-other.md](images-other.md) |
 
-- **Concrete words.** Materials, colours as hex tied to what they paint, shapes: the model knows
+- **Concrete words.** Materials, colours as hex tied to what they paint in this picture (DESIGN.md's
+  palette, by its roles: the primary where the picture leads, the others in their parts), shapes: the model knows
   #c9785b, not the kit's name "Clay", and praise ("beautiful", "premium") gives it nothing to draw. Keep the scene to what the picture needs; the guide's blocks go
   in as they are.
 - **Ask for what should be there.** Say "an empty street": most models read a bare "no people" as a
