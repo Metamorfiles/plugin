@@ -15,9 +15,8 @@ chosen, designed and made: the `mockup` skill.
 
 ## Make them
 
-In `brand/mockups/`, as the `mockup` skill says. Once the first is saved, list the
-folder in DESIGN.md `assets` as `{ folder: mockups, kind: in-use, title: In use }`, a find and replace
-in the front matter, so no section is written again. Each is reviewed as it's made (the `review`
-skill). They are one board, like the logos and
+In `brand/mockups/`, as the `mockup` skill says; the board shows each as it's saved, and Studio
+lists the folder in DESIGN.md when you hand the brand over. Each is reviewed as it's made (the
+`review` skill). They are one board, like the logos and
 the images, and nothing is asked: say which three you made in one `say`. The user can redo one from
 its board, or pick one of its earlier takes back.

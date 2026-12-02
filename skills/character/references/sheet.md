@@ -64,6 +64,7 @@ The reviewer looks at it before anything is built on it (the `review` skill).
   The board shows it under the logos, with Edit.
 - **In the kit:** brought into the character's folder,
   `metamorfiles_import_image { path: "<the sheet>", name: "00-sheet", folder: "brand/<the character's folder>" }`,
-  and listed first in that folder's `anchors`, so it heads the character's frame on the brand board.
+  and first in that folder's `anchors`, so it heads the character's frame on the brand board (Studio
+  lists a new brand's mascot itself; any other's as `references/poses.md` says, "Files").
 - **Using it:** every image of the character passes the sheet as image 1, and the pose and the
   expression come from the scene's prompt alone (`references/images.md` of the `studio` skill).

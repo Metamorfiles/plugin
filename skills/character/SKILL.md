@@ -124,8 +124,9 @@ the start, so the board shows it and the `library` review sees it:
 1. Its look (step 2) comes from `brand/imagery-guide.md`. Draw the three designs (step 3) into the
    character's folder, each with the brand's logo file as image 1, as "In a new brand" says:
    `metamorfiles_generate_image { prompt, references: ["brand/logos/logo.svg"], width: 1024, height: 1024, folder: "brand/<name>", name: "<design's title>", trace: { colors: [...] }, wait: false }`.
-2. List the folder in DESIGN.md `assets` (`kind: character`, its Character lines as `note`). The
-   three then show on its frame and wait in the `library` queue, `metamorfiles_review_queue { for: "library" }`
+2. List the folder in the guide, its Character lines as its `note`:
+   `metamorfiles_change_guide { changes: [{ do: "set", key: "assets.<name>", value: { kind: "character", title: "<Name>", note: "<its Character lines>" } }] }`.
+   The three then show on its frame and wait in the `library` queue, `metamorfiles_review_queue { for: "library" }`
    (the `review` skill).
 3. Once they pass, the user chooses:
    `metamorfiles_ask_user { task, role: "designer", question: "Which one is <name>?", options: [{ label: "<title>", recommended: true }, { label: "<title>" }, { label: "<title>" }] }`.
@@ -150,7 +151,9 @@ sticker) is made from the sheet too: `references/poses.md`.
 
 - **In a logo**: composed with the name set in type (`references/lockups.md` of the `logo` skill).
 - **In the imagery**: its folder listed in DESIGN.md `assets` with `kind: character`, the sheet first
-  in its `anchors` and the chosen drawing second, so the brand board shows the sheet first.
+  in its `anchors` and the chosen drawing second, so the brand board shows the sheet first. A new
+  brand's mascot is listed by Studio from its sheet; its `note` is the team's
+  (`assets.<folder>.note`, `references/design-md.md` of the `brand` skill).
 
 ## References
 

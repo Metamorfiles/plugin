@@ -21,6 +21,12 @@ Voice and Messaging as you write them.
 
 ## Each section
 
+Write each section from the guide as it stands, one section per change
+(`metamorfiles_change_guide`, `references/design-md.md` of the `brand` skill): its colours, faces,
+logo versions and folders are already in its tokens, in the result of every change and in
+`metamorfiles_get_project`. A section says what those values hold, so every sentence stays true of
+the kit.
+
 **Overview.** What the brand is, then how it looks and feels in one concrete reference, then one
 paragraph for whoever uses it: what the logo and the look have to do, and what they leave out of
 the category's usual look.
@@ -49,11 +55,12 @@ The files are in `logos`; the section names the versions, never their paths.
 > - Clear space equal to the height of the sun on every side. Never recolour it, redraw it or
 >   separate the sun from the word.
 
-**Imagery.** The kind of image, the picture every other one follows (what's in it, its light, its
-palette), and what never appears.
+**Imagery.** The look every picture of the brand shares: its medium, its light, its palette and its
+mood. What a picture shows is its own, chosen for the piece it's made for, so the section describes
+how the pictures look and feel, never what they contain.
 
-> Photographs, never illustrations: one product on warm stone, low morning sun from the side, long
-> soft shadows. Always a muted warm palette, plain labels, no text, no people.
+> Photographs in low morning light from the side, with long soft shadows and the muted warm palette
+> of stone, linen and amber glass. Calm and unstaged, as if caught a moment before anyone arrived.
 
 **Voice.** A chart: [voice-chart.md](voice-chart.md).
 

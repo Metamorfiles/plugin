@@ -74,13 +74,13 @@ which thing carries the accent are each scene's own.
    never the seed it replaces. Say what to keep ("the same composition")
    and what to change ("fewer, bolder lines").
 3. The seeds the user keeps are the **anchors**: the kit brings each into the library folder
-   (`SKILL.md`, Kit) and DESIGN.md lists the file names that returned. The library below is grown
+   (`SKILL.md`, Kit), and Studio lists them in DESIGN.md as the library's anchors. The library below is grown
    from two or three of them (`references: ["brand/refs/<anchor>", ...]`); which images are
    references, then and after the kit: `images.md` of the `studio` skill, "The prompt".
 
 ## The library
 
-Grow six to ten images from the anchors into `brand/refs/`, the library folder DESIGN.md lists, each with the same
+Grow six to ten images from the anchors into `brand/refs/`, the library folder, each with the same
 style block:
 `metamorfiles_generate_image { prompt, width, height, references: ["brand/refs/<anchor>", ...], folder: "brand/refs" }`.
 A drawing on a flat paper field also passes `ground: "{colors.background}"`, so it sits on the
