@@ -126,7 +126,8 @@ drawing of lines with coloured fills becomes line art in one colour: its line co
 every fill cut out (`metamorfiles_make_logo_variant`, each fill's colour to `"knockout"`), so the
 ground shows through the drawing and keeps its details, which one colour on every paint would fill
 into a silhouette. A drawing of solid shapes becomes one solid shape with its inner details
-cut out.
+cut out. A part's depth (a shadow, an offset) needs a second colour, so one ink has none: Studio
+composes a logo it set again without its depth, and every part keeps its outline and its place.
 
 Save every file under `brand/process/logo/`, its name starting with its route's id and a hyphen:
 `folder: "brand/process/logo"` and `name: "shelf-drawn"` for an image, an `output` such as
