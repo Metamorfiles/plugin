@@ -35,14 +35,13 @@ One paragraph, written once and pasted unchanged after every scene, so every ima
 same hand. Describe the look the way an art director briefs an illustrator, in what it is ("flat
 cut-paper shapes in a few colours, little or no shading"; `images.md` of the `studio` skill,
 "The prompt"). The reviewer reads it the same way, as a look to recognise. It holds only how a
-picture looks, since every line of it lands in every prompt: what a picture shows, its props and
-which thing carries the accent are each scene's own.
+picture looks, since every line of it lands in every prompt: what a picture shows, and which colour
+paints what in it, are each scene's own.
 - **For illustration:** the line as a look (heavy and even, thin and wavering, like a felt pen), its
   ends and how loose it is; the fills (flat, plus a material colour such as wood when the drawings
-  need one); how much light and texture there is; how people are drawn; and a calm ground in the
-  brand's paper colour.
-- **Colours and the accent** as `images.md` of the `studio` skill says ("The prompt", Concrete
-  words; "The brand's image contract", Colour roles).
+  need one); how much light and texture there is; and a calm ground in the brand's paper colour.
+- **Colours** as the look's own treatment of the palette, as `images.md` of the `studio` skill
+  says ("The brand's image contract", Style).
 - **For photography:** "real photograph", then the light (hard morning sun, on-camera flash), the
   depth of field, the grade and grain, the texture of real materials. How close the camera stands,
   from where and on which lens is each scene's shot, so it stays out of the block.
@@ -102,6 +101,4 @@ skill, "The prompt").
   (`images.md` of the `studio` skill). Write it with these sections, in this order:
   - **Style:** the style block, word for word as the seeds used it.
   - **Character** (a character brand): its Character lines, word for word.
-  - **Colour roles:** each colour's hex and what it paints in a scene, as `images.md` of the
-    `studio` skill says.
   - **Writing a scene:** one or two of the seeds' Scene lines, as they were sent.
