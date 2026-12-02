@@ -1,19 +1,44 @@
 # Writing DESIGN.md
 
-The tokens, the prose and the template of `brand/DESIGN.md`, and the CSS variables Studio makes
-from it. Read it before you write DESIGN.md.
+How `brand/DESIGN.md` changes, its tokens, its prose and its template, and the CSS variables Studio
+makes from it. Read it before you change DESIGN.md.
 
 ## Contents
+- Changing it
 - Tokens
 - Prose
 - DESIGN.md template
 - CSS variables
 
+## Changing it
+
+The guide changes only through `metamorfiles_change_guide`, so every value lands where it belongs
+and the file never holds an error: each change sets or removes one token, or writes one section's
+words, and Studio applies a call's changes in order, all or none, checking the whole guide before
+it writes anything. A colour is set as a reference to one the guide already has
+(`{colors.paper}`), which Studio writes as its value, so no value is typed twice; a colour new to
+the guide is set as its hex.
+
+`metamorfiles_change_guide { changes: [{ do: "set", key: "colors.on-primary", value: "{colors.ink}" }, { do: "set", key: "typography.display", value: { fontFamily: "Fraunces", fontSize: "64px", fontWeight: 400, lineHeight: 1.02, letterSpacing: "-0.015em" } }, { do: "set", key: "rounded", value: { lg: "18px", full: "9999px" } }, { do: "section", name: "Overview", text: "Lumen makes calm, specific skincare for a two-minute morning." }] }`
+
+A section is sent whole, without its heading, and takes its place in the file's order; empty text
+removes it. The result is the guide as written, its check and, in a new brand, what it still needs.
+
+**In a new brand, Studio writes what the steps decided** and keeps it so: `name`, the chosen
+direction's palette under its colours' names, `fonts` (the direction's faces and the chosen logo's,
+`logo: true`), `logos` (each final file in `brand/logos/` under its version's name, on the ground
+its logo tool was given, the mark marked) and `assets` (the library from the seeds kept, the
+mascot's folder from its sheet). Its first colour stands as `primary` until you set the roles. A
+change to any of these is refused with what changes it: the step, or the logo tool. The team sets
+everything else: the roles and any colour the palette lacks, `typography`, `rounded`, `spacing`,
+`components`, a mark's `profile` and `icon` (`logos.mark.profile`), a folder's `title` and `note`
+(`assets.refs.title`), `description`, and every section.
+
 ## Tokens
 
 - **`colors`**, hex, in two layers:
   - the source's own names for its palette (`paper`, `ink`, `clay`);
-  - the role keys every design.md tool expects: `primary`/`on-primary` (the main brand and action color, as in Material 3, shadcn and Stitch), `secondary`/`on-secondary`, `tertiary`, `background`/`on-background`, `surface`/`on-surface`, `outline` and `error`. A role repeats its brand color's value.
+  - the role keys every design.md tool expects: `primary`/`on-primary` (the main brand and action color, as in Material 3, shadcn and Stitch), `secondary`/`on-secondary`, `tertiary`, `background`/`on-background`, `surface`/`on-surface`, `outline` and `error`. A role is set as a reference to its brand color (`{colors.ink}`), and Studio writes that color's value.
   - Text colors are `on-<surface>` (Material's naming), never `<surface>-foreground`. From shadcn, map by the source's own meaning: `--background` → `background`, `--foreground` → `on-background`, `--card` → `surface`, `--card-foreground` → `on-surface`, `--primary-foreground` → `on-primary`, `--muted-foreground` → `on-muted`, `--border` → `outline`, `--destructive` → `error`.
   - A dark theme the brand defines (a `.dark` block) becomes a group with the same names: `colors.dark.paper`, `colors.dark.primary`.
   - Numeric scales stay scales (`blue-50` … `blue-900`).

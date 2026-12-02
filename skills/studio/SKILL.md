@@ -51,7 +51,7 @@ Files come in unchanged, each kind with its one tool, and never by a shell comma
 | The brand's own imagery, while the brand is brought in | `metamorfiles_import_image { path: "<absolute path>", folder: "brand/refs" }`: `brand/refs` is the brand's library |
 | An official logo | into `brand/sources/yours` first when it is outside the project, `metamorfiles_write_file { path: "brand/sources/yours/logo.svg", from: "<absolute path>" }`, then `metamorfiles_import_image { path: "brand/sources/yours/logo.svg", name: "logo", folder: "brand/logos" }`: `brand/logos` takes only the user's own files from `brand/sources/` |
 | A Google Fonts family | `metamorfiles_add_font { family: "Fraunces" }`, into `brand/fonts/` |
-| A font file the user has | `metamorfiles_write_file { path: "brand/sources/yours/Brand-Regular.otf", from: "<absolute path>" }`; DESIGN.md's `fonts` lists it by that path |
+| A font file the user has | `metamorfiles_write_file { path: "brand/sources/yours/Brand-Regular.otf", from: "<absolute path>" }`; the guide's `fonts` lists it by that path (`metamorfiles_change_guide`) |
 | A logo component, which Studio's logo tools read inside the project | `metamorfiles_write_file { path: "brand/sources/yours/logo.tsx", from: "<absolute path>" }` |
 | A guidelines PDF or a theme's CSS | read where it is |
 

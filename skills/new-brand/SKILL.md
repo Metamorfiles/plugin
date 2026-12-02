@@ -29,7 +29,7 @@ Copy it into your notes and tick each step as you go:
 - [ ] 1. Direction: the brief's research, its three paths recorded, references collected for each, directions written, asked, chosen
 - [ ] 2. Logo: three routes with the `logo` skill, reviewed, asked, chosen; then its step 8: the mascot when the brand has one (`step: "character"`), reviewed
 - [ ] 3. Imagery: mode, style block, four seeds, reviewed, asked, anchors kept
-- [ ] Kit: final logos and the imagery guide; the library started; DESIGN.md (its prose by the copywriter) while it's drawn
+- [ ] Kit: final logos and the imagery guide; the library started; the guide finished (its sections by the copywriter) while it's drawn
 - [ ] Guideline: DESIGN.md and its logo files reviewed, before any mockup
 - [ ] Mockups: three shots (the `mockup` skill), each reviewed as it's made; the library reviewed once it's in
 - [ ] Handover: nothing waiting, then finished: true with the summary
@@ -246,9 +246,10 @@ its frame shows each file as it arrives, so the user watches the step come toget
 3. **Imagery** (`references/imagery.md`). The mode the brand needs, the style block, and four seeds
    made together, one per option, saved in `brand/process/imagery/`. The seeds the user keeps are the
    anchors. Start the seeds once the logo, and its mascot when the brand has one, are chosen.
-4. **Kit.** The library takes longest, so it is started first and DESIGN.md is written while it is
-   drawn; the mockups follow DESIGN.md, since what each object says comes from its Voice. In this
-   order:
+4. **Kit.** Studio has written the guide's values into `brand/DESIGN.md` as each step was chosen: the
+   palette and faces, then the logo's face and files, the library and the mascot's folder. The library
+   takes longest, so it is started first and the guide is finished while it is drawn; the mockups
+   follow the guide, since what each object says comes from its Voice. In this order:
    1. **What the images need.** The final logos in `brand/logos/` (step 8 of the `logo` skill). Each
       kept seed brought into the library:
       `metamorfiles_import_image { path: "<seed>", name: "serum-close-up", folder: "brand/refs" }`.
@@ -256,18 +257,17 @@ its frame shows each file as it arrives, so the user watches the step come toget
       step settled (`references/imagery.md`, "In the kit").
    2. **The library, started.** Grown from the anchors into `brand/refs/` (`references/imagery.md`),
       never asked: each image started with `wait: false`, collected as it arrives.
-   3. **DESIGN.md, while it is drawn.** The words are the copywriter's, always: report as
-      `copywriter` while you write DESIGN.md's prose, in the file's order (Overview, Colors, Typography,
-      Logo, Imagery, Voice and Messaging) with the `copywriting` skill, from the brief's facts and the chosen steps,
-      then hand back to the designer. The chosen direction, logo and imagery become `brand/DESIGN.md`
-      as the `brand` skill describes, every face with its role (the logo's own face listed with `logo: true`).
-      Its Imagery names the anchors, which exist already; it describes no image still being drawn.
-      List the library with the file names the import returned as its anchors:
-      `{ folder: refs, kind: imagery, title: Imagery, anchors: [...] }`, a character's folder as
-      `references/sheet.md` of the `character` skill says; its frame shows each image as it arrives.
-   4. **The guideline reviewed,** once DESIGN.md lists the final logo files (every cleaner has
-      replied): the `guideline` queue, each must fix made by the role that wrote it. The mockups are
-      made from what passes, so Studio makes none before.
+   3. **The guide, while the library is drawn,** with `metamorfiles_change_guide`
+      (`references/design-md.md` of the `brand` skill, "Changing it"). As `designer`, set what the
+      steps left open: the colours' roles by the palette's names, the type roles for the faces,
+      `rounded`, `spacing` and the components the brand's pieces use. Then report as `copywriter` and
+      write each section with the `copywriting` skill, one change per section, in the file's order
+      (Overview, Colors, Typography, Logo, Imagery, Voice and Messaging), from the brief's facts and
+      the values the guide holds, and hand back to the designer. Its Imagery describes the look of the
+      anchors, which exist already.
+   4. **The guideline reviewed,** once the guide has every part (the result's `needs` is empty, every
+      cleaner has replied): the `guideline` queue, each must fix made by the role that wrote it. The
+      mockups are made from what passes, so Studio makes none before.
    5. **The mockups,** from the passed guideline and the brief (`references/mockups.md`), on their
       own board, never asked: each started with `wait: false`, collected as it arrives, and reviewed
       as it's made.
