@@ -35,25 +35,22 @@ the category's usual look.
 > early light: warm stone, linen, amber glass, and nothing on it that doesn't need to be there.
 
 **Colors.** A line on the palette as a whole, where its colours come from and the one the brand is
-known by, then one line per colour: its name in bold and its token first, then what it is and which
-text reads on it. Give each colour a line, or its own clause when two share one.
+known by, then one line per colour: its name in bold and its token first, then what it is. Give
+each colour a line, or its own clause when two share one.
 
-> - **Clay** {colors.clay} is the amber of the bottles, the colour people know Lumen by. Ink reads
->   on it; on paper it is too light to be text.
+> - **Clay** {colors.clay} is the amber of the bottles, the colour people know Lumen by.
 
-**Typography.** Each face, what it is and the roles it sets, in a sentence or two; each piece sets
-its own sizes and case.
+**Typography.** Each face and what it is, in a sentence or two; each piece sets its own sizes and
+case.
 
 > **Fraunces**, a warm old-style serif, is Lumen when it speaks large. **Inter**, plain and even,
 > sets everything read closely.
 
-**Logo.** Each version by its name and the ground it's for, the clear space, and what never changes.
-The files are in `logos`; the section names the versions, never their paths.
+**Logo.** What the logo is, its clear space, and what never changes. Its versions and their grounds
+are in `logos`, which the guideline pages show.
 
-> - **The primary logo:** the rising sun and the Lumen wordmark in ink, on paper or sand.
-> - **The dark logo:** the same lockup in paper, on the night range's dark grounds.
-> - Clear space equal to the height of the sun on every side. Never recolour it, redraw it or
->   separate the sun from the word.
+> The rising sun over the Lumen wordmark, the morning the brand is made for. Clear space equal to the
+> height of the sun on every side. Never recolour it, redraw it or separate the sun from the word.
 
 **Imagery.** The look every picture of the brand shares: its medium, its light, its palette and its
 mood. What a picture shows is its own, chosen for the piece it's made for, so the section describes

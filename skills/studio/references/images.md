@@ -108,6 +108,7 @@ labelled lines, in this order, each holding only its own:
    Read it back as the photographer would: every phrase sets up the same single shot. The model
    draws each phrase it is given, so two shots described at once come out as both.
 4. **Style:** the style block (the guide's Style), pasted whole: how every picture of the brand looks.
+   A new brand's sample and library images get it from Studio, so their prompts leave it out.
 5. **Constraints,** plain and early enough to survive a host that rewrites prompts: "exactly one
    <the character>", "nothing about <the character> changes: its colours, its one feature, its proportions", "no text
    or lettering", and anything the scene must not add.

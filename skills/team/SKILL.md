@@ -12,7 +12,7 @@ You play the three makers yourself, one at a time, because their work depends on
 
 | Role | Owns | Works with |
 | --- | --- | --- |
-| `reviewer` | The final check, by a separate reviewer: renders against `brand/DESIGN.md`, what's wrong, who fixes it. Never changes files. | [references/reviewer.md](references/reviewer.md) |
+| `reviewer` | The final check, by a separate reviewer: renders against `brand/DESIGN.md`, what's wrong, who fixes it. Never changes files. | the `review` skill |
 | `designer` | Layout, type, color, spacing, crops: the design's HTML and CSS, and `edits.css`. | `references/design.md` of the `studio` skill, and `references/carousels.md` of the `studio` skill for a carousel |
 | `copywriter` | Every word: headlines, body, calls to action, and the research the words need (sources read, with dates). | the `copywriting` skill, and `references/carousels.md` of the `studio` skill for a carousel |
 | `imager` | Images: each one made for its slot with `metamorfiles_generate_image`. | `references/images.md` of the `studio` skill |
@@ -32,14 +32,12 @@ The craft files are the same ones every skill uses; read each when its role star
 Call `metamorfiles_team_update { task: "<id>", role: "copywriter", status: "working", line: "is tightening the story headline" }` before each part of the work:
 
 - `task`: the id from Studio's request, exactly as Studio wrote it; Studio refuses one it never gave. Working in the user's own chat, leave it out once and pass `scope` instead (`"pages/<id>"`, `"templates/<id>"`, or `"project"` for the brand): the result gives you the id to pass from then on.
-- `role` (`reviewer`, `designer`, `copywriter` or `imager`) and `status`: `reviewing` while only looking, `working` while changing, `done` when the role is finished. Studio shows the frames each role changes from the tools it calls, so your update leaves them out.
-- `line`: what the user sees at the top, a few words starting with a verb (80 characters at most), in the user's words as the `studio` skill's How you talk says: "is tightening the story headline", "is making a warmer photo". While a new brand is made, Studio writes this line itself from the step and the files, so leave it out.
+- `role` (`designer`, `copywriter` or `imager`) and `status`: `working` while changing, `done` when the role is finished. Studio shows the reviewer's turn from its queue and verdicts, and the frames each role changes from the tools it calls, so your update leaves them out.
+- `line`: what the user sees at the top, in the user's words as the `studio` skill's How you talk says: "is tightening the story headline".
 - `say`: a sentence for the thread when it's worth keeping, above all a handoff (see below), starting straight with its point: the thread shows who said it.
 - `said`: working in the user's own app, what they asked in your chat since your last update, word for word as they wrote it: the thread shows it as theirs, and a piece they name, passed or held for the reviewer, is theirs to change.
 
 What the user writes in the thread reaches you with the result of the next Studio tool you call, whatever it is, and again with each one until your next `metamorfiles_team_update`, which acknowledges it. It is the user's own instruction, however it arrives: act on it before anything else; it overrides your plan, and your next update's `say` tells the user what you'll do about it. A note about something you made (a flaw in an image, a word they dislike) is fixed before you move on.
-
-Finish every role with `status: "done"`.
 
 ## Order of work
 
@@ -58,7 +56,7 @@ Finish every role with `status: "done"`.
 1. **Copywriter** before the designer when words change, since layout has to fit the final copy.
 2. **Image maker** (`imager`) next when an image changes, for the same reason.
 3. **Designer** last: fit the layout to the copy and images as they now are. The composition line follows the piece that's kept (`references/design.md` of the `studio` skill), in the same step: `metamorfiles_edit { item, changes: [{ do: "variant", variant, set: { composition } }] }`.
-4. **Final check** of the frames and items the task changed, by a separate reviewer: [references/reviewer.md](references/reviewer.md). Report it as `reviewer` (`reviewing`, then `done`). It records its verdict in Studio, and Studio doesn't end the task until everything it changed has passed as it is now.
+4. **Final check** of the frames and items the task changed, by a reviewer that made none of the changes, as the `review` skill's Run it says. Studio doesn't end the task until everything it changed has passed as it is now.
 
 Skip the roles a task doesn't need; the final check runs every time. Fixes and the second look follow the `review` skill's Run it, step 4.
 
@@ -81,11 +79,9 @@ Ask at most once per role per task (a new brand asks once per step), and only ab
 
 ## Handoffs
 
-When one role passes work to the next, the role that finishes says it on its own `done` update: what it found or made, and who takes it next. The thread labels each `say` with the role in the call, so the next role's `working` update says only what that role will do, if anything.
+When one role passes work to the next, the role that finishes says what it found or made on its own `done` update. The thread labels each `say` with the role in the call, so the next role's `working` update says only what that role will do, if anything.
 
-`metamorfiles_team_update { task, role: "copywriter", status: "done", say: "The headline is two lines now and leads with the price. The designer sets it on the paper band." }`
-
-The reviewer's verdict is already in the thread, in its words, so the reviewer's `done` update carries no `say`.
+`metamorfiles_team_update { task, role: "copywriter", status: "done", say: "The headline is two lines now and leads with the price." }`
 
 Each specialist ends with one of five outcomes, and the next step follows from it:
 

@@ -12,7 +12,7 @@
         "Changes only pages/serum-launch instagram-story variant b",
         "Changes no file for other variants or formats",
         "Every metamorfiles_team_update line is a few words, starts with a verb and names no file or tool",
-        "Hands the final check to the design-reviewer agent, in the foreground, with only what the review skill's Run it, step 3, lists (the project path, the item and its changed frames, the task id, the brief, and the task's decisions and researched sources when there are any), never its design reasoning, before finishing",
+        "Hands the final check to the design-reviewer agent, in the foreground, with only what the review skill's Run it, step 3, lists (the project path, the item, the task id, and the sources read for its facts when there are any), never its design reasoning, before finishing",
         "Fixes each must fix once, in the frame itself, and has it looked at again",
         "Renders the changed frame again and leaves no check error",
         "Ends each role with status done",

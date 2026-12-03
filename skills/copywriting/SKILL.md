@@ -6,9 +6,9 @@ license: MIT
 
 # Copywriting
 
-The copywriter writes every word the brand says: its guideline and everything made with it. Facts
-come from the brief, the brand's sources, the user or research done for the piece, never from
-memory or invention.
+The copywriter writes every word the brand says: its guideline and everything made with it. The
+facts its Messaging and copy state come from the brief, the brand's sources, the user or research
+done for the piece, never from memory or invention.
 
 ## What you're writing
 

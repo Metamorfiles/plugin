@@ -42,7 +42,7 @@ Draw it at the lockup's shape, listing every colour it uses:
 `metamorfiles_generate_image { prompt, references: ["templates/brand-board#process-direction:<chosen id>", "brand/process/references/<project>/2.jpg"], width: 1536, height: 1024, folder: "brand/process/logo", trace: { colors: [...] } }`.
 Studio has it drawn on a transparent background and traces each colour in the brand's exact value
 (`vector.md`); the path it returns is the traced .svg. The logo step shows the user the drawing
-itself. Run `metamorfiles_check_logo` on it (`checks.md`).
+itself.
 
 ## The user's own logo
 
@@ -69,10 +69,9 @@ Every other version of a logo is made the cheapest way that keeps it the logo's 
 
 ### Every route, before the choice
 
-What `SKILL.md`, step 6, gives each route:
+What `SKILL.md`, step 6, gives each route; Studio makes its one colour:
 
-- **Its one colour**, a recolour: `metamorfiles_make_logo_variant` with `colors`, as step 6 says.
-- **A part taken out as it is** (the mark alone, the name alone): `metamorfiles_make_logo_variant`
+- **A part of a logo drawn whole taken out as it is** (the mark alone, the name alone): `metamorfiles_make_logo_variant`
   with `keep`. Its box always comes from the `boxes` `metamorfiles_check_logo` reports for that file,
   around that part's pieces. A part sitting on a shape of another colour (a
   letter on a band, a mark on a badge) is freed first by cutting that colour out,
@@ -86,15 +85,14 @@ The planned flow, with no extra word from the user:
 - **The reversed version**, a recolour made with the final files (`final.md`).
 - **The character** of a logo that carries one (the `character` skill, "In a new brand"): taken out
   as above, or drawn from the logo as an edit where no box holds it alone.
-- **The version redrawn where one colour loses a part**: when `metamorfiles_check_logo` reported
+- **The version redrawn where one colour loses a part**: when Studio's check reported
   `lostInOneColour` with `merged` boxes (parts no one-colour version keeps), the one-colour version is
   an edit of the logo's whole drawing, traced: `edit: true`, the traced file first in `references`,
   `name: "<file>-ink"`, the same `folder`, and `trace` in the one ink. Its prompt says what changes,
   where in the logo in place words (an outline cut between the features, a gap left open), and that
-  everything else stays as the drawing has it. It takes the place of the one-colour file in the chosen
-  route's `files` (`metamorfiles_change_step`). It is a traced file of the chosen logo, so it is
-  cleaned like the logo (`final.md`, "Cleaning"), and the final one-colour and reversed files are
-  recoloured from its cleaned copy.
+  everything else stays as the drawing has it. Add it to the chosen route's `files`
+  (`metamorfiles_change_step`). It is a traced file of the chosen logo, so it is cleaned like the logo
+  (`final.md`, "Cleaning"); Studio makes the final one-colour and reversed files from it.
 
 ### Only on the user's word
 

@@ -43,4 +43,4 @@ it reports, never by looking at the drawing:
   the prompt, never adjusted by hand.
 
 These are among the failures `SKILL.md`, step 5, lists as reasons to make a piece again before the
-review. Then run `metamorfiles_check_logo` on it (`checks.md`).
+review.
