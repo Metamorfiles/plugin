@@ -16,6 +16,7 @@ Whoever made a design is the worst judge of it. The review looks only at the ren
   | Piece | When | Queue |
   |---|---|---|
   | A new brand's logo routes, mascots and character sheet, sample images | before Studio asks that step | `logo`, `character`, `imagery` |
+  | A new brand's final logo files | once a logo is chosen and they're made | `logo` |
   | The brand's own pictures in its folders (library, poses, icons, pattern) | once the ones being made are in | `library` |
   | Mockups: each flat design, then its photograph | as each is made | `mockups` |
 - **Again after any layout change**, even a small one after a review said ship: moving or resizing anything, a new format, a different image or crop, a structural fix, or the user's own change you build on. A reviewed design that then changes is an unreviewed design.
@@ -81,6 +82,11 @@ Sample images, library images, mascots, character sheets, mockups, and the pictu
 - Each word the image model drew is spelled as the brief writes it: every letter there, in order. Words set in a font are the font's own (the queue says which) and pass as the font draws them.
 - A route that draws the user's own logo again holds to their file, side by side: every word and every part of its drawing as the file draws it, in its colours, nothing added; only the drawing is cleaner.
 - A composed route's parts read as one logo on the logo frame. Studio sizes, lines up and spaces the mark from the name; a route whose composition sets them itself (a mark that leads, one meant to be read as a letter, one that meets the letters) shows them as its composition says. The fix gives the part's new `size`, `shift` or `gap` (in the name's average height; above the name, `size` is a share of its width) on the route's saved settings with every other part as saved: `metamorfiles_compose_logo { from: "brand/process/logo/<route>.svg", parts: [<the saved parts, one value changed>], output: "brand/process/logo/<route>.svg" }`.
+
+#### Final logo file
+
+- A cleaned file is its trace: hold it over the trace, `metamorfiles_compare_trace { file: "brand/process/logo/<name>-clean.svg", against: "brand/process/logo/<name>.svg" }`. A part lost or added, or a part redesigned (a shape that changes what the drawing shows), is a must fix; the cleaning (truer edges, straighter stems, even strokes, letters on their shared lines) passes.
+- A file in one ink shows every part the logo shows, each apart from its neighbours at the size the kit uses it. A part lost, merged into another or filled into a silhouette is a must fix on the one-ink version it's made from (the piece's files name it).
 
 #### Mockup
 

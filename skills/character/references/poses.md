@@ -54,4 +54,4 @@ In the character's folder, numbered in the order the board shows them, by `name`
 `01-front` (the chosen drawing), `02-stretching`; Studio adds a short id to each. The sheet and the
 chosen drawing are listed, in that order, by their full file names in the folder's `anchors`:
 `metamorfiles_change_guide { changes: [{ do: "set", key: "assets.<folder>.anchors", value: ["00-sheet-1a2b3c4d.png", "01-front-5e6f7a8b.svg"] }] }`
-(in a new brand, Studio lists its mascot's itself).
+(in a new brand, Studio moves its mascot's files there and lists them itself).

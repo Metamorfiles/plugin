@@ -19,7 +19,7 @@ the `studio` skill; this is the shape of this particular message.
    nothing. A choice that is theirs was already asked with `metamorfiles_ask_user` before the
    handover.
 5. **What they can do next,** as a stated offer: the kit downloads from the brand board (or `metamorfiles_export_kit {}` writes it into `kit/`), with the logos for print and screens, the
-   website's icons and colours, the guidelines and the brand's words; and the team can make anything
+   website's fonts and colours, the guidelines and the brand's words; and the team can make anything
    with the brand, first the pieces the brief's "What they asked for" names, else posts, a business
    card, covers, a flyer. Studio shows the same offer at the top of the panel, so
    nothing waits for an answer.
