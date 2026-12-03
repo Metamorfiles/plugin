@@ -37,7 +37,7 @@ Copy it into your notes and tick each step as you go:
 | Step | You prepare | Speaks as | Read | The user |
 |---|---|---|---|---|
 | 1. Direction | two or three directions, each its references, palette and its faces with their jobs, set in the brand's words | `designer` | `references/research.md`, `references/look.md`, `references/fonts.md` | chooses one, or says what to change or mix |
-| 2. Logo | three routes or more from the chosen direction, three different ideas, each made by the method that serves it (drawn whole by AI, real fonts with a generated part, or type alone); each in colour and in one colour | `designer` | the `logo` skill; the `character` skill for a mascot | chooses one, or asks for another |
+| 2. Logo | three routes or more from the chosen direction, three different ideas, each made by the method that serves it (drawn whole by AI, real fonts with a generated part, or type alone) | `designer` | the `logo` skill; the `character` skill for a mascot | chooses one, or asks for another |
 | 3. Imagery | the style in words and four seed images | `imager` | `references/imagery.md` | uses them, or has single ones redone |
 | Kit | DESIGN.md and the brand board: the guideline pages and the images | `designer`, `copywriter` for the prose | `brand`, `copywriting` | asks for any change they want |
 | Mockups, last | three shots of the brand on its own objects, on their own board | `designer`, `imager` for the photographs | `references/mockups.md`, the `mockup` skill | redoes one, or picks an earlier take back |
@@ -116,8 +116,8 @@ change that line.
 - **Studio records the choice** in the step's file, however the user made it, and the next step's
   frame appears. Never write `chosen` yourself. The choice is the option as the user saw it, and the
   next step is made from it as it is: it changes only when the user asks for a change in their own
-  words. The versions its skill makes from it after the choice (a logo's redrawn one-colour version)
-  join it as planned.
+  words. The versions its skill makes from it after the choice (a logo's one-ink versions) join it
+  as planned.
 - **An answer in their own words is the answer.** "A is better but not good enough" means rework A
   and ask again; "the palette of A with the type of B" means write that option and ask again; "C's
   dropper floats above the bottle" means C is fixed before anything else.
@@ -190,7 +190,7 @@ Each change is one of:
   said, a character's lines).
 
 A logo plan named before anything is drawn, then one route's logo as it arrives (Studio checks it
-and adds its one-colour version and its drawn mark):
+and adds its drawn mark):
 
 ```
 metamorfiles_change_step { step: "logo", changes: [
@@ -234,8 +234,7 @@ its frame shows each file as it arrives, so the user watches the step come toget
    anchors. Start the seeds once the logo, and its mascot when the brand has one, are chosen.
 4. **Kit.** Studio has written the guide's values into `brand/DESIGN.md` as each step was chosen: the
    palette and faces, then the logo's face and files, the library and the mascot's folder, and the
-   imagery guide from the imagery step; it makes the final logo files in `brand/logos/` from the
-   chosen route. The library takes longest, so it is started first and the guide is finished while
+   imagery guide from the imagery step. The library takes longest, so it is started first and the guide is finished while
    it is drawn. In this order:
    1. **The library, started.** Grown from the anchors into `brand/refs/` (`references/imagery.md`),
       never asked: each image started with `wait: false`, collected as it arrives.
@@ -246,7 +245,8 @@ its frame shows each file as it arrives, so the user watches the step come toget
       `copywriting` skill, one change per section, in the file's order (Overview, Colors, Typography,
       Logo, Imagery, Voice and Messaging), from the brief's facts and the values the guide holds, and
       hand back to the designer. Its Imagery describes the look of the anchors, which exist already.
-   3. **The mockups,** once the final logos exist, from the guide and the brief
+   3. **The mockups,** once the final logo files have passed (`references/final.md` of the
+      `logo` skill), from the guide and the brief
       (`references/mockups.md`), on their own board, never asked: each started with `wait: false`,
       collected as it arrives, and reviewed as it's made.
    4. **The library reviewed** once its pictures are in (`library`).

@@ -75,7 +75,7 @@ edit or redraw", says.
 | A page of variants from a template: A/B tests, copy or image options, one per CSV row | `variants` |
 | An existing page, template or image in other platforms and sizes | `repurpose` |
 | Words alone: headlines, captions, a tagline, product names, the brand's voice | `copywriting` |
-| The brand in their website's or app's code: its theme, fonts, favicon and icons | `code` |
+| The brand in their website's or app's code: its theme and fonts | `code` |
 | An independent review before delivering, and after any layout change | `review` |
 | Studio activated on this computer, or a download key entered | `activate` |
 | To see, tweak, edit elements or export by hand | `metamorfiles_open_panel { item: "pages/<id>" }`, give the URL |

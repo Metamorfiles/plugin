@@ -46,8 +46,8 @@ kit is written, they are the **Character** section of `brand/imagery-guide.md` (
 One rendering for this character, from the chosen direction and from what the character needs: the
 direction's words for how its figures are drawn set the hand (the line, its weight, the edges), and
 the character is drawn in the brand's colours, filled. A drawing in one ink, a line with no fills,
-is for a brief that asks for it; the logo's one-colour version comes from the full-colour drawing
-(the `logo` skill, step 6). The families, which suits which body, their words and their trace
+is for a brief that asks for it; the logo's one-ink version is made from the full-colour drawing
+once the logo is chosen (`references/final.md` of the `logo` skill). The families, which suits which body, their words and their trace
 colours: `references/styles.md`. Its style block is pasted unchanged into every prompt. What a
 strong character looks like, to read while writing the brief: `references/taste.md`; the drawing is
 the reviewer's to judge.
@@ -75,11 +75,10 @@ once as the logo skill draws the route's part, with the references it gives
 Have the reviewer look at the three (the `review` skill), then show them all to the user (in a new
 brand, as "In a new brand" says). The one the user chooses is the **chosen drawing**:
 every later drawing of the character is made from it, through its sheet. When a drawing or all three
-are sent back: `references/design.md`, "When a drawing is sent back". Put the chosen drawing in the
-character's folder as `01-front`:
-`metamorfiles_import_image { path: "<the chosen .svg>", name: "01-front", folder: "brand/<the character's folder>" }`.
-Studio adds a short id to the name, so list the full file name it returns (`01-front-1a2b3c4d.svg`)
-in the folder's `anchors`.
+are sent back: `references/design.md`, "When a drawing is sent back". In a new brand, Studio moves
+the chosen drawing, its sheet and the approved poses into the character's folder once the mascot is
+decided, and lists them. In a brand that has one, it is in the folder already: list its full file
+name second in the folder's `anchors` (`references/poses.md`, "Files").
 
 ### In a new brand
 

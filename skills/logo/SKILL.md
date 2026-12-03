@@ -116,9 +116,8 @@ the `review` skill's Run it, step 4, says.
 
 A route's files before the choice: its logo on the ground it's made for, with its `ground`, plus the
 parts it's built from (the name alone, the mark alone, with `mark: true` on the mark's entry) when
-the route means to show them. Studio adds its one-colour version and, for a logo composed from a
-drawn part, that part as its mark. The reversed version and the chosen logo's other versions are
-made after the choice (step 8).
+the route means to show them. Studio adds, for a logo composed from a drawn part, that part as its
+mark. The chosen logo's other versions are made after the choice (step 8).
 
 Save every file under `brand/process/logo/`, its name starting with its route's id and a hyphen:
 `folder: "brand/process/logo"` and `name: "shelf-drawn"` for an image, an `output` such as
@@ -137,25 +136,25 @@ first.
 
 ### 8. After the choice
 
-Start the chosen logo's cleanup at once (`references/final.md`), then go on: the mascot when the
-brand has one (the `character` skill, "In a new brand"), then the imagery, while the final files are
-made (`references/final.md`, and `references/drawn.md`, "Other versions of it"). What this step makes
-is the planned flow and needs no extra word from the user; only a new layout or version the user
-didn't ask for needs their word first.
+Start the chosen logo's cleanup at once and give each of its drawn files its one-ink version
+(`references/final.md`), then go on: the mascot when the brand has one (the `character` skill, "In a
+new brand"), then the imagery, while Studio makes the final files. What this step makes is the planned
+flow and needs no extra word from the user; only a new layout or version the user didn't ask for
+needs their word first.
 
 ## References
 
 | Read | When |
 | --- | --- |
 | [references/taste.md](references/taste.md) | What a strong logo, lockup and mark look like |
-| [references/drawn.md](references/drawn.md) | A logo drawn whole by AI, and every other version of a logo |
+| [references/drawn.md](references/drawn.md) | A logo drawn whole by AI, and a part taken out of it |
 | [references/wordmark.md](references/wordmark.md) | The type study, setting the name |
 | [references/symbol.md](references/symbol.md) | A generated mark or mascot for a set name, or a drawn letter or mark |
 | [references/lockups.md](references/lockups.md) | Putting the parts together |
 | [references/seal.md](references/seal.md) | A seal, badge or monogram |
 | [references/vector.md](references/vector.md) | How a drawing is made and traced, and what to do with the trace's result |
 | [references/checks.md](references/checks.md) | What metamorfiles_check_logo reports, and the fix for each |
-| [references/final.md](references/final.md) | Once the user has chosen a logo: cleaning and the final files |
+| [references/final.md](references/final.md) | Once the user has chosen a logo: cleaning, its one-ink versions and the final files |
 
 The faces worth studying are in `references/fonts.md` of the `new-brand` skill; a
 mascot is designed with the `character` skill; how to prompt each image model is in
@@ -171,5 +170,5 @@ mascot is designed with the `character` skill; how to prompt each image model is
   ring, a disc, a star, a diamond, a facet, a rule) are built without a drawing.
 - **Supporting words are real type,** never drawn.
 - **A route's logo is never drawn again whole to make another file** (a mark, a version): that file
-  is made from the logo's own (step 8; `references/drawn.md`, "Other versions of it"), or the user
-  hears what can't be made.
+  is made from the logo's own drawing (`references/drawn.md`, "Other versions of it";
+  `references/final.md`), or the user hears what can't be made.

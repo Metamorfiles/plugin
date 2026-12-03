@@ -69,7 +69,7 @@ Every other version of a logo is made the cheapest way that keeps it the logo's 
 
 ### Every route, before the choice
 
-What `SKILL.md`, step 6, gives each route; Studio makes its one colour:
+What `SKILL.md`, step 6, gives each route:
 
 - **A part of a logo drawn whole taken out as it is** (the mark alone, the name alone): `metamorfiles_make_logo_variant`
   with `keep`. Its box always comes from the `boxes` `metamorfiles_check_logo` reports for that file,
@@ -77,22 +77,6 @@ What `SKILL.md`, step 6, gives each route; Studio makes its one colour:
   letter on a band, a mark on a badge) is freed first by cutting that colour out,
   `metamorfiles_make_logo_variant { file: "brand/process/logo/<file>.svg", output: "brand/process/logo/<file>-free.svg", colors: { "<the shape's colour>": "knockout" } }`,
   then `keep` on that file. No image is made.
-
-### The chosen logo, after the choice
-
-The planned flow, with no extra word from the user:
-
-- **The reversed version**, a recolour made with the final files (`final.md`).
-- **The character** of a logo that carries one (the `character` skill, "In a new brand"): taken out
-  as above, or drawn from the logo as an edit where no box holds it alone.
-- **The version redrawn where one colour loses a part**: when Studio's check reported
-  `lostInOneColour` with `merged` boxes (parts no one-colour version keeps), the one-colour version is
-  an edit of the logo's whole drawing, traced: `edit: true`, the traced file first in `references`,
-  `name: "<file>-ink"`, the same `folder`, and `trace` in the one ink. Its prompt says what changes,
-  where in the logo in place words (an outline cut between the features, a gap left open), and that
-  everything else stays as the drawing has it. Add it to the chosen route's `files`
-  (`metamorfiles_change_step`). It is a traced file of the chosen logo, so it is cleaned like the logo
-  (`final.md`, "Cleaning"); Studio makes the final one-colour and reversed files from it.
 
 ### Only on the user's word
 

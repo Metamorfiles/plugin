@@ -1,7 +1,7 @@
 # The brand in use
 
 Read this for the mockups, the kit's last images (in a new brand, made once the final logo files
-exist). Mockups show the brand made real on this business's own objects, so the user can judge the
+have passed). Mockups show the brand made real on this business's own objects, so the user can judge the
 whole system at a glance. They are presentation, never the brand's imagery.
 
 ## Which three
