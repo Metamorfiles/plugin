@@ -1,9 +1,8 @@
 # The brand in use
 
-Read this for the mockups, the kit's last images (in a new brand, made once DESIGN.md has
-passed its review). Mockups show the brand made real on this business's own
-objects, so the user can judge the whole system at a glance. They are presentation, never the
-brand's imagery: Studio keeps them in their own folder and refuses them in templates.
+Read this for the mockups, the kit's last images (in a new brand, made once the final logo files
+exist). Mockups show the brand made real on this business's own objects, so the user can judge the
+whole system at a glance. They are presentation, never the brand's imagery.
 
 ## Which three
 
@@ -15,8 +14,5 @@ chosen, designed and made: the `mockup` skill.
 
 ## Make them
 
-In `brand/mockups/`, as the `mockup` skill says; the board shows each as it's saved, and Studio
-lists the folder in DESIGN.md when you hand the brand over. Each is reviewed as it's made (the
-`review` skill). They are one board, like the logos and
-the images, and nothing is asked: say which three you made in one `say`. The user can redo one from
-its board, or pick one of its earlier takes back.
+In `brand/mockups/`, as the `mockup` skill says. Each is reviewed as it's made (the `review` skill).
+Nothing is asked: say which three you made in one `say`.

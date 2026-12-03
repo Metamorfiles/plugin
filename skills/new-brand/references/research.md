@@ -29,39 +29,28 @@ theirs to give. With nothing given, build from their words and the category.
 ## The brief
 
 `brand/process/brief.md` starts with the user's answers: they are theirs, never rewritten. Below
-them goes the team's research, written by you, briefly, from the subject's pages:
-- **Facts:** what it makes, for whom, where, at what price, the languages it speaks to its customers
-  in, and anything true and specific: hours, process, tools, materials, founders, rituals, a word the
-  customers use: three to five phrases from the subject's own pages or reviews, and one odd fact,
-  each with its source and the date you read it ("(their menu page, 9 Oct)"): prices, hours and
-  offers change. That fact is often the idea. A line that only repeats the user's request isn't a fact.
-- **The place,** when there is one: its signs, materials, colours and light, and two or three things
-  only it has. An online business has a world instead: its customers' homes, their commute, their
-  feed.
-- **The category's codes:** the colours, symbols, type, imagery and voice its businesses share, as
-  two lists under plain headings: what the category always does and this brand avoids (one to three,
-  knowingly: room to be different), and what it keeps because it earns trust or helps a customer. A
+them Studio writes the team's research, which you send briefly, from the subject's pages, with
+`metamorfiles_change_step { step: "direction", changes: [{ do: "research", facts, world, category, avoid, keep, touchpoints }] }`:
+- **Facts** (only when the user gave pages): what it makes, for whom, where, at what price, the
+  languages it speaks to its customers in, and anything true and specific: hours, process, tools,
+  materials, founders, rituals, a word the customers use: three to five phrases from the subject's
+  own pages or reviews, and one odd fact, each with its source and the date you read it ("(their
+  menu page, 9 Oct)"): prices, hours and offers change. That fact is often the idea. A line that only
+  repeats the user's request isn't a fact.
+- **World:** the place, when there is one: its signs, materials, colours and light, and two or three
+  things only it has. An online business has a world instead: its customers' homes, their commute,
+  their feed.
+- **The category's codes:** the colours, symbols, type, imagery and voice its businesses share: the
+  category in a line, what it always does and this brand avoids (`avoid`, one to three, knowingly:
+  room to be different), and what it keeps because it earns trust or helps a customer (`keep`). A
   place has codes too: its tourist look comes in only when the idea changes it.
-
-  ```markdown
-  ## The category's codes
-
-  Skincare for busy mornings.
-
-  What the category always does, and this brand avoids:
-  - a woman's profile and flowing scripts in the mark
-  - blush pink with gold, and marble
-
-  What it keeps, because it earns trust:
-  - the ingredients listed plainly on the pack: people check them
-  ```
 
 ## Touchpoints
 
 The objects and screens this business's customers really meet, moment by moment: finding it,
 arriving or opening it, buying or signing up, using it, taking it home or receiving it, coming back.
-Write them in the brief, specific to this business, starting with every piece and scene the
-brief's "What they asked for" names:
+They are the research's `touchpoints`, specific to this business, starting with every piece and
+scene the brief's "What they asked for" names:
 
 | Kind of business | Its touchpoints might be |
 |---|---|
@@ -141,10 +130,7 @@ the index's projects spend none. The tool reports what's left.
 
 ## Directions
 
-Look at everything you collected first, every image whole and numbered on one sheet with its path
-(a folder per project, its `credit.json` naming the path it was collected for):
-`metamorfiles_read_file { path: "brand/process/references" }`. Each path
-that holds up becomes a direction, the references showing what it really is, and the best of any
+Each path that holds up becomes a direction, the references showing what it really is, and the best of any
 path may serve another. A direction is one feeling a reference set agrees on ("quiet
 apothecary", "loud market stall"), and each is one option of the direction
 step, with its palette and faces from `look.md`:
@@ -155,7 +141,3 @@ step, with its palette and faces from `look.md`:
   an application), so the direction shows the whole brand.
 - **Captions:** the project, then what to take from it: "Harbour Study · a loose, confident script as the
   hero". What to take is a principle, never the look to copy.
-
-Recommend the direction that best fits the brief: its line says why it fits, and why it leads goes
-in the ask's `say` (`SKILL.md`, "At every step"). The user may mix two; write down what
-they took from each.

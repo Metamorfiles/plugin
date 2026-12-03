@@ -19,8 +19,8 @@ Copy it into your notes and tick each step as you go:
 - [ ] 2. Type study: the name in the faces the direction suggests and around them
 - [ ] 3. Three ideas: each route's id, idea and composition written before anything is drawn (in a new brand, on the logo step)
 - [ ] 4. Three routes made, each by its method
-- [ ] 5. Every route checked with metamorfiles_check_logo: its letters and one colour
-- [ ] 6. Each route's files: colour and one colour, plus the parts it shows
+- [ ] 5. Every route's logo checked, and fixed only for what the check reports
+- [ ] 6. Each route's files: its logo, plus the parts it shows
 - [ ] 7. Routes shown and one recommended
 - [ ] 8. After the choice: the mascot when the brand has one; then the final files (`references/final.md`)
 ```
@@ -103,35 +103,26 @@ itself: `references/drawn.md`, "The user's own logo".
 
 ### 5. Check
 
-Run `metamorfiles_check_logo` on every route's logo and act on what it reports:
-`references/checks.md`. Before the review, a piece is made again only for a failure Studio measures
-and reports: an opaque result, letters the check says the model redrew, or a trace the result says
-falls short (a colour of the drawing left out, an area whose colour drifts, a trace that strays
-from its drawing); how to make each again is in `references/vector.md`
-and `references/checks.md`. Its look is the reviewer's to judge, so a maker draws a piece again only
-for what the check reports. After the review, it changes only as the `review` skill's Run it, step
-4, says.
+In a new brand, Studio checks each route's logo as it's given to the logo step (step 7) and says
+what it found in the result; outside one, check it with `metamorfiles_check_logo`. Act on what the
+check reports: `references/checks.md`. Before the review, a piece is made again only for a failure
+Studio measures and reports: an opaque result, letters the check says the model redrew, or a trace
+the result says falls short (a colour of the drawing left out, an area whose colour drifts, a trace
+that strays from its drawing); how to make each again is in `references/vector.md` and
+`references/checks.md`. Its look is the reviewer's to judge. After the review, it changes only as
+the `review` skill's Run it, step 4, says.
 
 ### 6. Each route's files
 
-A route's files before the choice: its logo in colour on the ground it's made for, and in one colour
-on white, each with its `ground`, plus the parts it's built from (the name alone, the mark alone,
-with `mark: true` on the mark's entry so the board leads with the logo) when the route means to
-show them. The reversed version and the version redrawn where one colour loses a part
-(`references/drawn.md`, "Other versions of it") are made after the choice, for the chosen route only
-(step 8).
-
-One colour is what tells routes apart: it shows whether the drawing holds without its fills. A
-drawing of lines with coloured fills becomes line art in one colour: its line colour to the ink and
-every fill cut out (`metamorfiles_make_logo_variant`, each fill's colour to `"knockout"`), so the
-ground shows through the drawing and keeps its details, which one colour on every paint would fill
-into a silhouette. A drawing of solid shapes becomes one solid shape with its inner details
-cut out. A part's depth (a shadow, an offset) needs a second colour, so one ink has none: Studio
-composes a logo it set again without its depth, and every part keeps its outline and its place.
+A route's files before the choice: its logo on the ground it's made for, with its `ground`, plus the
+parts it's built from (the name alone, the mark alone, with `mark: true` on the mark's entry) when
+the route means to show them. Studio adds its one-colour version and, for a logo composed from a
+drawn part, that part as its mark. The reversed version and the chosen logo's other versions are
+made after the choice (step 8).
 
 Save every file under `brand/process/logo/`, its name starting with its route's id and a hyphen:
 `folder: "brand/process/logo"` and `name: "shelf-drawn"` for an image, an `output` such as
-`brand/process/logo/minutes-ink.svg` for the other tools.
+`brand/process/logo/minutes-lockup.svg` for the other tools.
 
 ### 7. Show them
 
@@ -140,23 +131,17 @@ between them.
 
 In a new brand, give each route its files as they arrive, with `metamorfiles_change_step`, one
 route `recommended: true`, the step's `mascot` set when the brief asks for a mascot anywhere in it,
-and `mascot: true` on each route whose logo carries the character, and ask as the `new-brand` skill says: Studio draws each large on its ground with its
-one-colour version beside it on the brand board, a logo made from a drawing as the drawing itself
-and its one-colour version from its trace. Outside it, show the check sheets and say in a line what
-each is and why, the recommended one first.
+and `mascot: true` on each route whose logo carries the character, and ask as the `new-brand` skill
+says. Outside it, show each route's logo and say in a line what each is and why, the recommended one
+first.
 
 ### 8. After the choice
 
-Start the chosen logo's cleanup at once (`references/final.md`), then go on. The brand has a mascot
-when the logo step has `mascot` set or the chosen route has it (Studio checks both): then the
-mascot comes first, the `character` skill, "In a new brand", and the imagery waits for its answer.
-
-Then the imagery, while the final files are made (`references/final.md`): first the chosen logo's
-redrawn version, when `metamorfiles_check_logo` reported a part lost in one colour
-(`references/drawn.md`, "Other versions of it"). Everything this step and `references/final.md` make
-is the planned flow and needs no extra word from the user: the mascot cut or drawn out of the chosen
-logo, the version redrawn where one colour loses a part, and the final files. Only a new layout or
-version the user didn't ask for needs their word first.
+Start the chosen logo's cleanup at once (`references/final.md`), then go on: the mascot when the
+brand has one (the `character` skill, "In a new brand"), then the imagery, while the final files are
+made (`references/final.md`, and `references/drawn.md`, "Other versions of it"). What this step makes
+is the planned flow and needs no extra word from the user; only a new layout or version the user
+didn't ask for needs their word first.
 
 ## References
 

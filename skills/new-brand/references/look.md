@@ -8,8 +8,6 @@ references and set in the brand's own words.
 Each direction has a complete palette, not a swatch list:
 - **Colours named from the brand's world** (`paper`, `ink`, `clay`), the one the brand is known by
   first.
-- **Text pairs work:** the ink on the ground at 4.5:1 or more, the ground on the dark colour too.
-  Check the lead colour: if it can't carry text, say so.
 - **Differ in logic, not in hue.** Each palette's logic comes from its path's source: the place's
   own colours, the product's material, the category's habit reversed. Two palettes one tint apart
   are one direction.
@@ -18,8 +16,6 @@ Each direction has a complete palette, not a swatch list:
 
 - **Each direction names its faces and the job of each,** chosen as `fonts.md` says ("Choosing"),
   and the directions' faces differ. The logo's lettering is made on the logo step (the `logo` skill).
-- Add each face with `metamorfiles_add_font { family: "<family>" }` before you give the option its fonts, and
-  give the option the file it returned.
 - **Set them in the brand's words,** the option's `sample`: a line from the brief or the brand's
   voice, in the language the brand writes in, so the faces are judged on what they will set.
 
@@ -42,8 +38,8 @@ metamorfiles_change_step { step: "direction", changes: [{
     { name: "Ink", hex: "#1b1d1f" }, { name: "Grout", hex: "#c9cac6" }
   ],
   fonts: [
-    { family: "Host Grotesk", file: "brand/fonts/HostGrotesk.woff2", role: "everything, in a few sizes: plain, so every line reads as fact" },
-    { family: "Chivo Mono", file: "brand/fonts/ChivoMono.woff2", role: "the ingredient lists and the minutes, set like a label's data" }
+    { family: "Host Grotesk", role: "everything, in a few sizes: plain, so every line reads as fact" },
+    { family: "Chivo Mono", role: "the ingredient lists and the minutes, set like a label's data" }
   ],
   sample: "Two minutes in the morning. Then get on with your day."
 }] }

@@ -113,8 +113,7 @@ for it. Which case it is shows on the logo step (`brand/process/logo.md`): the c
   `metamorfiles_ask_user { step: "character", say: "<what each design is, and why the recommended one leads>" }`. The one chosen (`character`) is the chosen drawing:
   draw its sheet from it (step 5) and have the reviewer check it.
 
-Studio checks that each was drawn from the chosen logo, and the sheet from the mascot. The imagery
-comes next: step 3 of the `new-brand` skill.
+The imagery comes next: step 3 of the `new-brand` skill.
 
 ### For a brand that has one
 
@@ -151,9 +150,9 @@ sticker) is made from the sheet too: `references/poses.md`.
 
 - **In a logo**: composed with the name set in type (`references/lockups.md` of the `logo` skill).
 - **In the imagery**: its folder listed in DESIGN.md `assets` with `kind: character`, the sheet first
-  in its `anchors` and the chosen drawing second, so the brand board shows the sheet first. A new
-  brand's mascot is listed by Studio from its sheet; its `note` is the team's
-  (`assets.<folder>.note`, `references/design-md.md` of the `brand` skill).
+  in its `anchors` and the chosen drawing second, so the brand board shows the sheet first (a new
+  brand's is listed by Studio); its `note` is the team's (`assets.<folder>.note`,
+  `references/design-md.md` of the `brand` skill).
 
 ## References
 

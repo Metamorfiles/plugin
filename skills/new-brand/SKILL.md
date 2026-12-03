@@ -28,9 +28,8 @@ Copy it into your notes and tick each step as you go:
 - [ ] Brief: brand/process/brief.md, the user's answers and the research below them
 - [ ] 1. Direction: the brief's research, its three paths recorded, references collected for each, directions written, asked, chosen
 - [ ] 2. Logo: three routes with the `logo` skill, reviewed, asked, chosen; then its step 8: the mascot when the brand has one (`step: "character"`), reviewed
-- [ ] 3. Imagery: mode, style block, four seeds, reviewed, asked, anchors kept
-- [ ] Kit: final logos and the imagery guide; the library started; the guide finished (its sections by the copywriter) while it's drawn
-- [ ] Guideline: DESIGN.md and its logo files reviewed, before any mockup
+- [ ] 3. Imagery: mode, style recorded, four seeds, reviewed, asked, anchors kept
+- [ ] Kit: the library started; the guide finished (its sections by the copywriter) while it's drawn
 - [ ] Mockups: three shots (the `mockup` skill), each reviewed as it's made; the library reviewed once it's in
 - [ ] Handover: nothing waiting, then finished: true with the summary
 ```
@@ -67,9 +66,8 @@ the brand board.
   `brand/process/brief.md` yet: ask for it as below, with the task id from your request. The user is
   in the panel already, so the questions open in front of them.
 - **The user's own app** (a terminal, a desktop app, any chat with Studio's tools). Call
-  `metamorfiles_get_project { create: true, name: "<brand>" }`, then
-  `metamorfiles_team_update { role: "designer", status: "working", scope: "project" }`, which starts
-  the task and returns its id. Ask for the brief as below.
+  `metamorfiles_get_project { create: true, name: "<brand>" }`, then ask for the brief as below: the
+  question starts the brand's task.
 - **Continuing**, in a new chat, another app, or after Studio restarted. `metamorfiles_get_project`
   says the brand is being made, with its `task` and where each step stands in `creating`. Pass that
   id as `task` to every `metamorfiles_team_update` and `metamorfiles_ask_user`, never start a second
@@ -100,10 +98,6 @@ The brief's first line (`# <name>`) is the brand's name everywhere Studio shows 
 names it: a name is a word or two, never the user's request, so when they name the brand later,
 change that line.
 
-Before the first step, tell the user in one line that the brand is made in steps they choose on, and
-that it makes many images on their image source: in your reply in their own app, or as `say` in a
-task Studio started.
-
 ## At every step
 
 - **Say who is at work.** Call `metamorfiles_team_update { task, role: "designer", status: "working" }`
@@ -128,15 +122,14 @@ task Studio started.
   and ask again; "the palette of A with the type of B" means write that option and ask again; "C's
   dropper floats above the bottle" means C is fixed before anything else.
 - **From the frame** the answer can also be:
-  - "Redo <title>" on a sample image: that seed made again from its own prompt, with the references
-    `references/imagery.md` ("Seeds, then anchors", step 2) allows, as its new take, with the `ground` the seeds
-    were made with (none for a photograph),
-    `metamorfiles_generate_image { prompt, width, height, references, ground: "<the seeds' ground>", replaces: "<file>" }`;
+  - "Redo <title>" on a sample image: that seed made again from its own scene, with the references
+    `references/imagery.md` ("Seeds, then anchors", step 2) allows, as its new take,
+    `metamorfiles_generate_image { prompt, width, height, references, replaces: "<file>" }`;
     the others stay as they are, and ask again.
-  - "Edit <title> (<file>), keeping the earlier take: <what to change>" on a sample image: the same
-    call with that image as image 1,
-    `metamorfiles_generate_image { prompt, width, height, references: ["<file>"], edit: true, ground: "<the seeds' ground>", replaces: "<file>" }`,
-    only what the user named changing, and ask again.
+  - "Edit <title> (<file>), keeping the earlier take: <what to change>" on a sample image: that image
+    as image 1, only what the user named changing,
+    `metamorfiles_generate_image { prompt, width, height, references: ["<file>"], edit: true }`,
+    and ask again.
   - "Edit the <title> logo (<file>), keeping the earlier take: <what to change>": that route changed
     only as the words say, with the tools that made it (its lockup composed again from its settings,
     a part drawn again, a drawn logo edited), its files given to the route with
@@ -180,23 +173,24 @@ reviewed: they are the user's taste.
 
 The brief and every step live in `brand/process/`: `direction.md`, `logo.md` and `imagery.md`. Studio
 is a step's only writer: change it with `metamorfiles_change_step { step: "logo", changes: [...] }` and
-read it with `metamorfiles_read_file`. Studio applies the changes in order, all or none, and checks the
-step whole, so the board never shows one it can't; the result says what to fix, or gives the question
-Studio will ask with the options as the user will see them. The user's choice and a logo route's
-earlier versions are Studio's.
+read it with `metamorfiles_read_file`. The user's choice and a logo route's earlier versions are
+Studio's.
 
 Each change is one of:
 - `{ do: "option", id, title, line, composition, recommended, mascot, files, colors, fonts, sample }`:
   adds the option with this `id`, or changes only the fields given of the one there;
   `replaces: "<id>"` puts a new option in a dropped one's place;
 - `{ do: "remove", id }`;
+- `{ do: "research", ... }` and `{ do: "paths", paths }`, on the direction step (`references/research.md`);
 - `{ do: "mascot", mascot: true }`, on the logo step when the brief asks for a mascot;
 - `{ do: "characters", characters: [...] }` and `{ do: "sheet", file, name }`, on the logo step (the
   `character` skill);
-- `{ do: "notes", text }`: adds a paragraph to the step's notes below its options (why each option,
-  what the user said, a character's lines).
+- `{ do: "style", text }`, on the imagery step: the style in words (`references/imagery.md`);
+- `{ do: "notes", text }`: adds a paragraph to the step's notes below its options (what the user
+  said, a character's lines).
 
-A logo plan named before anything is drawn, then one route's files as they arrive:
+A logo plan named before anything is drawn, then one route's logo as it arrives (Studio checks it
+and adds its one-colour version and its drawn mark):
 
 ```
 metamorfiles_change_step { step: "logo", changes: [
@@ -206,11 +200,7 @@ metamorfiles_change_step { step: "logo", changes: [
 ] }
 
 metamorfiles_change_step { step: "logo", changes: [
-  { do: "option", id: "minutes", files: [
-    { file: "brand/process/logo/minutes.svg", ground: "#f4f3ef" },
-    { file: "brand/process/logo/minutes-ink.svg", ground: "#ffffff" },
-    { file: "brand/process/logo/minutes-dial.svg", ground: "#f4f3ef", mark: true }
-  ] }
+  { do: "option", id: "minutes", files: [{ file: "brand/process/logo/minutes.svg", ground: "#f4f3ef" }] }
 ] }
 ```
 
@@ -223,55 +213,43 @@ Each option can carry:
   `file` optional: `caption` (at most 140 characters: a credit, what to take), `ground`
   (`"#rrggbb"`, the colour a logo file is shown on), and for a logo route's mark `mark: true`;
 - `colors`: up to 10, each `{ name, hex: "#rrggbb" }`, the colour the brand is known by first;
-- `fonts`: up to 4, each `{ family, file, role }`, `file` the one `metamorfiles_add_font` returned;
+- `fonts`: up to 4, each `{ family, role, italic }`, a Google Fonts family by its exact name: Studio adds its files;
 - `sample`: at most 120 characters, the words the fonts are set in, from the brand's own voice.
 
 Up to six options: two or three directions; every logo route the plan set, at least three; one per seed on the imagery step.
 Each `title` is at most 60 characters, what the user will call it, and each `line` at most 200, one
-sentence on why this option fits the brief; the board marks the recommended one itself, and why it
-leads goes in the ask's `say` ("At every step"). On the direction and logo steps one
-option is `recommended: true`; the imagery step asks
-whether to use the seeds, so none is. Changing the direction step
-also returns the contrast of every pair in each palette, so there is nothing to work out by hand.
+sentence on why this option fits the brief. On the direction and logo steps one option is
+`recommended: true`; the imagery step asks whether to use the seeds, so none is.
 
 Save what a step makes in its own folder as you go (`brand/process/logo/`, `brand/process/imagery/`):
 its frame shows each file as it arrives, so the user watches the step come together.
 
 ## The steps
 
-1. **Direction:** brief facts, touchpoints and codes into `brief.md`, then its three paths recorded
-   on the direction step; references per path; one option per path that holds up (`references/research.md`, then `references/look.md`).
+1. **Direction:** the brief's research, then its three paths, recorded on the direction step; references per path; one option per path that holds up (`references/research.md`, then `references/look.md`).
 2. **Logo** (the `logo` skill, steps 1-7, on the logo step), then its step 8 once one is
    chosen: the mascot when the brand has one (the `character` skill, "In a new brand").
-3. **Imagery** (`references/imagery.md`). The mode the brand needs, the style block, and four seeds
+3. **Imagery** (`references/imagery.md`). The mode the brand needs, the style recorded on the step, and four seeds
    made together, one per option, saved in `brand/process/imagery/`. The seeds the user keeps are the
    anchors. Start the seeds once the logo, and its mascot when the brand has one, are chosen.
 4. **Kit.** Studio has written the guide's values into `brand/DESIGN.md` as each step was chosen: the
-   palette and faces, then the logo's face and files, the library and the mascot's folder. The library
-   takes longest, so it is started first and the guide is finished while it is drawn; the mockups
-   follow the guide, since what each object says comes from its Voice. In this order:
-   1. **What the images need.** The final logos in `brand/logos/` (step 8 of the `logo` skill). Each
-      kept seed brought into the library:
-      `metamorfiles_import_image { path: "<seed>", name: "serum-close-up", folder: "brand/refs" }`.
-      The imagery guide, `brand/imagery-guide.md`, the brand's image contract, from what the imagery
-      step settled (`references/imagery.md`, "In the kit").
-   2. **The library, started.** Grown from the anchors into `brand/refs/` (`references/imagery.md`),
+   palette and faces, then the logo's face and files, the library and the mascot's folder, and the
+   imagery guide from the imagery step; it makes the final logo files in `brand/logos/` from the
+   chosen route. The library takes longest, so it is started first and the guide is finished while
+   it is drawn. In this order:
+   1. **The library, started.** Grown from the anchors into `brand/refs/` (`references/imagery.md`),
       never asked: each image started with `wait: false`, collected as it arrives.
-   3. **The guide, while the library is drawn,** with `metamorfiles_change_guide`
+   2. **The guide, while the library is drawn,** with `metamorfiles_change_guide`
       (`references/design-md.md` of the `brand` skill, "Changing it"). As `designer`, set what the
       steps left open: the colours' roles by the palette's names, the type roles for the faces,
-      `rounded`, `spacing` and the components the brand's pieces use. Then report as `copywriter` and
-      write each section with the `copywriting` skill, one change per section, in the file's order
-      (Overview, Colors, Typography, Logo, Imagery, Voice and Messaging), from the brief's facts and
-      the values the guide holds, and hand back to the designer. Its Imagery describes the look of the
-      anchors, which exist already.
-   4. **The guideline reviewed,** once the guide has every part (the result's `needs` is empty, every
-      cleaner has replied): the `guideline` queue, each must fix made by the role that wrote it. The
-      mockups are made from what passes, so Studio makes none before.
-   5. **The mockups,** from the passed guideline and the brief (`references/mockups.md`), on their
-      own board, never asked: each started with `wait: false`, collected as it arrives, and reviewed
-      as it's made.
-   6. **The library reviewed** once its pictures are in (`library`).
+      `rounded` and `spacing`. Then report as `copywriter` and write each section with the
+      `copywriting` skill, one change per section, in the file's order (Overview, Colors, Typography,
+      Logo, Imagery, Voice and Messaging), from the brief's facts and the values the guide holds, and
+      hand back to the designer. Its Imagery describes the look of the anchors, which exist already.
+   3. **The mockups,** once the final logos exist, from the guide and the brief
+      (`references/mockups.md`), on their own board, never asked: each started with `wait: false`,
+      collected as it arrives, and reviewed as it's made.
+   4. **The library reviewed** once its pictures are in (`library`).
 
    The brand board then holds it all after the steps, as the brand's guideline pages: the logo,
    colour, type, voice, the images and the mockups. Make no templates or pages but a mockup's flat

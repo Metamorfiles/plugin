@@ -19,7 +19,7 @@ it writes anything. A colour is set as a reference to one the guide already has
 (`{colors.paper}`), which Studio writes as its value, so no value is typed twice; a colour new to
 the guide is set as its hex.
 
-`metamorfiles_change_guide { changes: [{ do: "set", key: "colors.on-primary", value: "{colors.ink}" }, { do: "set", key: "typography.display", value: { fontFamily: "Fraunces", fontSize: "64px", fontWeight: 400, lineHeight: 1.02, letterSpacing: "-0.015em" } }, { do: "set", key: "rounded", value: { lg: "18px", full: "9999px" } }, { do: "section", name: "Overview", text: "Lumen makes calm, specific skincare for a two-minute morning." }] }`
+`metamorfiles_change_guide { changes: [{ do: "set", key: "colors.primary", value: "{colors.clay}" }, { do: "set", key: "typography.display", value: { fontFamily: "Fraunces", fontSize: "64px", fontWeight: 400, lineHeight: 1.02, letterSpacing: "-0.015em" } }, { do: "set", key: "rounded", value: { lg: "18px", full: "9999px" } }, { do: "section", name: "Overview", text: "Lumen makes calm, specific skincare for a two-minute morning." }] }`
 
 A section is sent whole, without its heading, and takes its place in the file's order; empty text
 removes it. The result is the guide as written, its check and, in a new brand, what it still needs.
@@ -28,11 +28,11 @@ removes it. The result is the guide as written, its check and, in a new brand, w
 direction's palette under its colours' names, `fonts` (the direction's faces and the chosen logo's,
 `logo: true`), `logos` (each final file in `brand/logos/` under its version's name, on the ground
 its logo tool was given, the mark marked) and `assets` (the library from the seeds kept, the
-mascot's folder from its sheet). Its first colour stands as `primary` until you set the roles. A
-change to any of these is refused with what changes it: the step, or the logo tool. The team sets
-everything else: the roles and any colour the palette lacks, `typography`, `rounded`, `spacing`,
-`components`, a mark's `profile` and `icon` (`logos.mark.profile`), a folder's `title` and `note`
-(`assets.refs.title`), `description`, and every section.
+mascot's folder from its sheet), each role's text colour (`on-primary`, measured) and `description`
+(Messaging's one line). Its first colour stands as `primary` until you set the roles. A change to any
+of these is refused with what changes it. The team sets everything else: the roles and any colour
+the palette lacks, `typography`, `rounded`, `spacing`, a mark's `profile` and `icon`
+(`logos.mark.profile`), a folder's `title` and `note` (`assets.refs.title`), and every section.
 
 ## Tokens
 
