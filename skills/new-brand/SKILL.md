@@ -195,7 +195,7 @@ and adds its drawn mark):
 ```
 metamorfiles_change_step { step: "logo", changes: [
   { do: "option", id: "list", title: "The full list", line: "The name set as the first line of an ingredient list, because Lumen lists every one.", composition: "The name alone, set plainly in the direction's grotesk like a list's heading.", recommended: true },
-  { do: "option", id: "minutes", title: "Two minutes", line: "A dial filled to two minutes after the name, the morning routine the brand is made for.", composition: "The name leads; the dial stands apart after it, on its baseline." },
+  { do: "option", id: "minutes", title: "Two minutes", line: "A dial filled to two minutes beside the name, the morning routine the brand is made for.", composition: "The dial stands before the name, on its baseline, read first." },
   { do: "option", id: "shelf", title: "The shelf", line: "The name resting on the edge of a bathroom shelf, where every Lumen routine starts.", composition: "Drawn whole in one hand-cut style, the name standing on the shelf's line." }
 ] }
 

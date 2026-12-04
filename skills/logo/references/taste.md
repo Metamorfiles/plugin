@@ -78,7 +78,8 @@ Strong with the rhythm and evenness of a practised hand.
 
 The ways the parts meet, chosen by the brand's world and where the logo will live:
 - **The name alone,** with its one anomaly.
-- **The mark beside the name,** standing on its baseline, or after it, closing the word.
+- **The mark beside the name,** standing on its baseline: before it, read first, or after it, closing
+  the word.
 - **The mark centred above the name,** for a compact or tall mark over a short name.
 - **A letter or its mark swapped for an object that has its shape and still reads as it**
   (`symbol.md`, "A drawn letter or mark"). The object takes the letters' weight and colour, its
