@@ -11,8 +11,8 @@ prompt and the brand's files as references: nothing is ever pasted or placed ont
 looks real when the design on the object is one idea, made by the object's own material and method,
 and it looks laid on when the prompt describes a separate picture set on top. The design is a brand
 product made from everything the brand has (its guide, logo files, character, imagery, palette, type
-and voice), and its composition decides what it carries, as a designer's would: the logo, the name
-lettered another way, a line, or only an illustration.
+and voice), and its composition decides what it carries, with or without the logo, as a designer's
+would.
 
 ## Checklist
 
