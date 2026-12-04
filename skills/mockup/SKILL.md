@@ -59,8 +59,6 @@ business's designer would, and write it in your notes before any image:
    and third, and what of the brand it draws on. Whether the logo appears, and how, is part of this:
    a pack on a shelf usually carries the name so it can be found and bought, while a shirt, a tote
    or a poster can be all illustration, or carry the name lettered in the illustration's own hand.
-   A logo drawn in the look of a thing (a sticker, a stamp, a badge) is still a logo, made on each
-   object by that object's method like any design.
    Then look at the plan as it will be met: what does someone take in first, and with any logo
    covered, is it still this brand? Change the plan now, while it is words.
 4. **How it's made:** how a printer, signwriter or factory really makes this object and the design

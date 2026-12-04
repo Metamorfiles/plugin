@@ -10,13 +10,12 @@ Voice and Messaging as you write them.
 
 ## How it sounds
 
-- The brand as it is, in the present tense: "The logo sits on paper or on a plate of paper over a
-  photograph."
+- The brand as it is, in the present tense: "Lumen is photographed in low morning light."
 - Each colour, face and part by what it is and where it comes from: "Clay is the amber of the
   bottles, the colour people know Lumen by."
 - A concrete reference carries the look: "a bathroom shelf in early light".
 - Colours and type named by their tokens, so values stay in one place: `**Clay** {colors.clay}`.
-- Every measure a real one: a share of the logo's height, or px at a stated size.
+- Every measure a real one: px at a stated size, or a share of a named part.
 - The brand's name is text wherever a sentence names it; only where the logo stands is it the logo.
 
 ## Each section
@@ -45,14 +44,6 @@ case.
 
 > **Fraunces**, a warm old-style serif, is Lumen when it speaks large. **Inter**, plain and even,
 > sets everything read closely.
-
-**Logo.** What the logo is: the idea it carries and how it's drawn, since every piece makes it in its
-own material and colours. Its clear space, and what makes it the logo wherever it's made: its word,
-its parts and how they meet. Its versions and their grounds are in `logos`, which the guideline
-pages show.
-
-> The rising sun over the Lumen wordmark, the morning the brand is made for. Clear space equal to the
-> height of the sun on every side. Wherever it's made, the sun rises over the word.
 
 **Imagery.** The look every picture of the brand shares: its medium, its light, its palette and its
 mood. What a picture shows is its own, chosen for the piece it's made for, so the section describes
