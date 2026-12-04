@@ -13,7 +13,7 @@ For ChatGPT Images (`chatgpt/images`, the user's ChatGPT plan) and `gpt-image` m
 - **Words in an image that carries them** (a logo, a mockup): the exact words in quotes, appearing once, an uncommon one or a brand name spelled letter by letter, and where they sit.
 - **Transparent backgrounds follow the prompt.** The model draws any backdrop, scenery or ground the prompt describes, even when Studio asks for transparency; for a cutout, describe the subject alone with no backdrop.
 - **Camera words** set the look loosely; they don't produce an exact lens.
-- Weak at exact positions in dense layouts, and at the same mark, person or character across images: pass the master each time (the logo file, the character's sheet as image 1), say "do not redesign it", and name each part with its colour ("lids and mouth #3b2e27") rather than describing it in general. No prompt keeps a mark pixel-exact.
+- Weak at exact positions in dense layouts, and at the same person or character across images: pass its sheet each time as image 1 and name each part with its colour ("lids and mouth #3b2e27") rather than describing it in general.
 
 ## Model notes
 

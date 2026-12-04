@@ -46,11 +46,13 @@ case.
 > **Fraunces**, a warm old-style serif, is Lumen when it speaks large. **Inter**, plain and even,
 > sets everything read closely.
 
-**Logo.** What the logo is, its clear space, and what never changes. Its versions and their grounds
-are in `logos`, which the guideline pages show.
+**Logo.** What the logo is: the idea it carries and how it's drawn, since every piece makes it in its
+own material and colours. Its clear space, and what makes it the logo wherever it's made: its word,
+its parts and how they meet. Its versions and their grounds are in `logos`, which the guideline
+pages show.
 
 > The rising sun over the Lumen wordmark, the morning the brand is made for. Clear space equal to the
-> height of the sun on every side. Never recolour it, redraw it or separate the sun from the word.
+> height of the sun on every side. Wherever it's made, the sun rises over the word.
 
 **Imagery.** The look every picture of the brand shares: its medium, its light, its palette and its
 mood. What a picture shows is its own, chosen for the piece it's made for, so the section describes
