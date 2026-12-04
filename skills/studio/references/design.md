@@ -91,9 +91,9 @@ does the hierarchy still hold? With the logo covered, is it still this brand's? 
 is changed now, while it is words.
 
 **The composition line is a plan.** Each frame's line (its variant's `composition`) says the idea,
-the reading order (what reads first, second and third) and the room the type needs, in words, since
-a layout measured out part by part is copied as given and reads as parts stacked. The image is made
-for its slot from it: its prompt carries the idea, what reads first and the room the type needs
+how it takes the frame and the room the type needs, in words, since a layout measured out part by
+part, or its parts given in order, is copied as given and reads as parts stacked. The image is made
+for its slot from it: its prompt carries the idea, how it takes the frame and the room the type needs
 (`references/images.md`, "The prompt"). When the image model draws the whole piece itself (a flat
 print, a pack's face drawn in its photograph), its prompt adds the brand's materials and leaves the
 placing to the model. When the piece that's kept differs from its

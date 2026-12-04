@@ -55,12 +55,13 @@ business's designer would, and write it in your notes before any image:
    for this brand. A sentence that would fit a competitor's object names the category; keep looking
    until it fits only this one.
 3. **The composition,** for how the object is met: picked from a shelf, it reads from a few metres;
-   turned in the hand, up close; on a body or a wall, across a room. Say what reads first, second
-   and third, and what of the brand it draws on. Whether the logo appears, and how, is part of this:
-   a pack on a shelf usually carries the name so it can be found and bought, while a shirt, a tote
-   or a poster can be all illustration, or carry the name lettered in the illustration's own hand.
-   Then look at the plan as it will be met: what does someone take in first, and with any logo
-   covered, is it still this brand? Change the plan now, while it is words.
+   turned in the hand, up close; on a body or a wall, across a room. Say how the idea takes the
+   whole object, round its faces and edges, how the words live inside it, and what of the brand it
+   draws on. Whether the logo appears, and how, is part of this: a pack on a shelf usually carries
+   the name so it can be found and bought, while a shirt, a tote or a poster can be all
+   illustration, or carry the name lettered in the illustration's own hand.
+   Then look at the plan as it will be met: from there, is it one idea, and with any logo covered,
+   is it still this brand? Change the plan now, while it is words.
 4. **How it's made:** how a printer, signwriter or factory really makes this object and the design
    on it, where, how large and by what method (screen print, embroidery, a printed label, foil, paint
    on a sign), in the colours and detail this design wants and the method can give.
@@ -110,8 +111,8 @@ order, each a sentence or two holding only its own:
   can feel (a bottle's cap, glass and label stock; a box's folded seams; a tote's handles and
   stitching), and what is happening: how it sits or is held, the action, and where each thing is
   once the action is done. The model draws the action's result only when the prompt says it.
-- **Design:** the design from your notes in a sentence or two, the idea first, then what reads
-  first, and which images it draws from and how it adapts them (the mascot from the character sheet
+- **Design:** the design from your notes in a sentence or two: the idea and how it takes the whole
+  object, the words within it, and which images it draws from and how it adapts them (the mascot from the character sheet
   in a new pose, the anchor's imagery as the label's illustration). The idea in words lets the model
   compose it; positions measured out part by part are copied as given and read as parts stacked.
 - **Print:** the method and material, the design made in it: following the surface's curve, grain
