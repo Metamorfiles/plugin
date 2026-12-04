@@ -32,8 +32,8 @@ only when the user asks.
 
 Printed in flat colour: traced as step 2 says.
 
-Which way a mockup's face is made, drawn whole by the image model or set as a page here, the
-`mockup` skill decides by the words it carries (step 2).
+Which way a mockup's design is made, drawn whole by the image model or set as a page here, the
+`mockup` skill decides (step 2).
 
 ## With the logo
 

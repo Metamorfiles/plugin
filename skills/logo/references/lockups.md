@@ -6,13 +6,14 @@ part set from a real font: a mark beside the name, the supporting words, a seal.
 letters is drawn onto the set word instead (`symbol.md`, "Compose it on the word"). The route's
 composition (`SKILL.md`, step 3) says what leads and how the parts meet.
 
-`metamorfiles_compose_logo { layout: "row", align: "baseline", parts: [{ file: "<the wordmark .svg>" }, { file: "<the mark .svg>" }], output: "brand/process/logo/minutes.svg" }`
-sets a mark standing on the word's baseline, after it. A logo drawn whole is one part, with its
+`metamorfiles_compose_logo { layout: "row", align: "baseline", parts: [{ file: "<the mark .svg>" }, { file: "<the wordmark .svg>" }], output: "brand/process/logo/minutes.svg" }`
+sets a mark before the name, standing on the word's baseline: a row places its parts from left to
+right in the order given. A logo drawn whole is one part, with its
 route's supporting words, if any, composed with it.
 
 ## Choosing a layout
 
-- `row`, for a mark beside or after the name. `baseline` when the mark stands on the word's line,
+- `row`, for a mark beside the name, before it or after it. `baseline` when the mark stands on the word's line,
   `cap` when its top meets the capitals', `centre` for a mark that floats level with a word.
 - `stack`, for a mark above the name, or a name broken over lines.
 - `badge`, for a seal (`seal.md`).
