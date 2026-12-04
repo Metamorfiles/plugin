@@ -4,13 +4,13 @@ For ChatGPT Images (`chatgpt/images`, the user's ChatGPT plan) and `gpt-image` m
 
 ## Prompting
 
-- **Name the use and the layout first**: what the image is for (a product photo, a poster background), the composition and where things sit. For a full scene, labelled parts (scene, subject, details, constraints) keep each request findable.
+- **Name the use first**: what the image is for (a product photo, a poster background) and what it must do. A scene gets its composition; a designed object (a pack, a print, merch) gets a brief, the model composing its design (the `mockup` skill). For a full scene, labelled parts (scene, subject, details, constraints) keep each request findable.
 - **An edit starts with its verb**, "Edit image 1…". To combine images, edit one with the other: "Edit image 1 by adding the serum bottle from image 2 to the shelf".
 - **Photo look.** The word "photorealistic" switches on the model's photographic mode; with it, a moment caught as it happens and real texture and signs of use (the grain of the stone, the wear on the handle), or it drifts toward illustration. Words that imply studio polish ("professional", "cinematic", "flawless") pull toward a retouched ad; use them only for a studio shot.
 - **Keeping things exact.** Name what must not change ("the bottle's shape, label and colour stay as in image 1") and repeat the list on every edit: each edit is a new drawing, so whatever it doesn't name may move.
 - **Exclusions work here.** A short "no other text, logos or watermarks" at the end is respected. Describe what you want first.
 - **References.** Label each by number and role ("Image 1: the character sheet, who to draw. Image 2: only the light and palette"), then say how they combine. The first image keeps the most detail, so it is the one that must survive (the logo, or the image an edit changes).
-- **Words in an image that carries them** (a logo, a mockup): the exact words in quotes, appearing once, an uncommon one or a brand name spelled letter by letter, and where they sit.
+- **Words in an image that carries them** (a logo, a mockup): the exact words in quotes, appearing once, an uncommon one or a brand name spelled letter by letter.
 - **Transparent backgrounds follow the prompt.** The model draws any backdrop, scenery or ground the prompt describes, even when Studio asks for transparency; for a cutout, describe the subject alone with no backdrop.
 - **Camera words** set the look loosely; they don't produce an exact lens.
 - Weak at exact positions in dense layouts, and at the same person or character across images: pass its sheet each time as image 1 and name each part with its colour ("lids and mouth #3b2e27") rather than describing it in general.
