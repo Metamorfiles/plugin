@@ -5,7 +5,7 @@ For `gemini` and `nano-banana` image models, through a Google key or another sou
 - **Rich sentences.** Describe the scene as you would to a photographer: a narrative paragraph, not a list of keywords, which the model reads as loose tags.
 - **Say what is there.** "An empty street" draws better than "no cars": a named absence tends to appear.
 - **Product and negative-space shots** have a known shape here: the surface the product stands on, the light setup, the camera angle, the one detail to show; or the subject small in a named corner of a large empty field of one color, for text. The second is exactly a social-post background.
-- **References.** Refer to them as "image 1", "image 2", and say which element comes from which. To keep one exact, describe it in detail and say it stays completely unchanged.
+- **References.** Refer to them as "image 1", "image 2", and say which element comes from which. To keep one as it is (a product, the image an edit changes), describe it in detail and say it stays unchanged.
 - **Words in an image that carries them**: the exact words in quotes, and the lettering described by its style or typeface.
 - **Say what it's for**, and for a complex scene, describe it step by step.
 
