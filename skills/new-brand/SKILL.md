@@ -243,7 +243,7 @@ its frame shows each file as it arrives, so the user watches the step come toget
       steps left open: the colours' roles by the palette's names, the type roles for the faces,
       `rounded` and `spacing`. Then report as `copywriter` and write each section with the
       `copywriting` skill, one change per section, in the file's order (Overview, Colors, Typography,
-      Logo, Imagery, Voice and Messaging), from the brief's facts and the values the guide holds, and
+      Imagery, Voice and Messaging), from the brief's facts and the values the guide holds, and
       hand back to the designer. Its Imagery describes the look of the anchors, which exist already.
    3. **The mockups,** once the final logo files have passed (`references/final.md` of the
       `logo` skill), from the guide and the brief

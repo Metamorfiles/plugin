@@ -1,6 +1,6 @@
 ---
 name: copywriting
-description: Writes the words a brand says in Metamorfiles Studio, as its copywriter: the prose of a brand's DESIGN.md written as a real brand guideline (Overview, Colors, Typography, Logo, Imagery), its Voice chart and Messaging, and the copy of templates, pages, posts, carousels, captions and alt text. Use whenever a brand kit is written or changed, a piece needs words, or the user asks for headlines, captions, a tagline, product names or brand words, even if they only say "write it" or "fix the text".
+description: Writes the words a brand says in Metamorfiles Studio, as its copywriter: the prose of a brand's DESIGN.md written as a real brand guideline (Overview, Colors, Typography, Imagery), its Voice chart and Messaging, and the copy of templates, pages, posts, carousels, captions and alt text. Use whenever a brand kit is written or changed, a piece needs words, or the user asks for headlines, captions, a tagline, product names or brand words, even if they only say "write it" or "fix the text".
 license: MIT
 ---
 
@@ -14,7 +14,7 @@ done for the piece, never from memory or invention.
 
 | Writing | Read |
 |---|---|
-| DESIGN.md's prose: Overview, Colors, Typography, Logo, Imagery, and Messaging | [references/guidelines.md](references/guidelines.md) |
+| DESIGN.md's prose: Overview, Colors, Typography, Imagery, and Messaging | [references/guidelines.md](references/guidelines.md) |
 | DESIGN.md's Voice chart | [references/voice-chart.md](references/voice-chart.md) |
 | Words in a frame: a template's defaults, a page's variants, a carousel, a caption, alt text | [references/copy.md](references/copy.md) |
 

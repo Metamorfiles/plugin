@@ -53,9 +53,9 @@ Never write vmin, vw or any image-frame size in DESIGN.md. Studio adapts the bra
 
 ## Prose
 
-- The prose is the copywriter's: write every section with the `copywriting` skill (Overview, Colors, Typography, Logo, Imagery, Voice and Messaging), as the brand's guideline. A later change to a section, whatever prompts it (a check's warning, a review's fix, the user's word), is written the same way: as the guideline, in the section that owns it.
+- The prose is the copywriter's: write every section with the `copywriting` skill (Overview, Colors, Typography, Imagery, Voice and Messaging), as the brand's guideline. A later change to a section, whatever prompts it (a check's warning, a review's fix, the user's word), is written the same way: as the guideline, in the section that owns it.
 - The spec's sections, in order, only those the brand has: Overview, Colors, Typography, Layout, Elevation & Depth, Shapes, Components, Do's and Don'ts.
-- Then Studio's sections: Logo, Imagery, Voice, Messaging, Audience. Imagery describes the brand's own pictures, or those the imagery step made; a brand with neither has no Imagery section.
+- Then Studio's sections: Imagery, Voice, Messaging, Audience. Imagery describes the brand's own pictures, or those the imagery step made; a brand with neither has no Imagery section.
 - Describe what the brand is. Do's and Don'ts and Layout hold only rules from guidelines a brand was brought in with, quoted as theirs and kept short, never brand facts such as claims, prices or awards; a brand made from a brief has neither.
 
 ## DESIGN.md template
@@ -101,7 +101,6 @@ logos:
 ## Layout
 ## Components
 ## Do's and Don'ts
-## Logo
 ## Imagery
 ## Voice
 ## Messaging
