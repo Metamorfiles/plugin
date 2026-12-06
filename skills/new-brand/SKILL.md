@@ -229,8 +229,8 @@ its frame shows each file as it arrives, so the user watches the step come toget
 1. **Direction:** the brief's research, then its three paths, recorded on the direction step; references per path; one option per path that holds up (`references/research.md`, then `references/look.md`).
 2. **Logo** (the `logo` skill, steps 1-7, on the logo step), then its step 8 once one is
    chosen: the mascot when the brand has one (the `character` skill, "In a new brand").
-3. **Imagery** (`references/imagery.md`). The mode the brand needs, the style recorded on the step, and four seeds
-   made together, one per option, saved in `brand/process/imagery/`. The seeds the user keeps are the
+3. **Imagery** (`references/imagery.md`). The mode the brand needs, the style recorded on the step, and four seeds,
+   one per option, as that file says, saved in `brand/process/imagery/`. The seeds the user keeps are the
    anchors. Start the seeds once the logo, and its mascot when the brand has one, are chosen.
 4. **Kit.** Studio has written the guide's values into `brand/DESIGN.md` as each step was chosen: the
    palette and faces, then the logo's face and files, the library and the mascot's folder, and the
@@ -240,8 +240,9 @@ its frame shows each file as it arrives, so the user watches the step come toget
       never asked: each image started with `wait: false`, collected as it arrives.
    2. **The guide, while the library is drawn,** with `metamorfiles_change_guide`
       (`references/design-md.md` of the `brand` skill, "Changing it"). As `designer`, set what the
-      steps left open: the colours' roles by the palette's names, the type roles for the faces,
-      `rounded` and `spacing`. Then report as `copywriter` and write each section with the
+      steps left open: the colours' roles by the palette's names, its dark theme's roles from the same
+      palette (`colors.dark.background`, `colors.dark.primary` and the others it needs; Studio measures
+      each role's text colour), the type roles for the faces, `rounded` and `spacing`. Then report as `copywriter` and write each section with the
       `copywriting` skill, one change per section, in the file's order (Overview, Colors, Typography,
       Imagery, Voice and Messaging), from the brief's facts and the values the guide holds, and
       hand back to the designer. Its Imagery describes the look of the anchors, which exist already.

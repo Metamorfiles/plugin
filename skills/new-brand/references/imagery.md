@@ -47,7 +47,7 @@ paints what in it, are each scene's own.
 
 ## Seeds, then anchors
 
-1. Make four seeds together, each testing the style on a different job the brand's images will
+1. Make four seeds, each testing the style on a different job the brand's images will
    really do (the touchpoints and the kit's uses: a different subject, scale and framing each), so
    the user sees whether the style holds across them. Their subjects and props come from the brief's
    own world: what the business makes and uses, which keeps the category's and the place's clichés
@@ -60,7 +60,11 @@ paints what in it, are each scene's own.
    each at the shape the brand's images will mostly be used at (here 4:5), `ground` the chosen
    direction's paper (the plain background its pictures sit on, never a colour a subject is painted
    in) for drawings on a flat paper field, so they already sit on it (a photograph takes no `ground`); collect each with `metamorfiles_image_status { id }`. The step's
-   frame fills as each arrives.
+   frame fills as each arrives. The four are made together, unless they show one thing the brand
+   makes (its product) and no file of it exists yet: then each seed would invent its own build of
+   it, so the seed that shows it whole is made first and reviewed alone, and the other three pass
+   it once it has passed, "Image 1 is the brand's product: take it exactly as it's built, its
+   shape, its parts and how they join", so all four show the same one.
 2. Each seed is one option of the imagery step, titled by what it shows ("The serum close-up"). The
    user uses them all, or has single ones redone or edited first ("Redo the serum close-up", "Edit
    the serum close-up …: warmer light"), each the seed's new take with `replaces` (`SKILL.md`,
