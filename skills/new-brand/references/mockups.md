@@ -6,11 +6,9 @@ whole system at a glance. They are presentation, never the brand's imagery.
 
 ## Which three
 
-Three shots, from the touchpoints the research found (`research.md`), and among them anything the
-user asked to see (the brief's "What they asked for"), as they described it. Each shows a different
-part of the system. Only products the brief names: a shot never invents one, and a business with
-none to show gives its shots to what it uses besides (a sign, merch, a placement). How each shot is
-chosen, designed and made: the `mockup` skill.
+Three shots, each a different part of the system, among them anything the user asked to see (the
+brief's "What they asked for"), as they described it. How each object is chosen, designed and made:
+the `mockup` skill.
 
 ## Make them
 

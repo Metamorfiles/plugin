@@ -33,12 +33,12 @@ only when the user asks.
 Printed in flat colour: traced as step 2 says.
 
 Which way a mockup's design is made, drawn whole by the image model or set as a page here, the
-`mockup` skill decides (step 2).
+`mockup` skill decides (step 3).
 
 ## With the logo
 
 ```
-- [ ] 1. The piece planned: its idea, its face, its hierarchy, its zones
+- [ ] 1. The piece planned: its idea, its face, its words, where the type goes
 - [ ] 2. The picture painted by the image model, with calm room for the type
 - [ ] 3. Composed as a page: the picture full bleed, the real logo and type on it
 - [ ] 4. Its check errors fixed, reviewed as its page, then exported (a mockup's face brought into the brand)
@@ -59,13 +59,10 @@ decide, as a packaging designer would, in your notes:
 - **The category's codes.** How packaging in this category looks on a shelf, and which code the
   brand keeps or breaks (the brief's research, `references/research.md` of the `new-brand` skill).
   The picture's kind follows: an illustration, a repeat pattern, a scene, or a photograph.
-- **The hierarchy,** read from a shelf or across a room: the brand, then what the product is (its
-  name or variant), then only the other words the brief and the brand give, its lines in its voice
-  among them. A fact not supplied (a person's name, a price, a figure, an ingredient, a claim) is
-  left out of the line; the line itself is still written, in the voice. One hero.
-- **The zones.** Where the idea puts the logo and the words, and where the picture has the stage,
-  in plain positions ("the top third calm for the logo, the picture's stage below it, a clear band at the foot for the product's name"):
-  Studio sets the type there, so the picture has to leave that room.
+- **The words,** and which one leads: what the user gave, as they gave it, and everything else
+  written freely in the brand's voice.
+- **Where the type goes.** Where the idea puts the logo and the words, in plain positions: Studio
+  sets the type there, so the picture has to leave that room.
 
 ### 2. The picture
 
@@ -80,7 +77,7 @@ returned as the image's value.
 - **In the brand's imagery style,** with the style references `references/images.md` of the
   `studio` skill allows ("The prompt", References).
 - **No words, letters, numbers, logos or labels in it,** asked for plainly: they are set in step 3.
-- **The zones in the prompt,** as part of what the picture shows (its Scene): where its subject sits,
+- **Where the type goes, in the prompt,** as part of what the picture shows (its Scene): where its subject sits,
   and what stays calm and open there for the logo and the type. A picture that fills every corner
   leaves the type nowhere to go.
 - **The brand's colours as its guide,** named as the brand names them; the picture may bring
@@ -100,8 +97,8 @@ own fonts and tokens (`var(--brand-…)`, files from `../../brand/…`).
 - The picture as it came back, fitted as `references/images.md` of the `studio` skill says
   ("Generate and place, edit or redraw").
 - The logo at the size this object carries it, in the version made for the ground it sits on.
-- Every word from the hierarchy (step 1), real.
-- Type sits straight on the calm zones the picture left.
+- Every word from step 1.
+- Type sits straight on the calm places the picture left.
 - Margins and bleed as `references/print.md` of the `studio` skill says.
 
 ### 4. Review, then export

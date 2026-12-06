@@ -75,13 +75,17 @@ labelled lines, in this order, each holding only its own:
      (`templates/brand-board#<folder>`, such as `templates/brand-board#refs`): "Image 2 is the
      brand's image library: take only its drawing style, palette and texture; never copy its
      subjects or compositions";
-   - a product or a source image: what must stay exactly as it is.
+   - the brand's product: its sheet, once a new brand has one (the imagery step's `product`;
+     `references/imagery.md` of the `new-brand` skill): "Image 1 is the brand's product, from every
+     side: take it exactly as it's built". Studio adds its lines, so the prompt names it ("the
+     serum bottle from image 1") and never describes its build again;
+   - a source image: what must stay exactly as it is.
 
    A generated image is a reference only once the user approved it or the reviewer passed it, since
    an unchecked image carries its faults into the next, and copies of copies drift: the chosen
-   seeds, the passed character sheet, a passed flat design, and the library's pictures the `library` review
+   seeds, the passed character sheet, the passed product sheet, a passed flat design, and the library's pictures the `library` review
    has passed. A library picture not passed yet is never a reference: until then a new brand's
-   mockups and their flats take only the chosen seeds and the character sheet. The image an edit changes is its own image 1, not a reference, so this never stops a fix.
+   mockups and their flats take only the chosen seeds, the character sheet and the product sheet. The image an edit changes is its own image 1, not a reference, so this never stops a fix.
 2. **What it is:** the medium and the use in one line, which set how real or drawn and how
    finished the model makes it: "A photorealistic photograph for Lumen's spring launch post", "A flat
    poster illustration for a carousel slide".
@@ -93,7 +97,7 @@ labelled lines, in this order, each holding only its own:
      character: what it does and feels, in one line, then its Character lines pasted whole. Where
      one thing joins another (a cable and its port, a lid and its jar, a strap and its bag), say
      where it joins, as a real one of that kind has it, in plain words rather than a real product's
-     name: a model guesses any join left open. A prop the moment doesn't need stays out.
+     name: a model guesses any join left open. The product's own joins are its lines', given with its sheet. A prop the moment doesn't need stays out.
    - **The shot:** how close (close-up, medium, wide, top-down), the camera's height and angle, for a
      photograph the lens, a figure's framing ("full body, feet included", "from the waist up"),
      where the subject sits in the frame and what fills the rest. The type's room is part of what the
