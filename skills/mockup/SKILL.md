@@ -6,129 +6,115 @@ license: MIT
 
 # Mockups
 
-A mockup is a real photograph of a real brand product. The image model makes it whole, from one
-prompt and the brand's files as references: nothing is ever pasted or placed onto a photograph.
-
-The image model is a capable packaging and merchandise designer. Given a brief (what the object
-must do, its idea, its shape and how it's made, what it carries), it composes the design around the
-idea, made in the object's own material, as a design studio would. Given a layout, it draws the
-layout: parts placed one by one, each where the prompt puts it, read as parts stacked. So work as
-the client who briefs that designer: decide what each object must do and answer what a designer
-would ask before starting, from everything the brand has (its guide, logo files, character,
-imagery, palette, type and voice), and leave the composition to the model.
+A mockup shows how the brand's look and design ideas come out on a real object, as a real
+photograph. The image model makes it whole, from one prompt and the brand's files as references:
+nothing is ever pasted or placed onto a photograph.
 
 ## Checklist
 
 ```
-- [ ] 1. The shots: one idea each, from the brand's world
-- [ ] 2. Each object's brief in your notes before any image: the best of its kind, the idea, the object, what it carries, its style
-- [ ] 3. Each image made whole from its brief, all together
-- [ ] 4. Reviewed; each image fixed once per look, every must fix together: an edit when only a word or the logo is wrong, else made again
+- [ ] 1. The brand's references and files looked at
+- [ ] 2. The objects and their words
+- [ ] 3. Each object's design, from the best of its kind, a flat first where it needs one
+- [ ] 4. Each image made whole from its prompt, all together
+- [ ] 5. Reviewed; each image fixed once per look, every must fix together: an edit when only a word or the logo is wrong, else made again
 ```
 
-### 1. The shots
+### 1. Look first
 
-Read [references/taste.md](references/taste.md) for what strong packaging photography looks like.
-One idea per photograph, each a different part of the system, from the brand's own world: what it
-really makes and the moments and places it lives in. For skincare made for short mornings: the
-serum on a steamed-up bathroom shelf at seven, one hand reaching in. Each object is shown in a
-moment of its real use, where it lives, since that moment is what makes the shot this brand's. The
-brand's products are one packaging system across the shots, as a real range is; a business with no
-product to show gives its shots to what it uses (a sign, merch, a bag, a placement). People appear
-as cropped hands and arms, a face only when the shot is about a person.
+The brand's references are the bar: they show how its pictures look and what strong work in its
+world looks like. `metamorfiles_get_project` lists the chosen direction's references with what to
+take from each; open them with `metamorfiles_read_file`, with the logo files, the imagery's anchors
+and DESIGN.md, before writing anything.
 
-### 2. Each object's brief
+### 2. The objects and their words
 
-A designer starts by asking about the product, the object, what it must carry, who meets it and the
-style. Answer those for each object in your notes, before any image:
+What the user named is shown as they named it: their products, their range, their flavours, and
+how they said it's made or where it goes. Where
+they named nothing, choose freely whatever shows this brand best: its products as one range, or
+what it uses (a sign, a bag, merch). Words work the same way: what the user gave is used as they
+gave it, and everything else is written freely in the brand's voice, so the user sees what the brand
+could be.
 
-1. **The best of its kind.** Start from the brand's references, which `metamorfiles_get_project`
-   lists with what to take from each, and when none shows this kind of object, search for it,
-   `metamorfiles_search_references { query: "skincare packaging" }`, and keep the three or four
-   pictures that show the object to look at them:
-   `metamorfiles_collect_references { pictures: ["2.3", "5.1", "7.2"], path: "Skincare packaging" }`.
-   Name in a phrase how the strongest use the object's space (the name set huge as the whole
-   pack's image, one drawing wrapped round it): that phrase is the brief's direction. Their
-   subjects and marks stay theirs.
-2. **The idea.** One graphic idea that carries the whole design, from what only this business has:
-   its name and what it means, its place, what it makes and from what, its rituals and its people.
-   Say it as what of the subject becomes what on the object: "the morning's two minutes become the
-   label's clock face". Weigh two or three ideas of different kinds (a metaphor, an exaggeration,
-   type as the image, the object itself large, a pattern as the material) and keep the strongest
-   for this brand. A sentence that would fit a competitor's object names the category; keep looking
-   until it fits only this one.
-3. **The object and how it's met:** what it is, its size and shape, its material and the surfaces
-   the design takes, how a printer, signwriter or factory really makes the design on it (screen
-   print, embroidery, a printed label, foil, paint on a sign), and where someone meets it: picked
-   from a shelf a few metres away, turned in the hand, worn across a room.
-4. **What it carries:** its words and whether the logo appears. A pack on a shelf usually carries
-   the name so it can be found and bought, while a shirt, a tote or a poster can be all
-   illustration, or carry the name lettered in the illustration's own hand.
-5. **Its style:** the brand's palette, type and imagery as this object takes them, in words, with
-   the files it draws on.
+### 3. The design
 
-How much the brand says on its objects comes from the brief and DESIGN.md's Voice: one brand prints
-only its name, another fills a face with lines in its voice. Real words only: the brand's name, its
-product names (proposed as the `copywriting` skill's Names says when the brief gives none) and its
-lines, from the brief or written in its voice as the `copywriting` skill says. A fact not supplied
-(a person's name, a price, a figure, an ingredient, a claim) is left out of the line; the line
-itself is still written, in the voice.
+Design each object the way its maker would, starting from the best of its kind: look at the
+references that show this kind of object, and when none does, search for it,
+`metamorfiles_search_references { query: "skincare packaging" }`, and keep the three or four pictures
+that show it best,
+`metamorfiles_collect_references { pictures: ["2.3", "5.1", "7.2"], path: "Skincare packaging" }`,
+to open them. Say in your notes how the strongest of them use the object and its making; that is
+where its design starts, while their subjects and marks stay theirs. Then decide what it is and what
+it's made of, how the brand gets onto it (the real method, which sets what the graphic can be and
+how it catches the light), then the design itself. Say the idea, the surfaces it takes and the method; given a list of
+parts and places, the image model places them one by one, and they read as parts stacked.
+
+The design is decided before anything is made, and Studio keeps it with the image as its `plan`:
+`from`, the references of its kind it starts from, and `carries`, the file that carries it onto the
+object (passed in its references too). Studio makes no mockup or flat without one, and a new take
+or an edit keeps it.
 
 Two kinds of design are made before the photograph, as files the photograph is made from:
 
-- **A design seen in more than one shot** (a pack another shot shows too) is drawn flat first, the
-  whole print straight on, on a plain field of the brand's paper colour, so every shot shows the
-  same one. Its prompt is step 3's lines without Scene and Object, its Make line naming the flat
+- **A design drawn flat first,** when it is more than the logo alone (a label, a lid with a rule
+  and a line, a pattern), since otherwise the photograph's prompt is the only place to arrange its
+  parts and the model places them one by one; and when another shot shows it too, so every shot
+  shows the same one. The object straight on, whole, carrying its design, on a plain field of the
+  brand's paper colour. Its prompt is step 4's lines without Scene and Object, its Make line naming the flat
   print:
-  `metamorfiles_generate_image { prompt, references: ["brand/refs/<an anchor>"], width: 1600, height: 1600, ground: "<the paper colour>", folder: "brand/mockups/artwork", name: "serum-label" }`,
+  `metamorfiles_generate_image { prompt, references: ["brand/logos/logo.svg", "brand/refs/<an anchor>"], plan: { from: ["brand/process/references/skincare-packaging/2.jpg", "brand/process/references/skincare-packaging/5.jpg"], carries: "brand/logos/logo.svg" }, width: 1600, height: 1600, ground: "<the paper colour>", folder: "brand/mockups/artwork", name: "serum-label" }`,
   with the files its design draws on as references, and reviewed in the `mockups` queue before any
   photograph is made from it.
 - **A design with more words** than a name and a short line (a label's text, a menu, a poster with
   a paragraph) and a screen are set as a page in code (the `artwork` skill, step 5), since the image
   model redraws longer copy.
 
-### 3. The image
+### 4. The image
 
 All the shots together, each
-`metamorfiles_generate_image { prompt, width: 1600, height: 2000, references: ["brand/refs/<an anchor>"], folder: "brand/mockups", name: "serum-on-shelf", wait: false }`,
+`metamorfiles_generate_image { prompt, width: 1600, height: 2000, references: ["brand/mockups/artwork/serum-label-1a2b3c4d.png", "brand/refs/<an anchor>"], plan: { from: ["brand/process/references/skincare-packaging/2.jpg"], carries: "brand/mockups/artwork/serum-label-1a2b3c4d.png" }, folder: "brand/mockups", name: "serum-on-shelf", wait: false }`,
 collected with `metamorfiles_image_status { id }`, its shape the object's (portrait for a bottle,
-landscape for a sign). The references are the files the design draws on, each with one role: its
-flat or page when it was made first, the logo file it uses when it carries the logo, the character
-sheet, one or two of the imagery's anchors. Which images may go in: `references/images.md` of the
+landscape for a sign). The model draws what it is sent more than the role the words give it, so
+each file is chosen for what it shows: the flat or page when one was made first, else the one of
+the brand's logo files DESIGN.md lists that fits the design and its method (the whole logo, the name
+or the mark alone, in one colour or reversed, as the brand has them), or none when no logo appears;
+the character sheet; one or two of the imagery's anchors. Which images may go in: `references/images.md` of the
 `studio` skill, "The prompt", with its model family's file.
+
+When the object is the brand's product, or the product carries the design (a print on it, a mark
+engraved in it), the product is a picture already passed, and that picture is the object: its sheet,
+or the passed photograph that shows the surface closest, goes first, named in Object and never
+described again, since a model redrawing a product from words builds its own. Where a passed
+photograph already shows that surface at a fitting angle, the mockup is first an edit of it, the
+design made into it in its surface and light and everything else kept:
+`metamorfiles_generate_image { prompt: "Edit image 1: print the wordmark from image 2 in white across the frosted glass of the bottle, following its curve, in this light. Keep the bottle, its pump, the angle and the scene exactly as they are.", references: ["brand/refs/<the passed photograph>", "brand/logos/logo-reversed.svg"], edit: true, plan: { from: ["brand/process/references/<its kind>/1.jpg"], carries: "brand/logos/logo-reversed.svg" }, folder: "brand/mockups", name: "serum-print", width: 1600, height: 2000 }`.
 
 The prompt is the brief written out in plain sentences: the model follows a clear, simple brief
 more closely than a long one, and fills whatever isn't said with its defaults. Write it in short
 labelled lines, in this order, each a sentence or two holding only its own:
 
-- **Make:** what the image is and what the object must do: "A real photograph of Lumen's morning
-  serum, a skincare line made for short mornings; its bottle is designed to be found on a crowded
-  bathroom shelf and read in two seconds."
+- **Make:** what the photograph is: "A real photograph of Lumen's morning serum bottle."
 - **Images:** each by number and the role it plays: "Image 1 is the brand's logo, as the label
-  carries it"; "Image 2 is the brand's illustration: its hand and palette for the label's drawing".
-- **Scene:** a real photograph of a real moment, as someone there would take it: the place (as
-  "Scene" in `references/images.md` of the `studio` skill says), the light and its direction, the
-  camera's distance and angle, and a sign of real use. A studio shot is the one place for studio
-  wording ("professional", "editorial", "cinematic"), since it pulls toward a retouched ad.
+  carries it"; "Image 2 is the brand's photograph: its light, grade and palette for the scene".
+- **Scene:** the setting, light and camera that show the design best, in the look of the brand's
+  imagery and references: the place, the light and its direction, and one shot as `images.md` of
+  the `studio` skill says it ("The shot").
 - **Object:** the complete object as it's really made, with its parts, hardware and materials you
   can feel (a bottle's cap, glass and label stock; a box's folded seams; a tote's handles and
-  stitching), and what is happening: how it sits or is held, the action, and where each thing is
-  once the action is done. The model draws the action's result only when the prompt says it.
-- **Design:** the brief: the idea, the direction, the surfaces the design takes and how it's made
-  (printed into the label stock, stitched in thread, pressed foil, the logo too when it appears),
-  and its style, for the model to compose: "The design takes the whole label: the morning's two
-  minutes become a clock face drawn in the brand's loose ink line, screen printed on uncoated
-  stock." A design made first is image 1, shown as it is, made into the object: following its
-  curve, grain or folds, in the scene's light. A design described as made into the object is drawn
-  as part of it; one fenced in by words like "only on the label" is laid over the photograph.
+  stitching), and how it sits or is held. The product is named from its image ("the serum bottle
+  from image 1"), its build its image's.
+- **Design:** the idea, the surfaces it takes and how it's made, the logo too when it appears, and
+  its style, for the model to compose. A design made first is image 1, shown as it is, made into
+  the object: following its curve, grain or folds, in the scene's light. A design described as made
+  into the object is drawn as part of it; one fenced in by words like "only on the label" is laid
+  over the photograph.
 - **Words:** every word that appears, quoted, appearing once; the brand's name spelled letter by
   letter, since a misspelled name is wrong in any material.
 - **Keep:** what was supplied stays as it is, by name: the object's parts, a design made first, and
-  when the logo appears, its word and parts, made in this method. Nothing invented: no claims,
-  figures, other text, logos, badges or watermarks.
+  when the logo appears, its word and parts, made in this method. No other text, logos, badges or
+  watermarks.
 
-
-### 4. Review, and fix
+### 5. Review, and fix
 
 Reviewed as each is made, in the `mockups` queue (the `review` skill).
 A piece changes only for a must fix or the user's word, and an image gets one new take for each
@@ -141,10 +127,9 @@ look, every must fix in it together (`references/images.md` of the `studio` skil
 - **Anything else wrong** (a design that isn't part of its object or is made another way than
   named, the object or its physics, a figure): made again from its prompt as a new image, answering
   every must fix the look named (an edit would keep the faulty take's composition), with the line
-  that should have said it rewritten to describe what the photograph shows instead (the design, the
-  object and its moment, or the scene, as step 3 says).
+  that should have said it rewritten to describe what the photograph shows instead. It is made from
+  the same flat; when the design itself is what's wrong, the flat changes first.
 
-A piece looked at twice without
-passing goes to the user as the `review` skill's Run it, step 4, says. Back to an earlier take,
-when the user asks:
+A piece looked at twice without passing goes to the user as the `review` skill's Run it, step 4,
+says. Back to an earlier take, when the user asks:
 `metamorfiles_use_take { step: "image", option: "brand/mockups/serum-on-shelf-1a2b3c4d.png", take: 1 }`.

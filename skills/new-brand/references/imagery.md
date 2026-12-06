@@ -8,6 +8,7 @@ grown from them.
 ## Contents
 - The mode
 - The style block
+- The product
 - Seeds, then anchors
 - The library
 
@@ -45,6 +46,30 @@ paints what in it, are each scene's own.
   depth of field, the grade and grain, the texture of real materials. How close the camera stands,
   from where and on which lens is each scene's shot, so it stays out of the block.
 
+## The product
+
+When the brand's pictures show a thing it makes and no picture of it exists yet, the product is
+settled once, before any seed. Otherwise each picture invents its own build, and one picture from
+one angle leaves its hidden sides for every later picture to guess, each its own way. As with a
+character (`references/sheet.md` of the `character` skill), a model given one picture copies it,
+angle and all; given every side, it learns the thing.
+
+1. **Its lines,** recorded once: its parts, what each is made of and how each joins the next, as
+   one build, with a part the product repeats said once for all of it ("a frosted glass bottle; a
+   white pump screwed onto its neck, its nozzle facing the label"):
+   `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", text: "<its lines>" }] }`.
+   Studio adds them to the sheet's prompt and to every prompt that passes the sheet, so no prompt
+   describes the build again.
+2. **Its sheet:** the product alone and whole, from the sides its pictures will show and close on
+   each join, on a plain field in even light, in one image:
+   `metamorfiles_generate_image { prompt, width: 1536, height: 1024, folder: "brand/product", name: "sheet" }`,
+   the prompt saying only what the sheet is ("A product reference sheet of Lumen's serum bottle:
+   the front, the back, the side, and close on the pump, on plain paper"). Set it,
+   `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", sheet: "<its path>" }] }`,
+   and have it reviewed alone in the `imagery` queue: Studio draws no seed before it passes.
+3. Every picture that shows the product passes the sheet as image 1, "Image 1 is the brand's
+   product, from every side: take it exactly as it's built", and names it without describing it.
+
 ## Seeds, then anchors
 
 1. Make four seeds, each testing the style on a different job the brand's images will
@@ -60,11 +85,7 @@ paints what in it, are each scene's own.
    each at the shape the brand's images will mostly be used at (here 4:5), `ground` the chosen
    direction's paper (the plain background its pictures sit on, never a colour a subject is painted
    in) for drawings on a flat paper field, so they already sit on it (a photograph takes no `ground`); collect each with `metamorfiles_image_status { id }`. The step's
-   frame fills as each arrives. The four are made together, unless they show one thing the brand
-   makes (its product) and no file of it exists yet: then each seed would invent its own build of
-   it, so the seed that shows it whole is made first and reviewed alone, and the other three pass
-   it once it has passed, "Image 1 is the brand's product: take it exactly as it's built, its
-   shape, its parts and how they join", so all four show the same one.
+   frame fills as each arrives. The four are made together, each that shows the product from its sheet (The product).
 2. Each seed is one option of the imagery step, titled by what it shows ("The serum close-up"). The
    user uses them all, or has single ones redone or edited first ("Redo the serum close-up", "Edit
    the serum close-up …: warmer light"), each the seed's new take with `replaces` (`SKILL.md`,
