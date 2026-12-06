@@ -128,7 +128,7 @@ the start, so the board shows it and the `library` review sees it:
    (the `review` skill).
 3. Once they pass, the user chooses:
    `metamorfiles_ask_user { task, role: "designer", question: "Which one is <name>?", options: [{ label: "<title>", recommended: true }, { label: "<title>" }, { label: "<title>" }] }`.
-   The two passed over go to the trash, where they can be brought back:
+   The two passed over are deleted, since the brand keeps only what it uses:
    `metamorfiles_write_file { path: "brand/<name>/<file>", remove: true }`.
 4. The sheet from the chosen drawing (step 5), into the folder as `00-sheet` (`references/sheet.md`),
    reviewed the same way; then `anchors` as step 6 says. New poses come from the sheet
