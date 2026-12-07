@@ -17,11 +17,14 @@ becomes part of the brand only when you add it.
 - Read the word, not the letters: its shape, its pairs, its rhythm, and what could become the idea
   (two letters that could join, a letter that could be replaced, an alternate the face offers).
 
-## The logo face
+## A route's face
 
-The logo's face is chosen for the one word it sets, so it can be louder than anything the brand sets
-as text. Add it with `metamorfiles_add_font { family: "Host Grotesk" }`: the file it returns is the `font`
-the name is set from. In the kit it is named for the logo.
+Each route set in type chooses its own face from the study once its idea is written: a logo's face
+sets one word, so it is chosen for that word and that idea and can be louder than anything the brand
+sets as text, and the user sees each idea in its own letters. In a direction held to one family, the
+routes set that family differently (its width, weight or case). Add a face with
+`metamorfiles_add_font { family: "Host Grotesk" }`: the file it returns is the `font` the name is set
+from. Studio reads the chosen logo's face from its files and keeps it in the kit for the logo.
 
 ## Setting the name
 

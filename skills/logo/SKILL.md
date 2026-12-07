@@ -1,6 +1,6 @@
 ---
 name: logo
-description: Designs a logo in Metamorfiles Studio for a brand that has none: three routes, three different ideas, each made by the method that serves it (drawn whole by the image model and traced, the name set from real fonts with a generated mark or letter, or type alone), then, once the user chooses, its final files. Use for the logo step of a new brand, or when the user asks for a logo, a wordmark, a mark, a symbol, a seal, a badge, a monogram or a lockup for a brand whose DESIGN.md already sets its look. A business with nothing made yet, even when the user asks only for a logo, starts with the new-brand skill, whose logo step this is. Not for a brand that already has a logo, whose official files are never redrawn (the brand skill), unless its owner asks for it drawn again.
+description: Designs a logo in Metamorfiles Studio for a brand that has none: three routes, each a different idea made by a different method (one drawn whole by the image model and traced, one in type alone, one the name set in type with a drawn mark, mascot or letter), then, once the user chooses, its final files. Use for the logo step of a new brand, or when the user asks for a logo, a wordmark, a mark, a symbol, a seal, a badge, a monogram or a lockup for a brand whose DESIGN.md already sets its look. A business with nothing made yet, even when the user asks only for a logo, starts with the new-brand skill, whose logo step this is. Not for a brand that already has a logo, whose official files are never redrawn (the brand skill), unless its owner asks for it drawn again.
 license: MIT
 ---
 
@@ -17,8 +17,8 @@ Copy it into your notes and tick each step as you go:
 ```
 - [ ] 1. The brief and the chosen direction read, its reference images looked at
 - [ ] 2. Type study: the name in the faces the direction suggests and around them
-- [ ] 3. Three ideas: each route's id, idea and composition written before anything is drawn (in a new brand, on the logo step)
-- [ ] 4. Three routes made, each by its method
+- [ ] 3. Three ideas, one for each method: each route's id, idea and composition written before anything is drawn (in a new brand, on the logo step)
+- [ ] 4. Three routes made: one drawn whole, one in type alone, one with a mark
 - [ ] 5. Every route's logo checked, and fixed only for what the check reports
 - [ ] 6. Each route's files: its logo, plus the parts it shows
 - [ ] 7. Routes shown and one recommended
@@ -50,9 +50,12 @@ Study and choose each route's face: `references/wordmark.md`.
 ### 3. Three ideas
 
 Before anything is drawn, write each route's idea and composition in one line in your notes. Three
-different ideas: drawing them from different sources (the name's sound and letters, the product and
-how it's made or used, the place, the people or the feeling it promises) keeps them apart, a habit
-rather than a quota. How studios find such ideas: `references/principles.md` of the `new-brand`
+different ideas, one for each method (step 4): the user chooses between kinds of logo as well as
+ideas, so each idea is found for what its method does best, a drawing, type alone, or type with a
+drawn part. Drawing them from different sources (the name's sound and letters, the product and how
+it's made or used, the place, the people or the feeling it promises) keeps them apart, a habit
+rather than a quota. What the brief asks for (a symbol, a badge, the name on one line) shapes every
+route, each answering it by its own method. How studios find such ideas: `references/principles.md` of the `new-brand`
 skill. The composition says how the logo is built, in words: what leads, and how the other parts
 meet the word (on its baseline, over it, tucked into a letter, or apart from it), and for a mark,
 how it meets the letters (`references/symbol.md`). It's the plan;
@@ -63,7 +66,8 @@ join only when they are part of what the logo physically is, as the ring of a se
 name alone wouldn't make sense to someone meeting it: a line says more on the brand's signs, posts
 and messaging, and can change there without changing the logo. Then read the three together: each comes from this business's own
 reality, each is built its own way (the parts meet differently), and each has letters made for its
-idea, drawn or set in a face chosen and tuned for it (step 4). A route that shares its idea or its build with another is rewritten now, while it is a line.
+idea: drawn, or set in the face its composition names, chosen for it from the type study
+(`references/wordmark.md`, "A route's face"). A route that shares its idea or its build with another is rewritten now, while it is a line.
 
 Each line goes on its route's option as `composition`, for the reviewer; the user sees the route's
 `line`, written for them. Name each route now with one lowercase word, its option's `id` (`list`,
@@ -79,28 +83,30 @@ under its new id (`replaces`).
 
 ### 4. Three routes
 
-Three answers: each route is a different idea, made by the method that serves it, so the user
-chooses between ideas. The three methods below are a toolset, picked for each idea. A fourth route
-is for another idea; a variant of a route (its mark drawn longer, its lockup stacked) stays part of
-that route. An idea the medium can't make (`references/drawn.md` says what the model
-draws well) is replaced by another idea in its place, so three are still shown. Make each to pass the
-Logo route checklist of the `review` skill's Rubric, which the reviewer holds it to.
+Three answers, one by each method, so the user chooses between three kinds of logo as well as three
+ideas. Studio reads each route's method from its files, says it in its reply, and takes the routes
+the user first sees once they hold one of each. A fourth route is for another idea, by any method; a
+variant of a route (its mark drawn longer, its lockup stacked) stays part of that route. An idea its
+method can't make (`references/drawn.md` says what the model draws well) is replaced by another idea
+for the same method, in its place. Make each to pass the Logo route checklist of the `review`
+skill's Rubric, which the reviewer holds it to.
 
-- **Drawn whole by AI.** The image model draws the logo as one drawing: lettering alone, or
-  lettering with a mark, a mascot or ornaments, all in one style. Studio traces it; its supporting
-  words, if the route has them, are set in real type: `references/drawn.md`.
-- **Real fonts with a generated part.** The name set first from real fonts (`references/wordmark.md`),
-  then a mark or mascot drawn to go with it (`references/symbol.md`), now and then a drawn part in
-  a letter's or its mark's place (`references/symbol.md`, "A drawn letter or mark"). A part that stands beside, after or
-  above the name is locked up with it (`references/lockups.md`); one that meets the letters is drawn
-  onto the set word (`references/symbol.md`, "Compose it on the word"). A mascot is briefed with the
-  `character` skill.
-- **Type alone.** The name set straight in its face with kerning, ligatures, alternates and the
-  face's own features, at most one letter moved for a reason, simply arranged, or a seal or
-  monogram when the brand needs one: `references/wordmark.md`, `references/seal.md`.
+- **Drawn whole.** The image model draws the logo as one drawing, its name included: lettering
+  alone, or lettering with a mark, a mascot or ornaments, all in one style. Studio traces it; its
+  supporting words, if the route has them, are set in real type: `references/drawn.md`.
+- **Type alone.** Everything is set from real fonts and Studio's shapes, nothing drawn: the name
+  worked as its idea asks (kerning, spacing, alternates and the face's own features, a letter moved
+  for a reason, its layout and finish), with rules and shapes as its ornaments, or built as a seal,
+  a badge or a monogram: `references/wordmark.md`, `references/seal.md`.
+- **With a mark.** The name set first from real fonts (`references/wordmark.md`), then a part drawn
+  to go with it (`references/symbol.md`): a mark or a mascot, now and then a drawn part in a letter's
+  or its mark's place ("A drawn letter or mark"), or the centre of a seal or badge, whatever its idea
+  asks for (`references/seal.md`). A part that stands beside, after or above the name is locked up
+  with it (`references/lockups.md`); one that meets the letters is drawn onto the set word
+  (`references/symbol.md`, "Compose it on the word"). A mascot is briefed with the `character` skill.
 
-When the user asked for their own logo drawn again, it is one of the routes, its idea their logo
-itself: `references/drawn.md`, "The user's own logo".
+When the user asks for their own logo drawn again, it is redrawn with the change they asked for, as
+the route drawn whole: `references/drawn.md`, "The user's own logo".
 
 ### 5. Check
 
