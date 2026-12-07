@@ -23,8 +23,7 @@ Studio adds only OFL Google Fonts families; a user's own licensed files are the 
 ## Choosing
 
 - **For the idea.** Choose by what the idea needs, then by the face's skeleton (open and humanist,
-  closed and rational, geometric), its contrast and serifs, and its details. The logo step matches
-  its mark to the set word (the `logo` skill), so the face leads.
+  closed and rational, geometric), its contrast and serifs, and its details.
 - **As few faces as the system needs, each with a job.** One family across its weights, widths,
   case and tracking is often the whole system; another face comes in only for a job the first
   can't do (a display face, a workhorse for everything that informs, a mono for data).

@@ -14,7 +14,7 @@ logo the user loves is a reference, never drawn again. When they don't say whose
 whether theirs is kept or drawn again, ask.
 
 A created brand is made the way a studio makes one: real references first, then a direction, a logo
-chosen from three different ideas, imagery from a few approved anchors, and a kit that works in
+chosen from three different ideas, each made a different way, imagery from a few approved anchors, and a kit that works in
 production. The user's taste decides every step. You prepare two or three strong
 options, recommend one with a reason, and do what they choose. You never judge taste for them.
 
@@ -37,7 +37,7 @@ Copy it into your notes and tick each step as you go:
 | Step | You prepare | Speaks as | Read | The user |
 |---|---|---|---|---|
 | 1. Direction | two or three directions, each its references, palette and its faces with their jobs, set in the brand's words | `designer` | `references/research.md`, `references/look.md`, `references/fonts.md` | chooses one, or says what to change or mix |
-| 2. Logo | three routes or more from the chosen direction, three different ideas, each made by the method that serves it (drawn whole by AI, real fonts with a generated part, or type alone) | `designer` | the `logo` skill; the `character` skill for a mascot | chooses one, or asks for another |
+| 2. Logo | three routes or more from the chosen direction, each a different idea made by a different method: one drawn whole by AI, one in type alone, one the name in type with a drawn part | `designer` | the `logo` skill; the `character` skill for a mascot | chooses one, or asks for another |
 | 3. Imagery | the style in words and four seed images | `imager` | `references/imagery.md` | uses them, or has single ones redone |
 | Kit | DESIGN.md and the brand board: the guideline pages and the images | `designer`, `copywriter` for the prose | `brand`, `copywriting` | asks for any change they want |
 | Mockups, last | three shots of the brand on its own objects, on their own board | `designer`, `imager` for the photographs | `references/mockups.md`, the `mockup` skill | redoes one, or picks an earlier take back |
@@ -194,8 +194,8 @@ and adds its drawn mark):
 
 ```
 metamorfiles_change_step { step: "logo", changes: [
-  { do: "option", id: "list", title: "The full list", line: "The name set as the first line of an ingredient list, because Lumen lists every one.", composition: "The name alone, set plainly in the direction's grotesk like a list's heading.", recommended: true },
-  { do: "option", id: "minutes", title: "Two minutes", line: "A dial filled to two minutes beside the name, the morning routine the brand is made for.", composition: "The dial stands before the name, on its baseline, read first." },
+  { do: "option", id: "list", title: "The full list", line: "The name set as the first line of an ingredient list, because Lumen lists every one.", composition: "The name alone in Schibsted Grotesk bold, set plainly like a list's heading.", recommended: true },
+  { do: "option", id: "minutes", title: "Two minutes", line: "A dial filled to two minutes beside the name, the morning routine the brand is made for.", composition: "The dial stands before the name, set in Host Grotesk, on its baseline, read first." },
   { do: "option", id: "shelf", title: "The shelf", line: "The name resting on the edge of a bathroom shelf, where every Lumen routine starts.", composition: "Drawn whole in one hand-cut style, the name standing on the shelf's line." }
 ] }
 

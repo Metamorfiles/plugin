@@ -9,9 +9,10 @@ belongs to the others.
 - **Expressive lettering draws well**: scripts, chubby, soft, bouncy or hand-cut letters, where the
   hand's irregularity is part of the look.
 - **Precise lettering** (carved or faceted strokes, engraved capitals, fine hairline serifs,
-  perfectly even geometric capitals) is made with real fonts and a generated part, or the idea is
-  replaced by another (`SKILL.md`, step 4): the model draws it nearly right, and a trace keeps
-  every flaw.
+  perfectly even geometric capitals) belongs to the routes set in type: the model draws it nearly
+  right, and a trace keeps every flaw. In a direction whose type is precise, the drawn route finds
+  its idea where a hand shows in the brand's world (its signs, labels, packaging and marks, as the
+  brief's research names them), lettered in a kind the model draws well.
 - **Supporting words** (a tagline, the trade, the place), when the route has them, are set in real
   type and composed with the traced drawing (`lockups.md`).
 
