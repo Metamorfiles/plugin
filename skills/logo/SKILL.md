@@ -54,7 +54,8 @@ different ideas: drawing them from different sources (the name's sound and lette
 how it's made or used, the place, the people or the feeling it promises) keeps them apart, a habit
 rather than a quota. How studios find such ideas: `references/principles.md` of the `new-brand`
 skill. The composition says how the logo is built, in words: what leads, and how the other parts
-meet the word (on its baseline, over it, tucked into a letter, or apart from it). It's the plan;
+meet the word (on its baseline, over it, tucked into a letter, or apart from it), and for a mark,
+how it meets the letters (`references/symbol.md`). It's the plan;
 the made logo settles its proportions. It also says the route's
 words. A logo carries the name, every word of it, and the route decides how they relate: one size,
 or one word leading and another small beside it. Other words (a tagline, the trade, a place, a date)

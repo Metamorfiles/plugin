@@ -36,6 +36,11 @@ and the alternates it has for these letters.
   curve with their line, where bent type reads as WordArt.
 - **A drawn part** in a letter's place or its mark's (an accent, the dot of i or j): `symbol.md`, "A drawn letter or mark".
 
+**After the mark.** When the composition tunes the word to its mark, set the name again once the
+mark is traced, its `weight` or `width` moved toward the mark's weight and proportions (the axes the
+first setting listed), then compose them: the face was chosen before the mark existed, and a word a
+step lighter or wider is often what makes the two one logo.
+
 Every wordmark keeps its settings beside it (`<file>.svg.json`). Change one thing without restating
 the rest: `metamorfiles_make_wordmark { from: "brand/process/logo/minutes-word.svg", kerning: { "Lu": -0.02 }, output: "brand/process/logo/minutes-word.svg" }`.
 Objects merge key by key, so one kerning pair changes and the others stay.
