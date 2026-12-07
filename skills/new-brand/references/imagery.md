@@ -36,14 +36,14 @@ every image is drawn by the same hand; a prompt holds only its scene. Describe t
 cut-paper shapes in a few colours, little or no shading"; `images.md` of the `studio` skill,
 "The prompt"). The reviewer reads it the same way, as a look to recognise. It holds only how a
 picture looks, since every line of it lands in every prompt: what a picture shows, and which colour
-paints what in it, are each scene's own.
+paints what in it, are each scene's own, and what the product is made of is its lines' (The product).
 - **For illustration:** the line as a look (heavy and even, thin and wavering, like a felt pen), its
   ends and how loose it is; the fills (flat, plus a material colour such as wood when the drawings
   need one); how much light and texture there is; and a calm ground in the brand's paper colour.
 - **Colours** as the look's own treatment of the palette, as `images.md` of the `studio` skill
   says ("The brand's image contract", Style).
 - **For photography:** "real photograph", then the light (hard morning sun, on-camera flash), the
-  depth of field, the grade and grain, the texture of real materials. How close the camera stands,
+  depth of field, the grade and grain, real surfaces rather than a render's sheen. How close the camera stands,
   from where and on which lens is each scene's shot, so it stays out of the block.
 
 ## The product
@@ -56,7 +56,8 @@ angle and all; given every side, it learns the thing.
 
 1. **Its lines,** recorded once: its parts, what each is made of and how each joins the next, as
    one build, with a part the product repeats said once for all of it ("a frosted glass bottle; a
-   white pump screwed onto its neck, its nozzle facing the label"):
+   white pump screwed onto its neck, its nozzle facing the label"), the product as it's made before
+   anything is printed on it, since what goes on it is each mockup's design:
    `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", text: "<its lines>" }] }`.
    Studio adds them to the sheet's prompt and to every prompt that passes the sheet, so no prompt
    describes the build again.

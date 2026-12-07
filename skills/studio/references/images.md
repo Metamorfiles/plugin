@@ -78,7 +78,9 @@ labelled lines, in this order, each holding only its own:
    - the brand's product: its sheet, once a new brand has one (the imagery step's `product`;
      `references/imagery.md` of the `new-brand` skill): "Image 1 is the brand's product, from every
      side: take it exactly as it's built". Studio adds its lines, so the prompt names it ("the
-     serum bottle from image 1") and never describes its build again;
+     serum bottle from image 1") and never describes its build again. The pictures passed beside it
+     for their look show no product, since the model copies a product it's shown, its surface too,
+     over the sheet;
    - a source image: what must stay exactly as it is.
 
    A generated image is a reference only once the user approved it or the reviewer passed it, since
