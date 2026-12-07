@@ -98,7 +98,8 @@ The ways the parts meet, chosen by the brand's world and where the logo will liv
 - **A badge family:** ring, shield, pill, arch, tab and box, each in the same type and line weight.
 - **The name in a shape:** a square, a sticker outline, a scalloped frame.
 
-Strong when the parts share one line weight, each has a size of its own, the space between them is
+Strong when the parts read as one design (one hand, or a reduced picture beside a name plain
+enough not to compete; `symbol.md`), each has a size of its own, the space between them is
 deliberate, and the lockup stays the same in every file.
 
 ## Marks
