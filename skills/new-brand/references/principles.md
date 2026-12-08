@@ -64,17 +64,16 @@ does it keep on purpose?
 
 ## 4. A mark with one idea and one anomaly
 
-The wordmark is the default, with one small anomaly: one changed letter, one glyph, a full stop, a
-cut (the logo's version: `references/taste.md` of the `logo` skill, "The point of view"). A symbol
-belongs to the brand's own device family (principle 6). Marks made from something real (a hand, a
-print, a tear) are made from the real thing and keep its imperfections.
+The wordmark is the default, with one small anomaly: one changed letter, one glyph, a cut (the
+logo's version: `references/taste.md` of the `logo` skill, "The point of view"). A symbol belongs
+to the brand's own device family (principle 6). Marks made from something real (a hand, a print, a
+tear) are made from the real thing and keep its imperfections.
 
 **Ask of the plan:** describe the mark in one sentence. Will it hold in one colour? Is its anomaly
 tied to the idea?
 
 **Studio work:** one anomaly carries the idea, and the mark belongs to the system.
 - `bugg`: the antenna g's.
-- `primer-schools`: the square full stop is the first block.
 - `mozilla`: the flag that becomes the T. rex.
 - `the-modern-dentist`: the logo is one of the tooth windows.
 
