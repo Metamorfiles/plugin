@@ -34,17 +34,17 @@ One paragraph, recorded once on the step before the seeds,
 Studio adds it to every seed and library image, and writes it into the brand's imagery guide, so
 every image is drawn by the same hand; a prompt holds only its scene. Describe the look the way an art director briefs an illustrator, in what it is ("flat
 cut-paper shapes in a few colours, little or no shading"; `images.md` of the `studio` skill,
-"The prompt"). The reviewer reads it the same way, as a look to recognise. It holds only how a
-picture looks, since every line of it lands in every prompt: what a picture shows, and which colour
-paints what in it, are each scene's own, and what the product is made of is its lines' (The product).
-- **For illustration:** the line as a look (heavy and even, thin and wavering, like a felt pen), its
-  ends and how loose it is; the fills (flat, plus a material colour such as wood when the drawings
-  need one); how much light and texture there is; and a calm ground in the brand's paper colour.
-- **Colours** as the look's own treatment of the palette, as `images.md` of the `studio` skill
-  says ("The brand's image contract", Style).
-- **For photography:** "real photograph", then the light (hard morning sun, on-camera flash), the
-  depth of field, the grade and grain, real surfaces rather than a render's sheen. How close the camera stands,
-  from where and on which lens is each scene's shot, so it stays out of the block.
+"The prompt"). The reviewer reads it the same way, as a look to recognise.
+
+Write what would be true of any picture of this brand, with or without people or the product in it:
+its medium and technique, its light, how it treats the palette's colours, its texture and finish,
+how forms are rendered, its space and its mood. For a drawing that includes the line (heavy and
+even, thin and wavering, like a felt pen) and the ground in the brand's paper colour; for a
+photograph, "real photograph", then the light (hard morning sun, on-camera flash), the depth of
+field, the grade and the grain. Every line of the block lands in every prompt, so anything in it
+that belongs to one picture would be drawn into all of them: what a picture shows, which colour
+paints what in it, and the camera's place and lens are each scene's own, and what the product is
+made of is its lines' (The product).
 
 ## The product
 
@@ -102,7 +102,8 @@ angle and all; given every side, it learns the thing.
 
 ## The library
 
-Grow six to ten images from the anchors into `brand/refs/`, the library folder:
+The library is the look every later picture of the brand is shown, so it carries the style across
+the subjects and scales the brand's pieces will need. Grow six to ten images from the anchors into `brand/refs/`, the library folder:
 `metamorfiles_generate_image { prompt, width, height, references: ["brand/refs/<anchor>", ...], folder: "brand/refs", wait: false }`.
 Studio gives each the seeds' ground. Each is made at the shape
 it will be used at (1024 × 1024 for a spot, 1600 × 2000 for a 4:5 scene):

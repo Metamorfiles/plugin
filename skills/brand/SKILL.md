@@ -23,8 +23,8 @@ Your goal is a complete board the user can use, quickly. Three principles:
 4. Take the values from each source as described below.
 5. Write the guide with `metamorfiles_change_guide`, as [references/design-md.md](references/design-md.md) says (read it before): the tokens set one key at a time, then each section in the copywriter's words. Set `name` to the brand's own name, so the control panel and the kit agree.
 6. Read the check in the result. A change that would leave an error writes nothing and names the error: correct it in your call and send it again. Warnings starting with `design.md lint` come from the official linter: fix them in the tokens. Where the brand's own values stand (a pair fit for large type only), the warning stays, and that colour's line in Colors says what the colour carries, in the copywriter's words.
-7. Studio draws the brand's guideline pages from DESIGN.md and the folders, one 16:9 page each; `metamorfiles_get_project` lists them. Get each page's check findings with `metamorfiles_render_preview { item: "templates/brand-board", format: "cover" }` and fix every check error through DESIGN.md and the folders before moving on; their look is the review's (step 8). An error you can't fix through DESIGN.md is a Studio defect: tell the user plainly before moving on.
-8. Get the `guideline` review with the `review` skill before you present anything, and the `library` review when the brand brought pictures of its own; fix each **must fix** through DESIGN.md or the files.
+7. Studio draws the brand's guideline pages from DESIGN.md and the folders, one 16:9 page each; `metamorfiles_get_project` lists them. Get each page's check findings with `metamorfiles_render_preview { item: "templates/brand-board", format: "cover" }` and fix every check error through DESIGN.md and the folders before moving on. An error you can't fix through DESIGN.md is a Studio defect: tell the user plainly before moving on.
+8. When the brand brought pictures of its own, get the `library` review with the `review` skill before you present anything; fix each **must fix** through the files.
 9. Ask what the team should make, before any image is generated, as "What the team makes next" says. Make what the user chooses, and have it reviewed.
 10. Present it as [references/presenting.md](references/presenting.md) says; read it before you write the message.
 
@@ -53,9 +53,10 @@ differs:
 - Its own pictures stay its anchors: the seeds are new pictures in their look, never its products
   made up.
 
-Ask with `metamorfiles_ask_user { task, step: "imagery", say: "<what each seed shows>" }` once the `imagery` queue has passed. Then
-the library, `brand/imagery-guide.md`, the folder in `assets` and DESIGN.md's Imagery section, as
-"In the kit" of that file says.
+Ask with `metamorfiles_ask_user { task, step: "imagery", say: "<what each seed shows>" }` once the `imagery` queue has passed. Studio then
+writes `brand/imagery-guide.md` and lists the kept seeds among the library's anchors, after the
+brand's own; grow the library as "The library" of that file says, and write DESIGN.md's Imagery
+section with the `copywriting` skill.
 
 ### The brand in use
 

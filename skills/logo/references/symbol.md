@@ -28,8 +28,7 @@ its letters." and image 2's line as below.
 
 Brief a mark as a designer briefs the symbol of a logo: what it is for, its one idea and what makes
 it unexpected, then how it is built (its silhouette, how few shapes, whether it is solid, cut out of
-one shape or one line, how its shapes meet, its corners), and that it holds at the size of an app
-icon. Image models follow a build spelled out far more closely than style words, and a symbol is
+one shape or one line, how its shapes meet, its corners). Image models follow a build spelled out far more closely than style words, and a symbol is
 strong by what it leaves out. Show it the look too: one or two pictures of identities in this
 direction whose symbol is strong, from the references kept for the logo (`SKILL.md`, step 1), each
 given its role, so it learns how such a mark is built and reduced, which words alone don't carry.
@@ -41,7 +40,7 @@ palette and mood. Images 3 and 4 are symbols from other identities: take how the
 reduced, never their idea or shapes.
 The symbol of Lumen's logo, for a skincare brand, on a transparent background, centred with space around it.
 Idea: <the one idea, and what is unexpected in it>.
-Built from: <its silhouette, how few shapes and how they meet, solid, cut out or one line, its corners>; it reads at the size of an app icon.
+Built from: <its silhouette, how few shapes and how they meet, solid, cut out or one line, its corners>.
 Style: <from the chosen direction>, flat vector artwork like a brand designer's final logo file.
 Colours: <each hex and what it paints>, flat.
 The symbol alone, with no letters or words around it.

@@ -16,10 +16,9 @@ Studio keeps every image whole, as the model made it: it never crops a file to f
 
 Read `brand/imagery-guide.md` before any prompt: it's what every image of this brand shares, written
 when the brand was made. Its sections:
-- **Style:** one paragraph describing the look: the medium, the light, the grade and the materials,
-  each colour's hex as the ground or material it is. Pasted whole into every prompt, so it holds
-  only how a picture looks; what each picture shows, and which colour paints what in it, is its own
-  Scene.
+- **Style:** the look every picture of the brand shares, written at the imagery step
+  (`references/imagery.md` of the `new-brand` skill, "The style block"). Pasted whole into every
+  prompt; what each picture shows, and which colour paints what in it, is its own Scene.
 - **Character** (a brand with a character): who it is, the one thing that makes it itself, how its
   face is made, its palette and its look, in two or three lines, and that nothing about it changes. Pasted whole into
   every prompt that shows the character, with its character sheet first in the references.
@@ -133,7 +132,7 @@ Then the craft, for every model, and that model family's file for what differs (
 | anything else | [images-other.md](images-other.md) |
 
 - **Concrete words.** Materials, colours as hex tied to what they paint in this picture (DESIGN.md's
-  palette, by its roles: the primary where the picture leads, the others in their parts), shapes: the model knows
+  palette), shapes: the model knows
   #c9785b, not the kit's name "Clay", and praise ("beautiful", "premium") gives it nothing to draw. Keep the scene to what the picture needs; the guide's blocks go
   in as they are.
 - **Ask for what should be there.** Say "an empty street": most models read a bare "no people" as a
@@ -157,7 +156,7 @@ Two examples for Lumen, a photograph and a slide with Dew, its mascot (a mascot 
 > Image 1 is the brand's image library: take only its light, grade and palette; never copy its subjects or compositions.
 > What it is: a photorealistic photograph for Lumen's spring launch post.
 > Scene: one unlabelled serum bottle with a #c9785b cap stands on a warm sandstone ledge by a bathroom window in the early morning, a drop of serum beaded on the stone beside it. A close shot at the ledge's height on a 50mm lens: the bottle stands in the lower right third, and the bare #f6f1ea plaster wall above the ledge fills the upper two thirds. Low sun from the window on the right throws long, soft shadows to the left. Portrait, 4:5.
-> Style: a real photograph in low side light, long soft shadows, shallow depth of field, a muted warm palette, the real texture of stone and glass.
+> Style: a real photograph in low side light, long soft shadows, shallow depth of field, a muted warm grade, fine natural grain.
 > Constraints: clean, unmarked surfaces; one bottle.
 
 > Image 1 is the reference sheet of Dew, the brand's water drop, from every side: keep its identity, anatomy and colours exactly; draw exactly one Dew, in this scene's own pose. Image 2 is the brand's image library: take only its palette and texture; never copy its subjects or compositions.

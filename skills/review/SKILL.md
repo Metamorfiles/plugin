@@ -1,6 +1,6 @@
 ---
 name: review
-description: Gets an independent review of the renders against brand/DESIGN.md, with fixes, from a reviewer that didn't make the design. Use before delivering a new or changed Metamorfiles template, page, repurposed set or brand kit, a new brand's logo, mascot, imagery or mockups, or print artwork; again after any layout change to one; or when the user asks for a design review.
+description: Gets an independent review of the renders against brand/DESIGN.md, with fixes, from a reviewer that didn't make the design. Use before delivering a new or changed Metamorfiles template, page or repurposed set, a brand's logo, mascot, imagery or mockups, or print artwork; again after any layout change to one; or when the user asks for a design review.
 license: MIT
 ---
 
@@ -60,6 +60,7 @@ How the rubric reads, in examples. Hold every look to the same bar:
 - A glass dropper drawn bending where glass can't: **must fix** (Physics).
 - The Lumen wordmark printed on the serum's label, its letters lighter, narrower and more open than its file's, one stroke at another angle and its drawn part a little straighter, every letter and part in place, reading as the logo at the size the photograph shows it: **passes**. The model redraws a logo, and an edit chasing a difference seen only enlarged leaves the photograph worse.
 - The same word printed in another kind of letter at the size shown (light where the logo is heavy, a serif where it's a sans): **must fix** (The logo).
+- A pair of objects whose two sides attach the same way, with a part the angle hides left unseen: **passes**; read an object as its kind is built. Two sides of one pair built differently (one hinged, one fixed): **must fix** (Physics). Compare the two of a pair before naming a fault.
 
 ### Checklists
 
@@ -93,7 +94,7 @@ The one picture every later picture of the product is drawn from, so whatever it
 #### Final logo file
 
 - A cleaned file is its trace: hold it over the trace, `metamorfiles_compare_trace { file: "brand/process/logo/<name>-clean.svg", against: "brand/process/logo/<name>.svg" }`. A part lost or added, or a part redesigned (a shape that changes what the drawing shows), is a must fix; the cleaning (truer edges, straighter stems, even strokes, letters on their shared lines) passes.
-- A file in one ink shows every part the logo shows, each apart from its neighbours at the size the kit uses it. A part lost, merged into another or filled into a silhouette is a must fix on the one-ink version it's made from (the piece's files name it).
+- A file in one ink shows every part the logo shows, each apart from its neighbours. A part lost, merged into another or filled into a silhouette is a must fix on the one-ink version it's made from (the piece's files name it).
 
 #### Mockup
 

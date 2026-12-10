@@ -12,7 +12,7 @@ Each brief adds what is only true of it (`research.md`). These are the floor, no
 - 1. One idea, taken from the business's own reality
 - 2. A position on the category's codes
 - 3. An asset only this brand could own
-- 4. A mark with one idea and one anomaly
+- 4. A mark with one idea
 - 5. One expressive element, one disciplined partner
 - 6. A device that is the mark's own grammar
 - 7. Colour: one owned colour, named
@@ -62,17 +62,17 @@ does it keep on purpose?
 - `helsinki-city`: the wave edge.
 - `jolene`: the child's hand.
 
-## 4. A mark with one idea and one anomaly
+## 4. A mark with one idea
 
-The wordmark is the default, with one small anomaly: one changed letter, one glyph, a cut (the
-logo's version: `references/taste.md` of the `logo` skill, "The point of view"). A symbol belongs
+A logo carries one idea, and the rest of it stays quiet so the idea is what people remember. Which
+part carries it (a letter, the mark, the drawing, the layout) is each route's own (the logo's
+version: `references/taste.md` of the `logo` skill, "The point of view"). A symbol belongs
 to the brand's own device family (principle 6). Marks made from something real (a hand, a print, a
 tear) are made from the real thing and keep its imperfections.
 
-**Ask of the plan:** describe the mark in one sentence. Will it hold in one colour? Is its anomaly
-tied to the idea?
+**Ask of the plan:** describe the mark in one sentence. Will it hold in one colour?
 
-**Studio work:** one anomaly carries the idea, and the mark belongs to the system.
+**Studio work:** one idea carries the mark, and the mark belongs to the system.
 - `bugg`: the antenna g's.
 - `mozilla`: the flag that becomes the T. rex.
 - `the-modern-dentist`: the logo is one of the tooth windows.
