@@ -15,7 +15,6 @@ Voice and Messaging as you write them.
   bottles, the colour people know Lumen by."
 - A concrete reference carries the look: "a bathroom shelf in early light".
 - Colours and type named by their tokens, so values stay in one place: `**Clay** {colors.clay}`.
-- Every measure a real one: px at a stated size, or a share of a named part.
 - The brand's name is text wherever a sentence names it; only where the logo stands is it the logo.
 
 ## Each section
@@ -27,8 +26,7 @@ logo versions and folders are already in its tokens, in the result of every chan
 the kit.
 
 **Overview.** What the brand is, then how it looks and feels in one concrete reference, then one
-paragraph for whoever uses it: what the logo and the look have to do, and what they leave out of
-the category's usual look.
+paragraph for whoever uses it: what the logo and the look have to do.
 
 > A small skincare brand for people with a short morning routine. It looks like a bathroom shelf in
 > early light: warm stone, linen, amber glass, and nothing on it that doesn't need to be there.
@@ -45,12 +43,12 @@ case.
 > **Fraunces**, a warm old-style serif, is Lumen when it speaks large. **Inter**, plain and even,
 > sets everything read closely.
 
-**Imagery.** The look every picture of the brand shares: its medium, its light, its palette and its
-mood. What a picture shows is its own, chosen for the piece it's made for, so the section describes
-how the pictures look and feel, never what they contain.
+**Imagery.** The look every picture of the brand shares, as the imagery step's style block holds it
+(`references/imagery.md` of the `new-brand` skill, "The style block"). What a picture shows is its
+own, chosen for the piece it's made for, so the section describes how the pictures look and feel.
 
-> Photographs in low morning light from the side, with long soft shadows and the muted warm palette
-> of stone, linen and amber glass. Calm and unstaged, as if caught a moment before anyone arrived.
+> Photographs in low morning light from the side, with long soft shadows, a shallow depth of field
+> and a muted warm grade. Calm and unstaged.
 
 **Voice.** A chart: [voice-chart.md](voice-chart.md).
 

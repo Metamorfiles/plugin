@@ -17,16 +17,14 @@ the `character` skill.
 
 - **One idea, one hand.** A logo is one idea drawn by one hand: the letters, the mark, the character
   and every small word look made with the same tool on the same day.
-- **The name comes first.** Most strong logos are the name with one thing changed, and a mark is
-  there for a reason.
+- **The name comes first.** Every route is read as the name first, and a mark is there for a
+  reason.
 - **Boldness in one place.** One loud part (the letters, the character, the swapped letter) held by
   quiet, exact partners (a plain line of small capitals, a thin ring).
 - **Character is a choice.** Uneven widths, a bounce, a cut edge are drawn on purpose and repeated
   with intent, so they read as chosen.
 - **Made for its world.** It already looks like it belongs on this business's pack, box
   or sign.
-- **A family, not a file.** A strong logo comes as a small set: the main lockup, a one-line version,
-  the mark alone, often a seal or tag. Each is the same parts, rearranged.
 
 ## Lettering families
 
@@ -77,13 +75,12 @@ Strong with the rhythm and evenness of a practised hand.
 ## Composition moves
 
 The ways the parts meet, chosen by the brand's world and where the logo will live:
-- **The name alone,** with its one anomaly.
+- **The name alone.**
 - **The mark beside the name,** standing on its baseline: before it, read first, or after it, closing
   the word.
 - **The mark centred above the name,** for a compact or tall mark over a short name.
 - **A letter or its mark swapped for an object that has its shape and still reads as it**
-  (`symbol.md`, "A drawn letter or mark"). The object takes the letters' weight and colour, its
-  details cut out as holes.
+  (`symbol.md`, "A drawn letter or mark"). The object takes the letters' weight and colour.
 - **A letter that becomes the mark:** a letter that is a face, a letter inside a shape, initials
   packed into a shield.
 - **The mark in the stack's empty corner:** two lines of different lengths, the mark filling the gap.
