@@ -4,15 +4,18 @@ The examples come from Lumen Skincare, Studio's fictional example brand.
 
 DESIGN.md is the brand's guideline, written the way a studio writes one for its client: for
 whoever uses the brand (designers, staff, printers, partners) and for the agents that design with
-it, who read it the same way. Its tokens are the values; its prose says what each one is and why. How a piece uses them is
-decided when the piece is designed, for its own goal. The guideline pages print Overview, Imagery,
-Voice and Messaging as you write them.
+it, who read it the same way. Its tokens are the values; its prose says what each one is and why.
+The guideline pages print Overview, Imagery, Voice and Messaging as you write them.
 
 ## How it sounds
 
 - The brand as it is, in the present tense: "Lumen is photographed in low morning light."
 - Each colour, face and part by what it is and where it comes from: "Clay is the amber of the
   bottles, the colour people know Lumen by."
+- Only what is true of every piece. A line in the guide binds everything made after it, so how
+  much of a colour a piece uses, where things sit and what it leaves out stay that piece's
+  decisions: "Clay is the amber of the bottles" is true of all of them, while "Clay only on
+  headings" would hold back the shelf poster that should be all Clay.
 - A concrete reference carries the look: "a bathroom shelf in early light".
 - Colours and type named by their tokens, so values stay in one place: `**Clay** {colors.clay}`.
 - The brand's name is text wherever a sentence names it; only where the logo stands is it the logo.
@@ -26,7 +29,7 @@ logo versions and folders are already in its tokens, in the result of every chan
 the kit.
 
 **Overview.** What the brand is, then how it looks and feels in one concrete reference, then one
-paragraph for whoever uses it: what the logo and the look have to do.
+paragraph on the logo and the look: what each is and the idea behind it.
 
 > A small skincare brand for people with a short morning routine. It looks like a bathroom shelf in
 > early light: warm stone, linen, amber glass, and nothing on it that doesn't need to be there.

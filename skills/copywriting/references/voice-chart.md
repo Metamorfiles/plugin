@@ -47,15 +47,16 @@ would ever write teaches nothing.
 
 ## Tone
 
-Under the chart, three rows. Voice does not change; tone is how it lands in a given
-place.
+Under the chart, three rows. Voice does not change; tone is how the words land in a given
+place: how many, how plain, how warm. A row is about the words alone, since the piece designs its
+own colour and layout.
 
 ```md
 | Context | Tone |
 |---|---|
 | Launch | Plain. Names the product and its one benefit. |
 | Ad | Shorter still. One claim, one price. |
-| Night range | Quieter. Fewer words, lower light. |
+| Night range | Quieter. Fewer words, softer verbs. |
 ```
 
 ## When a brand has no copy to quote
