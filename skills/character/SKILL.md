@@ -80,6 +80,25 @@ the chosen drawing, its sheet and the approved poses into the character's folder
 decided, and lists them. In a brand that has one, it is in the folder already: list its full file
 name second in the folder's `anchors` (`references/poses.md`, "Files").
 
+### 5. The character sheet
+
+As soon as the chosen drawing is there (in a new brand: the mascot chosen, or the character taken
+from the chosen logo), draw the
+**character sheet**: one image of the character from every side and in four poses, made in one
+generation so all eight match. It is the character's reference from then on: every image of it,
+any scene, any pose, any movement, passes the sheet as image 1, and a model that sees the character
+from every side learns the character instead of copying one drawing. The grid, the prompt and
+where it goes: `references/sheet.md`. A single new drawing for the brand's files (a pose for a
+sticker) is made from the sheet too: `references/poses.md`.
+
+### 6. Where it goes
+
+- **In a logo**: composed with the name set in type (`references/lockups.md` of the `logo` skill).
+- **In the imagery**: its folder listed in DESIGN.md `assets` with `kind: character`, the sheet first
+  in its `anchors` and the chosen drawing second, so the brand board shows the sheet first (a new
+  brand's is listed by Studio); its `note` is the team's (`assets.<folder>.note`,
+  `references/design-md.md` of the `brand` skill).
+
 ### In a new brand
 
 When the brand has a mascot (step 8 of the `logo` skill says when). The mascot is decided once the
@@ -133,25 +152,6 @@ the start, so the board shows it and the `library` review sees it:
 4. The sheet from the chosen drawing (step 5), into the folder as `00-sheet` (`references/sheet.md`),
    reviewed the same way; then `anchors` as step 6 says. New poses come from the sheet
    (`references/poses.md`).
-
-### 5. The character sheet
-
-As soon as the chosen drawing is there (in a new brand: the mascot chosen, or the character taken
-from the chosen logo), draw the
-**character sheet**: one image of the character from every side and in four poses, made in one
-generation so all eight match. It is the character's reference from then on: every image of it,
-any scene, any pose, any movement, passes the sheet as image 1, and a model that sees the character
-from every side learns the character instead of copying one drawing. The grid, the prompt and
-where it goes: `references/sheet.md`. A single new drawing for the brand's files (a pose for a
-sticker) is made from the sheet too: `references/poses.md`.
-
-### 6. Where it goes
-
-- **In a logo**: composed with the name set in type (`references/lockups.md` of the `logo` skill).
-- **In the imagery**: its folder listed in DESIGN.md `assets` with `kind: character`, the sheet first
-  in its `anchors` and the chosen drawing second, so the brand board shows the sheet first (a new
-  brand's is listed by Studio); its `note` is the team's (`assets.<folder>.note`,
-  `references/design-md.md` of the `brand` skill).
 
 ## References
 

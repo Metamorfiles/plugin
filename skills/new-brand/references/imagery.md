@@ -73,20 +73,24 @@ angle and all; given every side, it learns the thing.
 
 ## Seeds, then anchors
 
-1. Make four seeds, each testing the style on a different job the brand's images will
-   really do (the touchpoints and the kit's uses: a different subject, scale and framing each), so
-   the user sees whether the style holds across them. Their subjects and props come from the brief's
-   own world: what the business makes and uses, which keeps the category's and the place's clichés
-   out. A character brand's seeds are the character in the brand's moments. Each is written as
-   "The prompt" of `images.md` of the `studio` skill says, and made with
-   `metamorfiles_generate_image { prompt, width: 1600, height: 2000, folder: "brand/process/imagery", ground: "<the direction's paper>", wait: false }`;
-   a character brand's seed passes its sheet, `references: ["<the character sheet>"]`. Studio adds
-   the chosen direction as the last reference, for its palette, light and mood. The logo never goes
-   in, since a model shown a logo draws it into the picture;
-   each at the shape the brand's images will mostly be used at (here 4:5), `ground` the chosen
-   direction's paper (the plain background its pictures sit on, never a colour a subject is painted
-   in) for drawings on a flat paper field, so they already sit on it (a photograph takes no `ground`); collect each with `metamorfiles_image_status { id }`. The step's
-   frame fills as each arrives. The four are made together, each that shows the product from its sheet (The product).
+1. Make four seeds, together:
+   - **What each tests:** a different job the brand's images will really do (the touchpoints and
+     the kit's uses: a different subject, scale and framing each), so the user sees whether the
+     style holds across them. Their subjects and props come from the brief's own world: what the
+     business makes and uses, which keeps the category's and the place's clichés out. A character
+     brand's seeds are the character in the brand's moments.
+   - **The prompt:** written as "The prompt" of `images.md` of the `studio` skill says.
+   - **The call:**
+     `metamorfiles_generate_image { prompt, width: 1600, height: 2000, folder: "brand/process/imagery", ground: "<the direction's paper>", wait: false }`,
+     at the shape the brand's images will mostly be used at (here 4:5). `ground` is the chosen
+     direction's paper (the plain background its pictures sit on, never a colour a subject is
+     painted in), for drawings on a flat paper field, so they already sit on it; a photograph takes
+     no `ground`. A character brand's seed passes its sheet, `references: ["<the character sheet>"]`,
+     and a seed that shows the product passes its sheet (The product). Studio adds the chosen
+     direction as the last reference, for its palette, light and mood. The logo never goes in, since
+     a model shown a logo draws it into the picture.
+   - **Collecting:** each with `metamorfiles_image_status { id }`; the step's frame fills as each
+     arrives.
 2. Each seed is one option of the imagery step, titled by what it shows ("The serum close-up"). The
    user uses them all, or has single ones redone or edited first ("Redo the serum close-up", "Edit
    the serum close-up …: warmer light"), each the seed's new take with `replaces` (`SKILL.md`,

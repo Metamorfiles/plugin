@@ -114,7 +114,7 @@ change that line.
   the recommended one first with its reason, then wait as the `team` skill says ("Choices that
   belong to the user").
 - **Studio records the choice** in the step's file, however the user made it, and the next step's
-  frame appears. Never write `chosen` yourself. The choice is the option as the user saw it, and the
+  frame appears. The choice is the option as the user saw it, and the
   next step is made from it as it is: it changes only when the user asks for a change in their own
   words. The versions its skill makes from it after the choice (a logo's one-ink versions) join it
   as planned.
@@ -144,7 +144,7 @@ change that line.
   lettering's idea), keep what they praised, and say in a line what changed. A new rendering of the
   same ideas doesn't answer it.
 - **Fonts are Studio's to tidy.** It deletes the fonts a brand doesn't use: a direction's when another
-  is chosen, every face the kit doesn't list when the brand is handed over. Never remove a font yourself.
+  is chosen, every face the kit doesn't list when the brand is handed over.
 - **Back to a version they saw is a swap.** "Change it back", "the earlier one was better": put that
   version back, `metamorfiles_use_take { step: "logo", option: "list", take: 1 }` (the earlier
   takes Studio keeps for a route or a seed, 1 the newest), and ask again; any other kit image's (a
@@ -164,8 +164,8 @@ passed it. The reviewer looks at each piece, and at whatever is made again or ch
 word. Studio keeps what waits, piece by piece, in the queues the `review` skill's "When" lists: run
 the `review` skill on each as its pieces are made, and wait for its verdict.
 
-Report the reviewer's turn as the `team` skill says, and fix as step 4 of the `review` skill's Run
-it says, as the role that made the piece. Nothing reaches the user with a must fix standing: Studio
+Report the reviewer's turn as the `team` skill says, and fix as the `review` skill's "After the verdict"
+says, as the role that made the piece. Nothing reaches the user with a must fix standing: Studio
 won't ask a step, or hand the brand over, while a piece waits. The brief and the directions aren't
 reviewed: they are the user's taste.
 

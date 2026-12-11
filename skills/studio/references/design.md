@@ -28,7 +28,7 @@ Fix at the widest level the problem really has. A headline that overflows in eve
 
 ## What a render is for
 
-Render the frames you change (as `references/contract.md` says) for Studio's check findings and for the facts your next decision needs: where a picture's subject sits, for the crop and the type. Never to judge the look: the reviewer judges it (the `review` skill), and once you hand the piece over it changes as that skill's Run it, step 4, says. The judgment you bring is in the plan, before anything is made ("The composition").
+Render the frames you change (as `references/contract.md` says) for Studio's check findings and for the facts your next decision needs: where a picture's subject sits, for the crop and the type. Never to judge the look: the reviewer judges it (the `review` skill), and once you hand the piece over it changes as that skill's "After the verdict" says. The judgment you bring is in the plan, before anything is made ("The composition").
 
 Decide in this order, since a later choice can't rescue an earlier one: the idea, the hierarchy, the composition, the type, the imagery, the colour, the details. Headlines use `text-wrap: balance`. If a line needs a size no type role has, the layout is asking for too much.
 

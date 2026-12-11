@@ -117,7 +117,7 @@ Studio measures and reports: an opaque result, letters the check says the model 
 the result says falls short (a colour of the drawing left out, an area whose colour drifts, a trace
 that strays from its drawing); how to make each again is in `references/vector.md` and
 `references/checks.md`. Its look is the reviewer's to judge. After the review, it changes only as
-the `review` skill's Run it, step 4, says.
+the `review` skill's "After the verdict" says.
 
 ### 6. Each route's files
 

@@ -1,12 +1,12 @@
 ---
 name: review
-description: Gets an independent review of the renders against brand/DESIGN.md, with fixes, from a reviewer that didn't make the design. Use before delivering a new or changed Metamorfiles template, page or repurposed set, a brand's logo, mascot, imagery or mockups, or print artwork; again after any layout change to one; or when the user asks for a design review.
+description: Gets an independent review of the renders against what each piece was meant to be and brand/DESIGN.md, each fix named, from a reviewer that didn't make the design. Use before delivering a new or changed Metamorfiles template, page or repurposed set, a brand's logo, mascot, imagery or mockups, or print artwork; again after any layout change to one; or when the user asks for a design review.
 license: MIT
 ---
 
 # Independent design review
 
-Whoever made a design is the worst judge of it. The review looks only at the rendered images, the check findings and `brand/DESIGN.md`, never at your reasoning.
+Whoever made a design is the worst judge of it. The review judges each rendered piece against what it was meant to be and `brand/DESIGN.md`, from the images and the check findings, never your reasoning, and names each fix.
 
 ## When
 
@@ -27,10 +27,22 @@ Whoever made a design is the worst judge of it. The review looks only at the ren
 2. Hand the review to a reviewer that didn't make the design, and wait for its verdict before you go on: run it in the foreground, one reviewer at a time:
    - **Apps that load the plugin's agents** (Claude Code, Cursor, GitHub Copilot, and OpenCode or Antigravity after `metamorfiles setup`): use the `design-reviewer` agent, in the foreground (in Claude Code, `run_in_background: false`).
    - **ChatGPT desktop app or Codex:** their plugins can't include agents, so spawn a subagent whose instructions are exactly what `metamorfiles_get_guide { name: "design-reviewer" }` returns, started without your conversation (in Codex, `fork_turns: "none"`), and wait for it.
-   - **Anywhere else:** do the review yourself as a separate pass. Judge only the images, the findings and DESIGN.md.
+   - **Anywhere else:** do the review yourself as a separate pass. Judge each piece against what it was meant to be and DESIGN.md, from the images and the findings only.
 3. Give the reviewer only this: the project's absolute path, what to review (`pages/<id>` or `templates/<id>` and, for a change, the frames it touched, or a brand's queue from "When"), the task id when there is one, and for a page or template the sources researched for its facts (each fact with its link and date). The queue gives it the rest.
-4. A piece changes only for a **must fix** or the user's word, in the piece itself: a page or template as `references/design.md` of the `studio` skill says ("Where a change goes"), with a `note` such as "Review fixes: phone pinned to the bottom", a new version of the same item; a new brand's step with `metamorfiles_change_step`; an image or drawing as `references/images.md` of the `studio` skill says ("Edit or redraw"). Then it is looked at again: only what changed waits, and a piece sent back that hasn't changed isn't looked at again. A piece looked at twice without passing, or one whose fix its maker can't make, goes to the user as it is, the reviewer or the maker naming what the reviewer still sees, as the reviewer's view: a step is asked with `cannot`, one plain line on what couldn't be made; a page or template names it in the summary. Studio shows the reviewer's suggestions to the user in its words, on the review in the task's thread: that is their one place, and whatever you say of a piece, in the thread or in your own reply, is the piece as it is. They reach you with the user's own words when the user answers one. With no task, your reply gives them as the reviewer wrote them.
-5. Deliver once, as `SKILL.md` of the `studio` skill says: what the review changed in a line, and one next step for the user (a brand kit's handover: `references/presenting.md` of the `brand` skill). The user doesn't need the review's list.
+
+## After the verdict
+
+A piece changes only for a **must fix** or the user's word, in the piece itself:
+
+- a page or template as `references/design.md` of the `studio` skill says ("Where a change goes"), with a `note` such as "Review fixes: phone pinned to the bottom", a new version of the same item;
+- a new brand's step with `metamorfiles_change_step`;
+- an image or drawing as `references/images.md` of the `studio` skill says ("Edit or redraw").
+
+Then it is looked at again: only what changed waits, and a piece sent back that hasn't changed isn't looked at again. A piece looked at twice without passing, or one whose fix its maker can't make, goes to the user as it is, the reviewer or the maker naming what the reviewer still sees, as the reviewer's view: a step is asked with `cannot`, one plain line on what couldn't be made; a page or template names it in the summary.
+
+Studio shows the reviewer's suggestions to the user in its words, on the review in the task's thread: that is their one place, and whatever you say of a piece, in the thread or in your own reply, is the piece as it is. They reach you with the user's own words when the user answers one. With no task, your reply gives them as the reviewer wrote them.
+
+Deliver once, as `SKILL.md` of the `studio` skill says: what the review changed in a line, and one next step for the user (a brand kit's handover: `references/presenting.md` of the `brand` skill). The user doesn't need the review's list.
 
 ## Rubric
 
@@ -43,7 +55,7 @@ The reviewer works like this:
 3. DESIGN.md is the brand's foundation. A layout or a picture may use any colour its goal needs, and how much of a colour it uses, the case and size of its lines and where things sit are its composition: they pass as the piece's decisions. What a piece keeps exactly is what its checklist names.
 4. Read what each piece was meant to be first, as an art director reads a brief: its prompt, its line or its composition is the plan it was made from, and you judge whether the result carries the plan's idea (words set in a picture are held exactly: Lettering). When it's meant to show what an image it was made from shows (the product's or a character's sheet, the flat design it carries, the picture it's an edit of), the queue sets it beside that image: hold it to that image first, the same part at the same size in both, since a picture can carry every word of its plan and still not be that thing. A fault it shares with that image, which the user approved or the review passed, belongs to that image: it's no must fix of this piece, and you name it once as a suggestion on that image, where it shows in both. Say in one plain sentence what a viewer should see: what kind of picture it is (a photograph, an illustration, a render), what the idea rests on, and how those things meet (what holds, hangs from or runs to what). Then look at that piece on its own, apart from its set: whole first, then closely, before its check findings. The sentence holds or it doesn't: a thing the idea rests on that is missing, or that doesn't meet what it should, fails Subject or Physics. Where the result departs from the plan in a size, a placement, a prop or a detail and the idea still holds, nothing in it contradicting it, it passes as the result's decision, as a difference only in taste does. Judge the look by eye: a size, ratio or count the plan wrote down guided the maker and is no measure for a must fix.
 5. A second look judges the piece whole again, at the same bar as the first and as step 4 says: whether its sentence holds and every item of its checklist, not only whether the first findings were answered, since a fix can answer the words of a finding and leave the fault. A first finding the piece no longer shows is withdrawn; where the fix left a picture worse than its earlier take, say so in your summary. A piece the queue marks as looked at twice goes to the user as it is: say what's still wrong in your summary.
-6. Hold each piece to its kind's checklist below. A failed item is a **must fix**. Nothing else is a must fix.
+6. Hold each piece to the checklist the queue gives for its kind. A failed item is a **must fix**. Nothing else is a must fix.
 7. Anything else worth the user's attention is a **suggestion**, about how the piece serves its own brief and brand: Studio judges a brand on its own, never against other brands. The user reads it beside the piece and weighs it by eye, and a piece that passed stays as it is unless they ask: so a suggestion says what a viewer sees in the piece as it is shown here, and where. Three at most for the whole look, each one sentence, and most looks have none.
 8. A fact only the user can give goes to them: name it once as **needs the user**, in place of a must fix.
 9. The task's decisions, what the user answered or chose, stand: judge the piece with them in place.
@@ -70,7 +82,7 @@ Sample images, library images, mascots, character sheets, mockups, and the pictu
 
 - **Anatomy:** every figure is whole and possible in its pose: no limb, hand, finger or head extra, missing or on the wrong body, also where figures overlap. A part hidden the way a real body hides it (a thumb behind what it holds, fingers curled into a fist), behind something else, or past the frame's edge is right as it is; judge each hand by whether a real hand looks like that in its pose and angle, never by how many fingers show, whatever the plan said.
 - **Physics:** every object is possible and works the way its kind works: it holds together, rests on something, opens where it opens.
-- **Lettering:** every line set in the picture says exactly what it was asked to say, unless the brief gives the words. Read words at the size the picture shows them, and enlarge only to confirm a fault you suspect (`metamorfiles_read_file { path: "<the picture>", region: { x: 0.3, y: 0.4, width: 0.3, height: 0.15 } }`), letter by letter, accents and punctuation included: a stray, missing or doubled mark is a fault, as a misspelled word is.
+- **Lettering:** every line set in the picture says exactly what it was asked to say, as its plan writes it: a made-up name or word is right spelled as its plan writes it. Read words at the size the picture shows them, and enlarge only to confirm a fault you suspect (`metamorfiles_read_file { path: "<the picture>", region: { x: 0.3, y: 0.4, width: 0.3, height: 0.15 } }`), letter by letter, accents and punctuation included: a stray, missing or doubled mark is a fault, as a misspelled word is.
 - **The logo:** a logo in a picture is the image model's redrawing of its file, so open the file, then judge the logo at the size the picture shows it. It is the logo when, at that size, the word, its kind of letters (sans or serif, heavy or light, upright or script, capitals or lowercase), each part of its mark and its colours are the file's. Enlarge only to confirm a fault you saw at that size. The redrawing passes: a letter a little lighter, narrower or more open than the file's within its kind (a heavy sans drawn a step less heavy is still a heavy sans), a curve or a stroke at another angle. A fault at that size: a letter missing, extra, merged or another letter; the word in another kind of letter (a serif for a sans, a light face for a heavy one, capitals for lowercase); a part of the mark missing, added, doubled, merged, moved or another shape; colours other than its own or the ones its plan names, beyond what the light and a print method explain; an effect laid on the artwork (an outline, a glow, a drop shadow). The logo or the name set large, tight, edge to edge, bled or cropped as the composition's idea is design and passes: the logo's clear space guides where a logo is placed, not how a design may use it, and whether that composition is the best one is the user's call.
 - **Subject:** it shows the figures, objects and action its idea rests on, and nothing in it contradicts what the idea means. What was meant as distinct is distinct: each figure or object of a set is its own. A thing it's meant to show as an image it was made from shows it (the brand's product) is that thing as that image shows it, whatever its plan says of it.
 - **Character:** the brand's character is itself, as its sheet shows it, in every figure of a sheet and every picture. In a mockup or a print it stays recognisably itself: a stylisation the design means passes.
@@ -98,7 +110,7 @@ The one picture every later picture of the product is drawn from, so whatever it
 
 #### Mockup
 
-- Looked at before its prompt is read: a viewer can tell what the object is at a glance. An object
+- A viewer who knows nothing of its plan can tell what the object is at a glance. An object
   that reads as another thing fails Subject, whatever its prompt asked.
 - The picture checks above.
 - A logo in it passes **The logo** above, applied the way the shot means it: perspective and the logo turning with its object; the scene's light, shadows, glare and reflections; its surface's curves, folds and creases; cut by the frame or covered by a hand or an object; its method's look (thread and stitches, ink in the fibre, one-colour relief, detail the method can't hold); wear on a used object. Stretched or squashed beyond what its surface's shape explains is a fault.

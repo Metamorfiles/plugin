@@ -117,12 +117,12 @@ labelled lines, in this order, each holding only its own:
 4. **Style:** the style block (the guide's Style), pasted whole: how every picture of the brand looks.
    A new brand's sample and library images get it from Studio, so their prompts leave it out.
 5. **Constraints,** plain and early enough to survive a host that rewrites prompts: "exactly one
-   <the character>", "nothing about <the character> changes: its colours, its one feature, its proportions", "no text
-   or lettering", and anything the scene must not add.
+   <the character>", "nothing about <the character> changes: its colours, its one feature, its proportions", "clean,
+   unmarked surfaces", and anything the scene must not add.
 
 `metamorfiles_generate_image { prompt, width: 1080, height: 700, references: ["brand/<character folder>/<sheet>", "templates/brand-board#refs"] }`
 
-Then the craft, for every model, and that model family's file for what differs (`metamorfiles_image_models` names the default):
+Then the craft, for every model, and that model family's file for what differs: the one `imageModel.notes` names in `metamorfiles_get_project` (`metamorfiles_get_guide` sends it after this file). For any other model:
 
 | The model's id contains | Read |
 | --- | --- |
@@ -163,7 +163,7 @@ Two examples for Lumen, a photograph and a slide with Dew, its mascot (a mascot 
 > What it is: a flat poster illustration for a carousel slide.
 > Scene: Dew wakes up on a bathroom shelf beside an unlabelled serum bottle with a #c9785b cap, mid-stretch, sleepy and pleased with itself. Seen straight on at the shelf's height: Dew and the bottle stand in the lower third, and the plain #f6f1ea wall above the shelf fills the rest. Early light from one soft window on the left. Portrait, 4:5. Dew: a sleepy water drop, wider at the bottom, its point curling like a bed-head curl, body #e9dccb, lids and mouth #3b2e27; nothing about Dew changes.
 > Style: flat poster illustration, an even #1f1a17 outline, flat fills, little or no shading.
-> Constraints: exactly one Dew; nothing about Dew changes: its colours, its curl, its proportions; no text or lettering.
+> Constraints: exactly one Dew; nothing about Dew changes: its colours, its curl, its proportions; clean, unmarked surfaces.
 
 ## Other parties' marks and images
 
@@ -212,5 +212,27 @@ the next shot is given.
 - Pass `width` and `height` as the size the image is used at, and Studio saves the result whole under `assets/`. The model composes for that shape as far as it can, but each source makes only some shapes (its family's file says which), so a slot longer than that, such as a shelf strip or a long banner, gets back a shorter picture. Plan such a slot from the start: its subjects made as cutouts (`transparent: true`) that the layout places and scales, or a picture whose ends are calm ground the slot can lose. For an image several formats show, pass the format it matters most in, and compose with room around the subject so every other format can crop it well. `width` and `height` set the shape only: the pixel size is the source's own, so the same model gives the same size again.
 - The result can be another shape than the one passed, and says so. Fit the design to the image that came back: every subject whole, and any crop only through calm ground or as the composition named it. When it doesn't fit that way, change the slot, or make the picture again in a shape the source makes. When a render's check says a screen piece enlarges it, ask with `metamorfiles_ask_user` whether to keep it, show it smaller, or use a larger file of theirs; on paper, `print.md` says.
 - For choices between directions, make each option as the real thing: the one the user chooses is the image used as it is, since a new one would be a different image.
-- **Edit or redraw.** An image changes only as the `review` skill's Run it, step 4, says. Edit it when its composition works: `metamorfiles_generate_image { prompt: "the cap lies beside the bottle, open side up", width, height, references: ["brand/refs/serum-morning.jpg"], edit: true, folder: "assets" }`, the whole image first in `references`, the prompt saying what changes, where in the picture in place words (the label at the centre, the figure at the bottom right), and what stays exactly as it is. The model makes the change, and its result is the new image, whole: Studio never cuts, pastes or blends a picture. An image gets one edit for each look: every fix for it goes in that edit's prompt, listed together, so an image is never edited twice for one review. Draw it again from its prompt, with the line that caused the fault rewritten, when the idea, the composition, a pose, a body or object drawn in a shape no real one has, or the subject is what's wrong: an edit keeps what's in the image, so a new pose drawn by an edit keeps the old head on a changed body, and a body fixed by an edit keeps its wrong shape. Where the fix lands: a page's or template's picture, a library image it started from included, is a new picture for that piece, `folder: "assets"` (as above), set with `metamorfiles_edit`, so the page gets its version and its review and the library never grows from a piece; a brand image Studio keeps takes of (a sample image, a library image, a mockup, a flat design), when that image itself is fixed, passes `replaces: "<file>"`, so the new image is its next take and Studio keeps the earlier one for the user to pick back (an edit of a sample image or a mockup does this by itself); a logo step's file (a route, a mascot, its sheet), edited under its own name (no `name`), takes its file's place on the step by itself, Studio keeping the version the user saw; a new image made from one (a mascot drawn out of a logo) gets a `name` of its own. A generated image is passed in only as "The prompt" says (References).
 - Place it through the variable's value, the path the result gives exactly as it is (`/assets/<file>.png`, leading slash kept): `metamorfiles_edit { item: "pages/<id>", changes: [{ do: "value", variable: "photo", value: "/assets/<file>.png", variant: "<id>" }] }` for one variant, without `variant` for the whole page, on the template for its default. Then render every format that shows it, for where its subject sits: a crop that works in the post can cut the product in the story. Set each format's crop with the design's `object-position`.
+
+### Edit or redraw
+
+An image changes only as the `review` skill's "After the verdict" says. The model makes the change,
+and its result is the new image, whole: Studio never cuts, pastes or blends a picture. An image gets
+one edit for each look: every fix for it goes in that edit's prompt, listed together, so an image is
+never edited twice for one review.
+
+| | When | How |
+| --- | --- | --- |
+| **Edit** | Its composition works. | `metamorfiles_generate_image { prompt: "the cap lies beside the bottle, open side up", width, height, references: ["brand/refs/serum-morning.jpg"], edit: true, folder: "assets" }`: the whole image first in `references`, the prompt saying what changes, where in the picture in place words (the label at the centre, the figure at the bottom right), and what stays exactly as it is. |
+| **Draw it again** | The idea, the composition, a pose, a body or object drawn in a shape no real one has, or the subject is what's wrong: an edit keeps what's in the image, so a new pose drawn by an edit keeps the old head on a changed body, and a body fixed by an edit keeps its wrong shape. | From its prompt, with the line that caused the fault rewritten. |
+
+Where the fix lands:
+
+| The image | The fix |
+| --- | --- |
+| A page's or template's picture, a library image it started from included | A new picture for that piece, `folder: "assets"` (as above), set with `metamorfiles_edit`, so the page gets its version and its review and the library never grows from a piece. |
+| A brand image Studio keeps takes of (a sample image, a library image, a mockup, a flat design), when that image itself is fixed | It passes `replaces: "<file>"`, so the new image is its next take and Studio keeps the earlier one for the user to pick back (an edit of a sample image or a mockup does this by itself). |
+| A logo step's file (a route, a mascot, its sheet) | Edited under its own name (no `name`), it takes its file's place on the step by itself, Studio keeping the version the user saw. |
+| A new image made from one (a mascot drawn out of a logo) | A `name` of its own. |
+
+A generated image is passed in only as "The prompt" says (References).

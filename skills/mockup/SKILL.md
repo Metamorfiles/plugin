@@ -68,8 +68,8 @@ Two kinds of design are made before the photograph, as files the photograph is m
   with the files its design draws on as references, and reviewed in the `mockups` queue before any
   photograph is made from it.
 - **A design with more words** than a name and a short line (a label's text, a menu, a poster with
-  a paragraph) and a screen are set as a page in code (the `artwork` skill, step 5), since the image
-  model redraws longer copy.
+  a paragraph) and a screen are set as a page in code (the `artwork` skill: steps 1 to 4 for a print,
+  step 5 for a screen), since the image model redraws longer copy.
 
 ### 4. The image
 
@@ -112,8 +112,7 @@ labelled lines, in this order, each a sentence or two holding only its own:
 - **Words:** every word that appears, quoted, appearing once; the brand's name spelled letter by
   letter, since a misspelled name is wrong in any material.
 - **Keep:** what was supplied stays as it is, by name: the object's parts, a design made first, and
-  when the logo appears, its word and parts, made in this method. No other text, logos, badges or
-  watermarks.
+  when the logo appears, its word and parts, made in this method.
 
 ### 5. Review, and fix
 
@@ -131,6 +130,6 @@ look, every must fix in it together (`references/images.md` of the `studio` skil
   that should have said it rewritten to describe what the photograph shows instead. It is made from
   the same flat; when the design itself is what's wrong, the flat changes first.
 
-A piece looked at twice without passing goes to the user as the `review` skill's Run it, step 4,
+A piece looked at twice without passing goes to the user as the `review` skill's "After the verdict"
 says. Back to an earlier take, when the user asks:
 `metamorfiles_use_take { step: "image", option: "brand/mockups/serum-on-shelf-1a2b3c4d.png", take: 1 }`.
