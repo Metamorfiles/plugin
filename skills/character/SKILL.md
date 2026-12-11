@@ -37,8 +37,16 @@ into every prompt for this character: a synonym is a different instruction. A ch
 already exists in a drawing (the user's own logo, or the chosen logo it is taken from) needs no
 brief: its Character lines are written from that drawing and add nothing it doesn't show, since
 every word becomes a part of each drawing of it. They say what the character is; its pose and
-expression in that drawing stay that drawing's. Once the
-kit is written, they are the **Character** section of `brand/imagery-guide.md` (`images.md` of the
+expression in that drawing stay that drawing's.
+
+When the body is a shape that must read as the brand's own in every drawing (a letter of its name,
+an abstract mark, the product's package), the Character lines name that shape as its body: one
+solid shape, the same in every drawing, only tilted, turned or moved whole. It acts with its face,
+the limbs it has and what it holds. An image model shows a pose with the body it's given: asked for
+one that needs joints the body lacks, such as sitting or bending at the waist, it bends the shape
+itself, and a bent letter or mark is no longer the brand's.
+
+Once the kit is written, the Character lines are the **Character** section of `brand/imagery-guide.md` (`images.md` of the
 `studio` skill) and the character folder's `note` in DESIGN.md `assets` (400 characters at most).
 
 ### 2. The look

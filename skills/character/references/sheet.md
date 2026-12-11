@@ -23,7 +23,9 @@ it has when nothing is happening, said in a few words from who it is (a blank fa
 model a blank character); the bottom one gives motion, a seated body, a held object and three
 expressions. Each figure is named by what it is doing and, where the action doesn't say it, how it
 feels: the drawing finds the limbs and the face, and a character built without hands does each with
-what it has. Image 1 is named by what the model takes from it, the character, never its pose: any
+what it has. A body that is a fixed shape without legs (`SKILL.md`, step 1) can't walk, sit or
+cheer without being bent, so its bottom row names each figure by a move of the whole shape in place
+of those words: a hop, resting tipped back, a jump. Image 1 is named by what the model takes from it, the character, never its pose: any
 figure the prompt leaves without its own face and action is copied from image 1, arms and expression
 included.
 The one object is there because holding is that figure's action, and it is said not to be part of
