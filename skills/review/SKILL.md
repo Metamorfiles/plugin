@@ -96,6 +96,7 @@ The one picture every later picture of the product is drawn from, so whatever it
 
 - It shows one build: each part and each join reads one way from every side it shows, and is the same wherever the product repeats it (a pair's two sides, the pieces of a set). A part you'd have to explain to make it fit (a join that could be read two ways) is a must fix: the pictures drawn from it would each read it their own way.
 - It is the product its lines name, every part there, whole, from each side on a plain field.
+- It is a photograph of the real product in its real materials, whatever the brand's pictures look like: a mockup takes the product from it as it is, so a drawn sheet puts a drawing into every mockup.
 
 #### Logo route
 
