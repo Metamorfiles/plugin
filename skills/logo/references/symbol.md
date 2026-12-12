@@ -91,9 +91,9 @@ or a little larger". Then set the wordmark again with it:
 its file under `brand/process/` or `brand/logos/`. Studio sets the part on the letter's own lines
 (baseline to x-height or cap height, centred where the letter stood), or in the mark's place
 (centred where it stood, standing where it sat; `scale` makes a mark larger, growing up from there),
-however the drawing is padded, and spaces it by its own shape. A part in a letter's place also takes
-that letter's weight: Studio widens a lighter solid drawing to it, every detail kept, while a drawing
-of lines keeps its own, since their thickness is the drawing's hand. Its reply says what it did and
-anything left for you to decide, and a mark you list for the route is that letter as the word sets it. It always stays in that place, where a
+however the drawing is padded, and spaces it by its own shape. Studio sets it as drawn, never
+stretched; its reply weighs a part in a letter's place against that letter, and once the logo is
+chosen, its cleaning brings a lighter body to the letter's weight by hand. Its reply says anything
+left for you to decide, and a mark you list for the route is that letter as the word sets it. It always stays in that place, where a
 reader looks for the letter or the mark; `rotate` turns it there, only when the turn is the idea, said
 in the route's `composition`.
