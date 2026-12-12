@@ -42,15 +42,15 @@ Design each object the way its maker would, starting from the best of its kind: 
 `metamorfiles_search_references { query: "skincare packaging" }`, keep the three or four pictures
 that show it best,
 `metamorfiles_collect_references { pictures: ["2.3", "5.1", "7.2"], path: "Skincare packaging" }`,
-and open each whole, `metamorfiles_read_file { path: "brand/process/references/<its project>/2.jpg" }`,
-since a contact sheet shows a picture too small to learn from. A picture of this kind the project
-already holds, or a brand picture that shows the object, is opened the same way. Then decide what it is and what
+which shows each whole, since a contact sheet shows a picture too small to learn from. A picture of
+this kind the project already holds, or a brand picture that shows the object, is opened whole:
+`metamorfiles_read_file { path: "brand/process/references/<its project>/2.jpg" }`. Then decide what it is and what
 it's made of, how the brand gets onto it (the real method, which sets what the graphic can be and
 how it catches the light), then the design itself. Say the idea, the surfaces it takes and the method; given a list of
 parts and places, the image model places them one by one, and they read as parts stacked.
 
 The design is decided before anything is made, and Studio keeps it with the image as its `plan`:
-`from`, the pictures it starts from, each opened while the kit is made; `takes`, one sentence on how
+`from`, the pictures it starts from, each seen whole while the kit is made; `takes`, one sentence on how
 the strongest of them use the object and what the design takes from that, their subjects and marks
 staying theirs (the reviewer reads it); and `carries`, the file that carries it onto the object
 (passed in its references too). Studio makes no mockup or flat without one, and a new take or an
@@ -97,9 +97,10 @@ labelled lines, in this order, each a sentence or two holding only its own:
 - **Images:** each by number and the role it plays: "Image 1 is the brand's product, from every
   side: take it exactly as it's built"; "Image 2 is the label's design, shown as it is"; "Image 3
   is the brand's photograph: its light, grade and palette for the scene".
-- **Scene:** the setting, light and camera that show the design best, in the look of the brand's
-  imagery and references: the place, the light and its direction, and one shot as `images.md` of
-  the `studio` skill says it ("The shot").
+- **Scene:** where the object is seen, its light and the camera, chosen to show the design best in
+  the look of the brand's imagery and references: a place it's really found, or a studio backdrop or
+  set. Written as `images.md` of the `studio` skill writes a Scene ("The prompt", 3): one moment, one
+  shot, and only what that shot holds.
 - **Object:** the complete object as it's really made, with its parts, hardware and materials you
   can feel (a bottle's cap, glass and label stock; a box's folded seams; a tote's handles and
   stitching), and how it sits or is held. The product is named from its image ("the serum bottle

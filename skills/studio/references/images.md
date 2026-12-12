@@ -79,14 +79,14 @@ labelled lines, in this order, each holding only its own:
      side: take it exactly as it's built". Studio adds its lines, so the prompt names it ("the
      serum bottle from image 1") and never describes its build again. The pictures passed beside it
      for their look show no product, since the model copies a product it's shown, its surface too,
-     over the sheet;
+     over the sheet. When every picture of the brand shows the product, the sheet goes alone and words
+     carry the look: the Style block, or a mockup's Scene;
    - a source image: what must stay exactly as it is.
 
    A generated image is a reference only once the user approved it or the reviewer passed it, since
    an unchecked image carries its faults into the next, and copies of copies drift: the chosen
    seeds, the passed character sheet, the passed product sheet, a passed flat design, and the library's pictures the `library` review
-   has passed. A library picture not passed yet is never a reference: until then a new brand's
-   mockups and their flats take only the chosen seeds, the character sheet and the product sheet. The image an edit changes is its own image 1, not a reference, so this never stops a fix.
+   has passed. A library picture not passed yet is never a reference. The image an edit changes is its own image 1, not a reference, so this never stops a fix.
 2. **What it is:** the medium and the use in one line, which set how real or drawn and how
    finished the model makes it: "A photorealistic photograph for Lumen's spring launch post", "A flat
    poster illustration for a carousel slide".
@@ -101,7 +101,10 @@ labelled lines, in this order, each holding only its own:
      name: a model guesses any join left open. The product's own joins are its lines', given with its sheet. A prop the moment doesn't need stays out.
    - **The shot:** how close (close-up, medium, wide, top-down), the camera's height and angle, for a
      photograph the lens, a figure's framing ("full body, feet included", "from the waist up"),
-     where the subject sits in the frame and what fills the rest. The type's room is part of what the
+     where the subject sits in the frame and what fills the rest. How close the shot is sets how much
+     of the place it holds: the model draws every thing the scene names into the frame, so a close
+     shot names the subject, what it stands on and what is behind it, and a place with more in it
+     gets a wider shot. The type's room is part of what the
      camera sees, where the composition put it: "she fills the lower half; the bare plaster wall rises
      above her". What the picture is about faces the camera in the moment as it really happens: a
      thing on one side of an object is shot from that side (a label on a bottle's back can't face a
