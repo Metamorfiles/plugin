@@ -29,8 +29,8 @@ Copy it into your notes and tick each step as you go:
 - [ ] 1. Direction: the brief's research, its three paths recorded, references collected for each, directions written, asked, chosen
 - [ ] 2. Logo: three routes with the `logo` skill, reviewed, asked, chosen; then its step 8: the mascot when the brand has one (`step: "character"`), reviewed
 - [ ] 3. Imagery: mode, style recorded, four seeds, reviewed, asked, anchors kept
-- [ ] Kit: the library started; the guide finished (its sections by the copywriter) while it's drawn
-- [ ] Mockups: three shots (the `mockup` skill), each reviewed as it's made; the library reviewed once it's in
+- [ ] Kit: the library started; the guide finished (its sections by the copywriter) while it's drawn; the library reviewed once it's in
+- [ ] Mockups: three shots (the `mockup` skill), once the library and the final logo files have passed, each reviewed as it's made
 - [ ] Handover: nothing waiting, then finished: true with the summary
 ```
 
@@ -246,11 +246,12 @@ its frame shows each file as it arrives, so the user watches the step come toget
       `copywriting` skill, one change per section, in the file's order (Overview, Colors, Typography,
       Imagery, Voice and Messaging), from the brief's facts and the values the guide holds, and
       hand back to the designer. Its Imagery describes the look of the anchors, which exist already.
-   3. **The mockups,** once the final logo files have passed (`references/final.md` of the
-      `logo` skill), from the guide and the brief
-      (`references/mockups.md`), on their own board, never asked: each started with `wait: false`,
-      collected as it arrives, and reviewed as it's made.
-   4. **The library reviewed** once its pictures are in (`library`).
+   3. **The library reviewed** once its pictures are in (`library`).
+   4. **The mockups,** once the library and the final logo files have passed
+      (`references/final.md` of the `logo` skill), since a mockup takes its look from passed pictures
+      and carries the logo: from the guide and the brief (`references/mockups.md`), on their own
+      board, never asked: each started with `wait: false`, collected as it arrives, and reviewed as
+      it's made.
 
    The brand board then holds it all after the steps, as the brand's guideline pages: the logo,
    colour, type, voice, the images and the mockups. Make no templates or pages but a mockup's flat

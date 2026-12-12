@@ -34,11 +34,12 @@ One paragraph, recorded once on the step before the seeds,
 Studio adds it to every seed and library image, and writes it into the brand's imagery guide, so
 every image is drawn by the same hand; a prompt holds only its scene. Describe the look the way an art director briefs an illustrator, in what it is ("flat
 cut-paper shapes in a few colours, little or no shading"; `images.md` of the `studio` skill,
-"The prompt"). The reviewer reads it the same way, as a look to recognise.
+"The prompt"): a thing the block names tends to be drawn, even when it's named to keep it out.
+The reviewer reads the block as a look to recognise.
 
 Write what would be true of any picture of this brand, with or without people or the product in it:
-its medium and technique, its light, how it treats the palette's colours, its texture and finish,
-how forms are rendered, its space and its mood. For a drawing that includes the line (heavy and
+its medium and technique, its light, how its colour is rendered (flat, washed, true to life, its
+grade), its texture and finish, how forms are rendered, and its mood. For a drawing that includes the line (heavy and
 even, thin and wavering, like a felt pen) and the ground in the brand's paper colour; for a
 photograph, "real photograph", then the light (hard morning sun, on-camera flash), the depth of
 field, the grade and the grain. Every line of the block lands in every prompt, so anything in it
@@ -71,7 +72,10 @@ angle and all; given every side, it learns the thing.
    the prompt saying only what the sheet is ("A studio product photograph of Lumen's serum bottle:
    the front, the back, the side, and close on the pump, on a plain grey backdrop"). Set it,
    `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", sheet: "<its path>" }] }`,
-   and have it reviewed alone in the `imagery` queue: Studio draws no seed before it passes.
+   and have it reviewed alone in the `imagery` queue: Studio draws no seed before it passes. A
+   sheet sent back for a part or a join that reads two ways is fixed in its lines first, the join
+   said so it reads one way (step 1), then drawn again from them, since an edit keeps the build the
+   picture already has.
 3. Every picture that shows the product passes the sheet as image 1, "Image 1 is the brand's
    product, from every side: take it exactly as it's built", and names it without describing it.
 

@@ -41,4 +41,4 @@ files from them:
 `metamorfiles_change_step { step: "logo", changes: [{ do: "versions", versions: [{ file: "brand/process/logo/<file>-ink.svg", of: "brand/process/logo/<file>.svg" }] }] }`
 
 Once every cleaner has replied and nothing is owed, the final files wait for the reviewer in the
-`logo` queue (the `review` skill); the mockups start once they've passed.
+`logo` queue (the `review` skill); the mockups carry them, so no mockup starts before they've passed.
