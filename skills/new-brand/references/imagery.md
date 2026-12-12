@@ -56,16 +56,20 @@ angle and all; given every side, it learns the thing.
 
 1. **Its lines,** recorded once: its parts, what each is made of and how each joins the next, as
    one build, with a part the product repeats said once for all of it ("a frosted glass bottle; a
-   white pump screwed onto its neck, its nozzle facing the label"), the product as it's made before
-   anything is printed on it, since what goes on it is each mockup's design:
+   white pump screwed onto its neck, its nozzle facing the label"), the real product in its real
+   materials as it's made before anything is printed on it, since what goes on it is each mockup's
+   design and how it's drawn is each picture's style:
    `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", text: "<its lines>" }] }`.
    Studio adds them to the sheet's prompt and to every prompt that passes the sheet, so no prompt
    describes the build again.
-2. **Its sheet:** the product alone and whole, from the sides its pictures will show and close on
-   each join, on a plain field in even light, in one image:
+2. **Its sheet:** a studio photograph of the real product alone and whole, from the sides its
+   pictures will show and close on each join, on a plain backdrop in even light, in one image. A
+   photograph whatever the brand's pictures look like: an illustration redraws the product in its
+   own style from it, and a mockup, a photograph of the real thing, takes it as it is, so a drawn
+   sheet would put its drawing into every mockup.
    `metamorfiles_generate_image { prompt, width: 1536, height: 1024, folder: "brand/product", name: "sheet" }`,
-   the prompt saying only what the sheet is ("A product reference sheet of Lumen's serum bottle:
-   the front, the back, the side, and close on the pump, on plain paper"). Set it,
+   the prompt saying only what the sheet is ("A studio product photograph of Lumen's serum bottle:
+   the front, the back, the side, and close on the pump, on a plain grey backdrop"). Set it,
    `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", sheet: "<its path>" }] }`,
    and have it reviewed alone in the `imagery` queue: Studio draws no seed before it passes.
 3. Every picture that shows the product passes the sheet as image 1, "Image 1 is the brand's
