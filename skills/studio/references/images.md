@@ -99,14 +99,20 @@ labelled lines, in this order, each holding only its own:
      one thing joins another (a cable and its port, a lid and its jar, a strap and its bag), say
      where it joins, as a real one of that kind has it, in plain words rather than a real product's
      name: a model guesses any join left open. The product's own joins are its lines', given with its sheet. A prop the moment doesn't need stays out.
-   - **The shot:** how close (close-up, medium, wide, top-down), the camera's height and angle, for a
-     photograph the lens, a figure's framing ("full body, feet included", "from the waist up"),
-     where the subject sits in the frame and what fills the rest. How close the shot is sets how much
-     of the place it holds: the model draws every thing the scene names into the frame, so a close
-     shot names the subject, what it stands on and what is behind it, and a place with more in it
-     gets a wider shot. The type's room is part of what the
-     camera sees, where the composition put it: "she fills the lower half; the bare plaster wall rises
-     above her". What the picture is about faces the camera in the moment as it really happens: a
+   - **The shot:** one camera, said the way a photographer says it on set: how close (close-up,
+     medium, wide, top-down), its height and angle, for a photograph the lens, and a figure's framing
+     ("full body, feet included", "from the waist up"). The frame holds what that camera sees: the
+     model draws every thing the scene names into it, so a close shot names the subject, what it
+     rests on and what is right behind it, and a place with more in it gets a wider shot. A subject
+     shown in part leaves through the frame's edge, and the shot says which ("the bottle's neck runs
+     out of the top of the frame"): a part left open ends wherever the model stops drawing it. The
+     picture is framed for its subject, as a photographer frames it: where the subject sits is said
+     in a word or two (centred, to one side, small in a wide view), and the model frames it. Open
+     ground belongs to a picture made for a piece's slot (`design.md`, "The composition"), where type
+     is set over it or another format crops it: the camera goes where the scene has that ground
+     (wider, higher or lower, the subject to one side), and the shot names it as what it is: "she sits low in the frame,
+     the bare plaster wall rising above her". Room asked for where the subject or its place goes on
+     comes back as a straight cut through them. What the picture is about faces the camera in the moment as it really happens: a
      thing on one side of an object is shot from that side (a label on a bottle's back can't face a
      camera in front of it), or the model bends the object to show both. Then the shape ("portrait, 4:5").
    - **The light:** its direction, softness and time of day; for a night, low-light, neon, rainy or
@@ -154,17 +160,17 @@ Then the craft, for every model, and that model family's file for what differs: 
 
 One exception: a mockup's photograph and its flat designs, whose prompts are the `mockup` skill's.
 
-Two examples for Lumen, a photograph and a slide with Dew, its mascot (a mascot is drawn, even where the brand's imagery is photographs):
+Two examples for Lumen: a photograph framed for its subject, and a slide's picture with Dew, its mascot, made for a slot with the headline set on the wall above (a mascot is drawn, even where the brand's imagery is photographs):
 
 > Image 1 is the brand's image library: take only its light, grade and palette; never copy its subjects or compositions.
 > What it is: a photorealistic photograph for Lumen's spring launch post.
-> Scene: one unlabelled serum bottle with a #c9785b cap stands on a warm sandstone ledge by a bathroom window in the early morning, a drop of serum beaded on the stone beside it. A close shot at the ledge's height on a 50mm lens: the bottle stands in the lower right third, and the bare #f6f1ea plaster wall above the ledge fills the upper two thirds. Low sun from the window on the right throws long, soft shadows to the left. Portrait, 4:5.
+> Scene: one unlabelled serum bottle with a #c9785b cap stands on a warm sandstone ledge by a bathroom window in the early morning, a drop of serum beaded on the stone beside it. A close shot at the ledge's height on an 85mm lens: the bottle whole and centred, the bare #f6f1ea plaster wall soft behind it. Low sun from the window on the right throws long, soft shadows to the left. Portrait, 4:5.
 > Style: a real photograph in low side light, long soft shadows, shallow depth of field, a muted warm grade, fine natural grain.
 > Constraints: clean, unmarked surfaces; one bottle.
 
 > Image 1 is the reference sheet of Dew, the brand's water drop, from every side: keep its identity, anatomy and colours exactly; draw exactly one Dew, in this scene's own pose. Image 2 is the brand's image library: take only its palette and texture; never copy its subjects or compositions.
 > What it is: a flat poster illustration for a carousel slide.
-> Scene: Dew wakes up on a bathroom shelf beside an unlabelled serum bottle with a #c9785b cap, mid-stretch, sleepy and pleased with itself. Seen straight on at the shelf's height: Dew and the bottle stand in the lower third, and the plain #f6f1ea wall above the shelf fills the rest. Early light from one soft window on the left. Portrait, 4:5. Dew: a sleepy water drop, wider at the bottom, its point curling like a bed-head curl, body #e9dccb, lids and mouth #3b2e27; nothing about Dew changes.
+> Scene: Dew wakes up on a bathroom shelf beside an unlabelled serum bottle with a #c9785b cap, mid-stretch, sleepy and pleased with itself. Seen straight on at the shelf's height, wide enough for the plain #f6f1ea wall to rise well above them: Dew and the bottle stand low on the shelf. Early light from one soft window on the left. Portrait, 4:5. Dew: a sleepy water drop, wider at the bottom, its point curling like a bed-head curl, body #e9dccb, lids and mouth #3b2e27; nothing about Dew changes.
 > Style: flat poster illustration, an even #1f1a17 outline, flat fills, little or no shading.
 > Constraints: exactly one Dew; nothing about Dew changes: its colours, its curl, its proportions; clean, unmarked surfaces.
 
