@@ -16,7 +16,8 @@ The guideline pages print Overview, Imagery, Voice and Messaging as you write th
   much of a colour a piece uses, where things sit and what it leaves out stay that piece's
   decisions: "Clay is the amber of the bottles" is true of all of them, while "Clay only on
   headings" would hold back the shelf poster that should be all Clay.
-- A concrete reference carries the look: "a bathroom shelf in early light".
+- The look said as its register, how anything of the brand is set, coloured and lit, so it holds
+  for any piece: "set plainly, like a label, in low morning light".
 - Colours and type named by their tokens, so values stay in one place: `**Clay** {colors.clay}`.
 - The brand's name is text wherever a sentence names it; only where the logo stands is it the logo.
 
@@ -28,11 +29,13 @@ logo versions and folders are already in its tokens, in the result of every chan
 `metamorfiles_get_project`. A section says what those values hold, so every sentence stays true of
 the kit.
 
-**Overview.** What the brand is, then how it looks and feels in one concrete reference, then one
-paragraph on the logo and the look: what each is and the idea behind it.
+**Overview.** What the brand is, then how it looks and feels: its register and the light, colour,
+finish and type that carry it, so a designer can give that look to any picture, object or page; then
+one paragraph on the logo and the look: what each is and the idea behind it.
 
-> A small skincare brand for people with a short morning routine. It looks like a bathroom shelf in
-> early light: warm stone, linen, amber glass, and nothing on it that doesn't need to be there.
+> A small skincare brand for people with a short morning routine. It reads like an honest label:
+> every ingredient set plainly, warm stone and linen tones, the amber of its bottles the one strong
+> colour, its photographs in low morning light.
 
 **Colors.** A line on the palette as a whole, where its colours come from and the one the brand is
 known by, then one line per colour: its name in bold and its token first, then what it is. Give

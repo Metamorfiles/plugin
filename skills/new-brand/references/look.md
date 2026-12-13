@@ -6,7 +6,8 @@ references and set in the brand's own words.
 ## Palettes
 
 Each direction has a complete palette, not a swatch list:
-- **Colours named from the brand's world** (`paper`, `ink`, `clay`), the one the brand is known by
+- **Colours named from the brand's world** (`paper`, `ink`, `clay`), each named so it reads as a
+  colour, since the name travels into the guide and every later piece; the one the brand is known by
   first.
 - **Differ in logic, not in hue.** Each palette's logic comes from its path's source: the place's
   own colours, the product's material, the category's habit reversed. Two palettes one tint apart

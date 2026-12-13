@@ -84,9 +84,11 @@ angle and all; given every side, it learns the thing.
 1. Make four seeds, together:
    - **What each tests:** a different job the brand's images will really do (the touchpoints and
      the kit's uses: a different subject, scale and framing each), so the user sees whether the
-     style holds across them. Their subjects and props come from the brief's own world: what the
-     business makes and uses, which keeps the category's and the place's clichés out. A character
-     brand's seeds are the character in the brand's moments.
+     style holds across them. Their subjects and props are the business's own (what it makes and
+     uses, its people and places, as the brief's research names them), which keeps the category's
+     and the place's clichés out. The chosen direction gives every seed its look, through the style
+     block and its card: every later picture is grown from the seeds the user keeps and copies what
+     they show. A character brand's seeds are the character in the brand's moments.
    - **The prompt:** written as "The prompt" of `images.md` of the `studio` skill says.
    - **The call:**
      `metamorfiles_generate_image { prompt, width: 1600, height: 2000, folder: "brand/process/imagery", ground: "<the direction's paper>", wait: false }`,

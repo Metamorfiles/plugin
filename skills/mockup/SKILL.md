@@ -45,8 +45,10 @@ that show it best,
 which shows each whole, since a contact sheet shows a picture too small to learn from. A picture of
 this kind the project already holds, or a brand picture that shows the object, is opened whole:
 `metamorfiles_read_file { path: "brand/process/references/<its project>/2.jpg" }`. Then decide what it is and what
-it's made of, how the brand gets onto it (the real method, which sets what the graphic can be and
-how it catches the light), then the design itself. Say the idea, the surfaces it takes and the method; given a list of
+it's made of, as real ones of its kind are built, how the brand gets onto it (the real method, which
+sets what the graphic can be and how it catches the light), then the design itself: one idea for the
+object, composed from the brand's logo, type, colours, device, words and imagery in the look
+DESIGN.md's Overview describes. Say the idea, the surfaces it takes and the method; given a list of
 parts and places, the image model places them one by one, and they read as parts stacked.
 
 The design is decided before anything is made, and Studio keeps it with the image as its `plan`:

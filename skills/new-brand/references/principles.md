@@ -32,7 +32,9 @@ from it, so a many-part system feels inevitable.
 
 **Ask of the plan:** say the idea in one sentence, then point to the fact in the brief it comes from.
 
-**Studio work:** the idea is in the construction and generates type, colour, imagery and applications.
+**Studio work:** the idea is in the construction: it shapes the mark, the type, the colour, the device
+and how pictures are taken, and each application wears that system around its own subject and its own
+idea.
 - `now-now`: each letter is a tiny room with a keyhole.
 - `fjord-sauna`: the degree sign replaces the O.
 - `castil`: the typeface is drawn as bent steel tube.

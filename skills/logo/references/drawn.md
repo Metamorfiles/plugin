@@ -19,7 +19,7 @@ belongs to the others.
 ## The prompt
 
 Write the prompt from the chosen direction and the brief, as a designer's brief:
-- the look and feel, in the direction's own terms;
+- the look and feel, in the qualities the direction gives it: its register, line, weight and mood;
 - the lettering, described by its shapes in a designer's words, since the model draws shapes, not
   font names;
 - the layout: how the parts sit together and the space between them;

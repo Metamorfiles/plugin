@@ -31,8 +31,8 @@ For Lumen Skincare, Studio's fictional example brand, handed over the way a desi
 > **Lumen Skincare**: your brand board is in the control panel, http://127.0.0.1:4747/_studio/?item=templates/brand-board
 >
 > Warm paper, ink type and one clay accent, with walnut for the night range. Fraunces carries the
-> headlines, Inter everything that informs. It reads like a bathroom shelf in early light: calm,
-> specific, nothing on it that doesn't need to be there.
+> headlines, Inter everything that informs. It reads like an honest label in low morning light:
+> calm, specific, every ingredient set plainly.
 >
 > **I decided a few things for you.** A dark theme for the night range, built from your walnut and
 > ink, and a spacing scale around the one step your site uses. Say the word and I'll change either.
