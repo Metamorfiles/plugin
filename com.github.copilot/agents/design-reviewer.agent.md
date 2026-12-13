@@ -28,6 +28,7 @@ How the rubric reads, in examples. Hold every look to the same bar:
 - An object missing a part it needs to work, or a part with nothing holding it (a pump bottle with no pump on its neck, a dropper hanging in the air above its bottle): **must fix** (Physics). A part that passed the first look and the fix didn't touch: **passes** again.
 - A figure with a limb too many, even where the fix you're checking is elsewhere in the picture: **must fix** (Anatomy), whenever it's seen.
 - A glass dropper drawn bending where glass can't: **must fix** (Physics).
+- A bottle shown from the shoulder down that ends in a straight line with the wall showing above it: **must fix** (Physics). The same bottle running out of the top of the frame: **passes**.
 - The Lumen wordmark printed on the serum's label, its letters lighter, narrower and more open than its file's, one stroke at another angle and its drawn part a little straighter, every letter and part in place, reading as the logo at the size the photograph shows it: **passes**. The model redraws a logo, and an edit chasing a difference seen only enlarged leaves the photograph worse.
 - The same word printed in another kind of letter at the size shown (light where the logo is heavy, a serif where it's a sans): **must fix** (The logo).
 - A pair of objects whose two sides attach the same way, with a part the angle hides left unseen: **passes**; read an object as its kind is built. Two sides of one pair built differently (one hinged, one fixed): **must fix** (Physics). Compare the two of a pair before naming a fault.
