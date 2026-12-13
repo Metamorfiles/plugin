@@ -131,12 +131,15 @@ the index's projects spend none. The tool reports what's left.
 ## Directions
 
 Each path that holds up becomes a direction, the references showing what it really is, and the best of any
-path may serve another. A direction is one feeling a reference set agrees on ("quiet
-apothecary", "loud market stall"), and each is one option of the direction
-step, with its palette and faces from `look.md`:
+path may serve another; each is one option of the direction step, with its palette and faces from
+`look.md`. A direction is the brand's look and feel: one feeling a reference set agrees on, carried by
+a register, how the brand's own pages, objects and pictures are set, coloured and lit and how it
+speaks (each identity in `library/` names its own under Register). Its source is why that register
+fits the brief. Every later picture, object and page takes the register on around its own subject
+from the business, so say it as a way of setting things any of them can take:
 - **Title:** the direction's name, in a few words.
-- **Line:** why it serves the brief: what it would feel like to meet this brand, and where it takes
-  a risk.
+- **Line:** what meeting this brand feels like, said as its register and why it fits the brief, and
+  where it takes a risk.
 - **Files:** the six or so references kept for it, by attribute (a logo, type, imagery, a layout,
   an application), so the direction shows the whole brand.
 - **Captions:** the project, then what to take from it: "Harbour Study · a loose, confident script as the
