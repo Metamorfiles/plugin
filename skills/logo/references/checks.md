@@ -2,7 +2,7 @@
 
 Studio measures every route's logo when it's given to the logo step, and again after every fix,
 and says what it found in the result. Outside a new brand, measure a logo with
-`metamorfiles_check_logo { file, ground: "#f4f3ef", dark: "#1b1d1f" }`, its ground and the brand's
+`metamorfiles_check_logo { file, ground: "<its ground's hex>", dark: "<the brand's dark hex>" }`, its ground and the brand's
 dark colour. Act on what it reports; the look is the reviewer's (the `review` skill):
 
 | It reports | Fix |

@@ -44,7 +44,7 @@ Pick the one the idea is, and say it in the plan:
 ## The words
 
 - **The header carries the point.** Someone skimming reads only the big line of each slide, so it
-  says the point itself: "Two minutes is the whole routine".
+  says the point itself.
 - **Short:** a header of a few words and a line or two under it. More is two slides.
 - **Something to use on every slide:** a name and what it does, a step, a prompt to copy, a number,
   an example.

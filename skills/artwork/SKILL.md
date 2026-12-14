@@ -67,7 +67,7 @@ decide, as a packaging designer would, in your notes:
 ### 2. The picture
 
 Generate it with
-`metamorfiles_generate_image { prompt, width: 1600, height: 2400, references: ["brand/refs/<an anchor>"], name: "serum-box" }`, written as `references/images.md` of the `studio` skill says ("The prompt": the brand's image contract, which images may go in, and the character sheet first when it appears).
+`metamorfiles_generate_image { prompt, width: 1600, height: 2400, references: ["brand/refs/<an anchor>"], name: "<the face>" }`, written as `references/images.md` of the `studio` skill says ("The prompt": the brand's image contract, which images may go in, and the character sheet first when it appears).
 It saves into `assets/` (or a brand folder given as `folder`), and the page uses the path it
 returned as the image's value.
 
@@ -90,7 +90,7 @@ returned as the image's value.
 
 A one-off face is a page, its design following `references/contract.md` of the `studio` skill, its format the
 piece's printed size in mm with its bleed:
-`metamorfiles_create_page { name: "Serum box face", design: "<the index.html>" }`. The picture full
+`metamorfiles_create_page { name: "<the face>", design: "<the index.html>" }`. The picture full
 bleed as the face's background, and on it the brand's real logo file and its words in the brand's
 own fonts and tokens (`var(--brand-…)`, files from `../../brand/…`).
 

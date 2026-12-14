@@ -9,8 +9,9 @@ A mark and a set name make one logo when they carry one idea and read as one des
 picture placed beside a word. How they meet is the route's to decide, in its composition
 (`SKILL.md`, step 3), and the prompt follows it:
 
-- **In the letters' hand:** the mark shares their weight, ends and corners, as most symbols beside a
-  name do, so the two read as drawn by one hand.
+- **In the letters' hand:** the mark is drawn in the letters' visual medium, their line weight, ends
+  and corners, as most symbols beside a name are, so the two read as drawn by one hand. Image 1
+  (below) shows the model that medium, so the brief describes only the mark itself.
 - **A reduced picture beside a calm name:** an illustrative mark or a character keeps its own line,
   reduced to flat shapes with no shading, and the name stays plain enough not to compete with it.
 - **The word tuned to the mark:** the mark leads, and the name's weight or width is set again to meet
@@ -21,29 +22,43 @@ picture placed beside a word. How they meet is the route's to decide, in its com
 Every part drawn to go with a set name, a mark or a mascot, is drawn with the set name as image 1
 and the chosen direction's card as image 2, each with its role line (a part in a letter's or a
 mark's place is drawn from that letter instead: "A drawn letter or mark"): the model then sees the
-letters it stands beside, which words alone don't carry. A mascot is briefed and prompted with the
-`character` skill, these two images first, with its own line for image 1: "Image 1 is the brand's
-name as it is set: draw <name> to go with it, in its hand (its line weight, ends and corners), never
-its letters." and image 2's line as below.
+letters it stands beside, which words alone don't carry. Image 1's role follows how the composition
+has them meet (above): in the letters' hand, it gives the part their visual medium, their line
+weight, ends and corners; a reduced picture, or a mark the word is tuned to, keeps its own line
+beside them. A mascot is briefed and prompted with the `character` skill, with these two images
+first and the same role lines, naming the character where they name the mark.
 
-Brief a mark as a designer briefs the symbol of a logo: what it is for, its one idea and what makes
-it unexpected, then how it is built (its silhouette, how few shapes, whether it is solid, cut out of
-one shape or one line, how its shapes meet, its corners). Image models follow a build spelled out far more closely than style words, and a symbol is
-strong by what it leaves out. Show it the look too: one or two pictures of identities in this
-direction whose symbol is strong, from the references kept for the logo (`SKILL.md`, step 1), each
-given its role, so it learns how such a mark is built and reduced, which words alone don't carry.
+Brief a mark as OpenAI's image guide briefs a logo, in the order below: the brand, how the mark
+should feel, the shapes that define it, then the shape language every strong mark shares. Describe
+those shapes as the drawing itself, in plain visual words: what it pictures, or for an abstract
+mark its shapes, how they meet and the space between them. An image model draws what the words
+describe, so a part described as the drawing itself comes back as that drawing. Letters the mark
+is built from, an initial or a monogram, go in quotes, as any words an image carries do. Its
+colours are named Studio's way, each hex with what it paints (`references/images.md` of the
+`studio` skill); the ground and finish a drawing to be traced needs, for the model in use, are
+`vector.md`'s ("Drawn to be traced").
+
+A picture from the references kept for the logo (`SKILL.md`, step 1) joins as image 3 when it
+shows another identity's symbol large, in this direction, and image 1 gives the mark no style of its
+own to take (a reduced picture, or a mark the word is tuned to): one style reference at most
+(`references/images.md` of the `studio` skill). Its role is its visual medium. With no such picture,
+the words carry the look alone.
 
 ```
-Image 1 is Lumen's name as it is set: the symbol stands beside it in the logo, <how it meets the
-letters, as the composition says>; never draw its letters. Image 2 is the chosen direction: take its
-palette and mood. Images 3 and 4 are symbols from other identities: take how they are built and
-reduced, never their idea or shapes.
-The symbol of Lumen's logo, for a skincare brand, on a transparent background, centred with space around it.
-Idea: <the one idea, and what is unexpected in it>.
-Built from: <its silhouette, how few shapes and how they meet, solid, cut out or one line, its corners>.
-Style: <from the chosen direction>, flat vector artwork like a brand designer's final logo file.
-Colours: <each hex and what it paints>, flat.
-The symbol alone, with no letters or words around it.
+Image 1 is <name> as it is set, the name this mark stands beside in its logo: <in the letters'
+hand: take its visual medium, its line weight, ends and corners; a reduced picture, or a mark the
+word is tuned to: the mark keeps its own line, drawn to stand beside it>; the logo sets the name
+itself, so draw only the mark described below.
+Image 2 is the chosen direction: take its palette and mood.
+<With a symbol picture: Image 3 is another identity's symbol: take only its visual medium, never
+its idea or its shapes.>
+The mark of the logo for <name>, <what the business is>. It should feel <the qualities the
+direction gives it: its register and mood>.
+The mark: <the shapes that define it, as the drawing itself>.
+Clean, vector-like shapes, a strong silhouette and balanced negative space; simplicity over
+detail, the silhouette still recognisable as what it shows.
+Colours: <each hex and what it paints>.
+<Its ground and finish for the model in use: `vector.md`, "Drawn to be traced".>
 ```
 
 - List every colour it uses in `trace`, the light ones inside it too:
@@ -68,9 +83,9 @@ in the drawing and reports how much of its letters were kept (`checks.md`).
 
 A drawn part can stand in for a letter, or for a letter's mark (an accent, or the dot of i or j),
 while the word still reads at a glance. In a letter's place it works when the object already has
-that letter's simple shape (a round drop for an o) and the letter is neither the name's first nor
-its last, which the eye reads the word by. A mark's place takes a small object (a dropper's bulb
-for an i's dot, a falling drop for an acute). A shape the letter doesn't have goes beside or above the
+that letter's simple shape (a round object for an o) and the letter is neither the name's first nor
+its last, which the eye reads the word by. A mark's place takes a small object, in the dot's
+place or an accent's. A shape the letter doesn't have goes beside or above the
 name instead.
 
 The letter itself is the drawing's guide to its place, size and stroke weight, followed closely but

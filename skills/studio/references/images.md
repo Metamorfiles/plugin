@@ -59,7 +59,7 @@ shares, or the library file and why it already fits.
 Brief the model the way an art director briefs a photographer or an illustrator for one picture:
 what it is for, the moment it shows and where, how it is seen, and how it looks. A brief that holds
 together leaves the model the taste-driven choices inside it; separate rules each get drawn
-literally. One shape for every brand image but a mockup photograph (the `mockup` skill), in short
+literally. One shape for every brand image but those whose prompts another skill writes (below), in short
 labelled lines, in this order, each holding only its own:
 
 1. **References,** numbered, each with its role. The image to keep goes first, since models preserve
@@ -77,7 +77,7 @@ labelled lines, in this order, each holding only its own:
    - the brand's product: its sheet, once a new brand has one (the imagery step's `product`;
      `references/imagery.md` of the `new-brand` skill): "Image 1 is the brand's product, from every
      side: take it exactly as it's built". Studio adds its lines, so the prompt names it ("the
-     serum bottle from image 1") and never describes its build again. The pictures passed beside it
+     <product> from image 1") and never describes its build again. The pictures passed beside it
      for their look show no product, since the model copies a product it's shown, its surface too,
      over the sheet. When every picture of the brand shows the product, the sheet goes alone and words
      carry the look: the Style block, or a mockup's Scene;
@@ -88,7 +88,7 @@ labelled lines, in this order, each holding only its own:
    seeds, the passed character sheet, the passed product sheet, a passed flat design, and the library's pictures the `library` review
    has passed. A library picture not passed yet is never a reference. The image an edit changes is its own image 1, not a reference, so this never stops a fix.
 2. **What it is:** the medium and the use in one line, which set how real or drawn and how
-   finished the model makes it: "A photorealistic photograph for Lumen's spring launch post", "A flat
+   finished the model makes it: "A photorealistic photograph for a launch post", "A flat
    poster illustration for a carousel slide".
 3. **Scene:** the picture as one moment, seen from one place, as the frame's composition decided
    it (`design.md`, "The composition"):
@@ -104,7 +104,7 @@ labelled lines, in this order, each holding only its own:
      ("full body, feet included", "from the waist up"). The frame holds what that camera sees: the
      model draws every thing the scene names into it, so a close shot names the subject, what it
      rests on and what is right behind it, and a place with more in it gets a wider shot. A subject
-     shown in part leaves through the frame's edge, and the shot says which ("the bottle's neck runs
+     shown in part leaves through the frame's edge, and the shot says which ("its top runs
      out of the top of the frame"): a part left open ends wherever the model stops drawing it. The
      picture is framed for its subject, as a photographer frames it: where the subject sits is said
      in a word or two (centred, to one side, small in a wide view), and the model frames it. Open
@@ -113,7 +113,7 @@ labelled lines, in this order, each holding only its own:
      (wider, higher or lower, the subject to one side), and the shot names it as what it is: "she sits low in the frame,
      the bare plaster wall rising above her". Room asked for where the subject or its place goes on
      comes back as a straight cut through them. What the picture is about faces the camera in the moment as it really happens: a
-     thing on one side of an object is shot from that side (a label on a bottle's back can't face a
+     thing on one side of an object is shot from that side (a label on an object's back can't face a
      camera in front of it), or the model bends the object to show both. Then the shape ("portrait, 4:5").
    - **The light:** its direction, softness and time of day; for a night, low-light, neon, rainy or
      wide scene, also its scale, atmosphere and colour, so the mood keeps the picture real.
@@ -142,13 +142,12 @@ Then the craft, for every model, and that model family's file for what differs: 
 
 - **Concrete words.** Materials, colours as hex tied to what they paint in this picture (DESIGN.md's
   palette), shapes: the model knows
-  #c9785b, not the kit's name "Clay", and praise ("beautiful", "premium") gives it nothing to draw. Keep the scene to what the picture needs; the guide's blocks go
+  a hex, not the name the kit gives that colour, and praise ("beautiful", "premium") gives it nothing to draw. Keep the scene to what the picture needs; the guide's blocks go
   in as they are.
 - **Ask for what should be there.** Say "an empty street": most models read a bare "no people" as a
   request for people. Exclusions go on the Constraints line alone. For no text, ask for "clean,
   unmarked surfaces" and write words without quotation marks, since a quoted word is drawn. The images
-  that carry words are a logo drawn whole (`references/drawn.md` of the `logo` skill) and the
-  exception below.
+  that carry words are among those whose prompts another skill writes (below).
 - **One style anchor at most:** given two that compete, the model picks one, and not always yours.
 - **The image carries what the composition decided.** A specific brief is reorganised into the
   sections, not rewritten; a vague one gets only what the picture needs to work. Every person,
@@ -158,21 +157,23 @@ Then the craft, for every model, and that model family's file for what differs: 
   packaging text, a logo or an interface; place the real file in the layout, or pass it as a
   reference with what must stay.
 
-One exception: a mockup's photograph and its flat designs, whose prompts are the `mockup` skill's.
+Images whose prompts another skill writes: a mockup's photograph and its flat designs (the `mockup`
+skill), a logo's drawings (the `logo` skill) and the designs a character is chosen from
+(`references/styles.md` of the `character` skill).
 
-Two examples for Lumen: a photograph framed for its subject, and a slide's picture with Dew, its mascot, made for a slot with the headline set on the wall above (a mascot is drawn, even where the brand's imagery is photographs):
+The shape of two prompts: a photograph framed for its subject, and a slide's picture with the brand's mascot, made for a slot with the headline set on the open ground above it (a mascot is drawn, even where the brand's imagery is photographs):
 
 > Image 1 is the brand's image library: take only its light, grade and palette; never copy its subjects or compositions.
-> What it is: a photorealistic photograph for Lumen's spring launch post.
-> Scene: one unlabelled serum bottle with a #c9785b cap stands on a warm sandstone ledge by a bathroom window in the early morning, a drop of serum beaded on the stone beside it. A close shot at the ledge's height on an 85mm lens: the bottle whole and centred, the bare #f6f1ea plaster wall soft behind it. Low sun from the window on the right throws long, soft shadows to the left. Portrait, 4:5.
-> Style: a real photograph in low side light, long soft shadows, shallow depth of field, a muted warm grade, fine natural grain.
-> Constraints: clean, unmarked surfaces; one bottle.
+> What it is: a photorealistic photograph for <the piece>.
+> Scene: <the subject, where, each thing by its name and each colour as a hex tied to what it paints>. <The shot: how close, its height, the lens; the subject whole, where it sits, and what is right behind it>. <The light: its direction, softness and time of day>. Portrait, 4:5.
+> Style: <the guide's Style, pasted whole>.
+> Constraints: clean, unmarked surfaces; <anything the scene must not add>.
 
-> Image 1 is the reference sheet of Dew, the brand's water drop, from every side: keep its identity, anatomy and colours exactly; draw exactly one Dew, in this scene's own pose. Image 2 is the brand's image library: take only its palette and texture; never copy its subjects or compositions.
+> Image 1 is the reference sheet of <the character>, from every side: keep its identity, anatomy and colours exactly; draw exactly one <the character>, in this scene's own pose. Image 2 is the brand's image library: take only its palette and texture; never copy its subjects or compositions.
 > What it is: a flat poster illustration for a carousel slide.
-> Scene: Dew wakes up on a bathroom shelf beside an unlabelled serum bottle with a #c9785b cap, mid-stretch, sleepy and pleased with itself. Seen straight on at the shelf's height, wide enough for the plain #f6f1ea wall to rise well above them: Dew and the bottle stand low on the shelf. Early light from one soft window on the left. Portrait, 4:5. Dew: a sleepy water drop, wider at the bottom, its point curling like a bed-head curl, body #e9dccb, lids and mouth #3b2e27; nothing about Dew changes.
-> Style: flat poster illustration, an even #1f1a17 outline, flat fills, little or no shading.
-> Constraints: exactly one Dew; nothing about Dew changes: its colours, its curl, its proportions; clean, unmarked surfaces.
+> Scene: <the character>, <what it does and feels, in one line>, <where>. <The shot, wide enough for the open ground the headline is set on, named as what it is, to rise well above the subject, which sits low in the frame>. <The light>. Portrait, 4:5. <The character's lines, pasted whole>.
+> Style: <the guide's Style, pasted whole>.
+> Constraints: exactly one <the character>; nothing about <the character> changes: its colours, its one feature, its proportions; clean, unmarked surfaces.
 
 ## Other parties' marks and images
 
@@ -232,7 +233,7 @@ never edited twice for one review.
 
 | | When | How |
 | --- | --- | --- |
-| **Edit** | Its composition works. | `metamorfiles_generate_image { prompt: "the cap lies beside the bottle, open side up", width, height, references: ["brand/refs/serum-morning.jpg"], edit: true, folder: "assets" }`: the whole image first in `references`, the prompt saying what changes, where in the picture in place words (the label at the centre, the figure at the bottom right), and what stays exactly as it is. |
+| **Edit** | Its composition works. | `metamorfiles_generate_image { prompt: "<what changes, where, and what stays exactly as it is>", width, height, references: ["<the image to edit>"], edit: true, folder: "assets" }`: the whole image first in `references`, the prompt saying what changes, where in the picture in place words (the label at the centre, the figure at the bottom right), and what stays exactly as it is. |
 | **Draw it again** | The idea, the composition, a pose, a body or object drawn in a shape no real one has, or the subject is what's wrong: an edit keeps what's in the image, so a new pose drawn by an edit keeps the old head on a changed body, and a body fixed by an edit keeps its wrong shape. | From its prompt, with the line that caused the fault rewritten. |
 
 Where the fix lands:

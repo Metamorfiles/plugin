@@ -39,9 +39,9 @@ could be.
 ### 3. The design
 
 Design each object the way its maker would, starting from the best of its kind: search for it,
-`metamorfiles_search_references { query: "skincare packaging" }`, keep the three or four pictures
+`metamorfiles_search_references { query: "<the kind of object>" }`, keep the three or four pictures
 that show it best,
-`metamorfiles_collect_references { pictures: ["2.3", "5.1", "7.2"], path: "Skincare packaging" }`,
+`metamorfiles_collect_references { pictures: ["2.3", "5.1", "7.2"], path: "<the kind of object>" }`,
 which shows each whole, since a contact sheet shows a picture too small to learn from. A picture of
 this kind the project already holds, or a brand picture that shows the object, is opened whole:
 `metamorfiles_read_file { path: "brand/process/references/<its project>/2.jpg" }`. Then decide what it is and what
@@ -66,7 +66,7 @@ Two kinds of design are made before the photograph, as files the photograph is m
   shows the same one. The object straight on, whole, carrying its design, on a plain field of the
   brand's paper colour. Its prompt is step 4's lines without Scene and Object, its Make line naming the flat
   print:
-  `metamorfiles_generate_image { prompt, references: ["brand/product/sheet-5e6f7a8b.png", "brand/logos/logo.svg", "brand/refs/<an anchor>"], plan: { from: ["brand/process/references/skincare-packaging/2.jpg", "brand/process/references/skincare-packaging/5.jpg"], takes: "<what the design takes from them>", carries: "brand/logos/logo.svg" }, width: 1600, height: 1600, ground: "<the paper colour>", folder: "brand/mockups/artwork", name: "serum-label" }`,
+  `metamorfiles_generate_image { prompt, references: ["brand/product/sheet-5e6f7a8b.png", "brand/logos/logo.svg", "brand/refs/<an anchor>"], plan: { from: ["brand/process/references/<its project>/2.jpg", "brand/process/references/<its project>/5.jpg"], takes: "<what the design takes from them>", carries: "brand/logos/logo.svg" }, width: 1600, height: 1600, ground: "<the paper colour>", folder: "brand/mockups/artwork", name: "<the design>" }`,
   with the files its design draws on as references, and reviewed in the `mockups` queue before any
   photograph is made from it.
 - **A design with more words** than a name and a short line (a label's text, a menu, a poster with
@@ -76,7 +76,7 @@ Two kinds of design are made before the photograph, as files the photograph is m
 ### 4. The image
 
 All the shots together, each
-`metamorfiles_generate_image { prompt, width: 1600, height: 2000, references: ["brand/product/sheet-5e6f7a8b.png", "brand/mockups/artwork/serum-label-1a2b3c4d.png", "brand/refs/<an anchor>"], plan: { from: ["brand/process/references/skincare-packaging/2.jpg"], takes: "<what the design takes from them>", carries: "brand/mockups/artwork/serum-label-1a2b3c4d.png" }, folder: "brand/mockups", name: "serum-on-shelf", wait: false }`,
+`metamorfiles_generate_image { prompt, width: 1600, height: 2000, references: ["brand/product/sheet-5e6f7a8b.png", "brand/mockups/artwork/<the design's file>", "brand/refs/<an anchor>"], plan: { from: ["brand/process/references/<its project>/2.jpg"], takes: "<what the design takes from them>", carries: "brand/mockups/artwork/<the design's file>" }, folder: "brand/mockups", name: "<the shot>", wait: false }`,
 collected with `metamorfiles_image_status { id }`, its shape the object's (portrait for a bottle,
 landscape for a sign). The model draws what it is sent more than the role the words give it, so
 each file is chosen for what it shows: the flat or page when one was made first, else the one of
@@ -95,7 +95,7 @@ The prompt is the brief written out in plain sentences: the model follows a clea
 more closely than a long one, and fills whatever isn't said with its defaults. Write it in short
 labelled lines, in this order, each a sentence or two holding only its own:
 
-- **Make:** what the photograph is: "A real photograph of Lumen's morning serum bottle."
+- **Make:** what the photograph is: "A real photograph of <name>'s <object>."
 - **Images:** each by number and the role it plays: "Image 1 is the brand's product, from every
   side: take it exactly as it's built"; "Image 2 is the label's design, shown as it is"; "Image 3
   is the brand's photograph: its light, grade and palette for the scene".
@@ -105,7 +105,7 @@ labelled lines, in this order, each a sentence or two holding only its own:
   shot, and only what that shot holds.
 - **Object:** the complete object as it's really made, with its parts, hardware and materials you
   can feel (a bottle's cap, glass and label stock; a box's folded seams; a tote's handles and
-  stitching), and how it sits or is held. The product is named from its image ("the serum bottle
+  stitching), and how it sits or is held. The product is named from its image ("the <object>
   from image 1"), its build its image's.
 - **Design:** the idea, the surfaces it takes and how it's made, the logo too when it appears, and
   its style, for the model to compose. A design made first is named by its number and shown as it is, made into
@@ -126,7 +126,7 @@ look, every must fix in it together (`references/images.md` of the `studio` skil
 - **Only a word or the logo wrong:** an edit of the take the reviewer sent back, the logo file after
   it when the logo is the fault, as "Edit or redraw" says, naming the fault where it is and restating
   the Keep line:
-  `metamorfiles_generate_image { prompt: "Edit image 1: the wordmark on the label at the centre of the bottle reads Lumn; redraw it as Lumen with the logo's letters as image 2 draws them, in the label's curve and light. Keep the bottle, the hand and the light exactly as they are.", references: ["brand/mockups/serum-on-shelf-1a2b3c4d.png", "brand/logos/logo.svg"], edit: true, width: 1600, height: 2000, replaces: "brand/mockups/serum-on-shelf-1a2b3c4d.png" }`.
+  `metamorfiles_generate_image { prompt: "Edit image 1: the wordmark <where it is> reads <what it reads>; redraw it as <name> with the logo's letters as image 2 draws them, in <its surface>'s curve and light. Keep <what the Keep line names> exactly as they are.", references: ["brand/mockups/<the take's file>", "brand/logos/logo.svg"], edit: true, width: 1600, height: 2000, replaces: "brand/mockups/<the take's file>" }`.
 - **Anything else wrong** (a design that isn't part of its object or is made another way than
   named, the object or its physics, a figure): made again from its prompt as a new image, answering
   every must fix the look named (an edit would keep the faulty take's composition), with the line
@@ -135,4 +135,4 @@ look, every must fix in it together (`references/images.md` of the `studio` skil
 
 A piece looked at twice without passing goes to the user as the `review` skill's "After the verdict"
 says. Back to an earlier take, when the user asks:
-`metamorfiles_use_take { step: "image", option: "brand/mockups/serum-on-shelf-1a2b3c4d.png", take: 1 }`.
+`metamorfiles_use_take { step: "image", option: "brand/mockups/<the take's file>", take: 1 }`.

@@ -20,8 +20,8 @@ A page is one deliverable made from a template: its own copy of the design, and 
    - `image` variables: one image per distinct picture, as `references/images.md` of the `studio` skill says ("Compose it, then make it"). Other parties' logos come from `metamorfiles_find_mark { name }`.
    - `table` variables come from the table: pass it and each row becomes a variant filled from its columns. Call `metamorfiles_read_table { file: "data/products.csv" }` first to check columns and rows.
    - Only set the values that differ from the template defaults.
-4. Preview before making the page: two or three representative variants as `metamorfiles_render_preview { item: "templates/launch-post", format: "instagram-story", values: { headline: "…" } }` in the most constrained format. Fix copy that overflows, then continue.
-5. Call `metamorfiles_create_page { name: "Spring headline test", template: "launch-post", variants: [{ id: "price-led", name: "Price-led", thesis: "…", values: { headline: "…" } }] }` (or `table` in place of `variants`), named for the deliverable as the user would say it. When a variant's values don't fit the template, it refuses and names them: fix those variants and call it again. Fix any warning in its check with `metamorfiles_edit` (`do: "variant"` or `do: "page"`). Make each deliverable once: when the design needs fixing, fix the template and bring the page along with `metamorfiles_update_page { page: "<id>" }` (new `variants` too, if they change), so the user keeps watching the same page. Report each step as the `team` skill says.
+4. Preview before making the page: two or three representative variants as `metamorfiles_render_preview { item: "templates/<id>", format: "instagram-story", values: { headline: "…" } }` in the most constrained format. Fix copy that overflows, then continue.
+5. Call `metamorfiles_create_page { name: "Spring headline test", template: "<id>", variants: [{ id: "price-led", name: "Price-led", thesis: "…", values: { headline: "…" } }] }` (or `table` in place of `variants`), named for the deliverable as the user would say it. When a variant's values don't fit the template, it refuses and names them: fix those variants and call it again. Fix any warning in its check with `metamorfiles_edit` (`do: "variant"` or `do: "page"`). Make each deliverable once: when the design needs fixing, fix the template and bring the page along with `metamorfiles_update_page { page: "<id>" }` (new `variants` too, if they change), so the user keeps watching the same page. Report each step as the `team` skill says.
 6. Get the independent review with the `review` skill, and fix every **must fix**.
 7. Call `metamorfiles_export_page { page: "<id>" }`, with `zip: true` when the user wants to send the files. If it reports the export is still running, call `metamorfiles_export_status { page: "<id>" }` until it's done.
 8. Read the `checks` in the result: files with errors need their values fixed (usually copy that's too long) or the page's design fixed. Fix them in the page, have the frames that changed reviewed, and export again.
@@ -41,11 +41,11 @@ A carousel is a page whose variants are the slides of one post, in order: pass `
 ```json
 {
   "name": "Spring headline test",
-  "template": { "id": "launch-post", "hash": "…" },
+  "template": { "id": "<id>", "hash": "…" },
   "values": { "badge": "New" },
   "variants": [
-    { "id": "price-led", "name": "Price-led", "thesis": "The price makes the decision easy", "values": { "headline": "Brighter skin in two weeks, for $38" }, "caption": "Daybreak Vitamin C Serum: brighter skin in two weeks, $38.", "alt": "An amber serum bottle on a stone ledge in warm morning light." },
-    { "id": "ritual-led", "name": "Ritual-led", "thesis": "A two-minute routine fits any morning", "values": { "headline": "Your two-minute morning ritual" } }
+    { "id": "price-led", "name": "Price-led", "thesis": "The price makes the decision easy", "values": { "headline": "<the headline>" }, "caption": "<the words posted with it>", "alt": "<what the image shows>" },
+    { "id": "<angle>-led", "name": "<Angle>-led", "thesis": "<what this angle bets on>", "values": { "headline": "<the headline>" } }
   ],
   "output": { "type": "png", "quality": 90, "scale": 1 }
 }

@@ -11,7 +11,7 @@ Studio adds only OFL Google Fonts families; a user's own licensed files are the 
 ## Getting the files
 
 - Compare candidates first with
-  `metamorfiles_type_study { text: "Lumen", faces: ["<family>", { family: "<family>", weight: 700 }, ...] }`:
+  `metamorfiles_type_study { text: "<name>", faces: ["<family>", { family: "<family>", weight: 700 }, ...] }`:
   it sets the brand's name (at most 40 characters) in many faces on one sheet, each a Google Fonts
   family name or `{ family, weight }`, without adding any to the brand.
 - Give each face to its direction by its Google Fonts name, `italic: true` only when the design uses

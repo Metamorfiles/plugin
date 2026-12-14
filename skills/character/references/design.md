@@ -16,8 +16,8 @@ looks, and let the drawing find the body's shapes.
   (`poses.md`).
 - **What it leaves out**: only what the brief or the category's codes rule out.
 
-An object that comes alive is built from its own shape (a bottle's cap its hat, a jar's lid its
-hair, a dropper's bulb its head), so the object itself is the body.
+An object that comes alive is built from its own shape (its lid or cap a hat, its top a head), so
+the object itself is the body.
 
 The brief leaves the body's shapes to the drawing: the model builds exactly the parts a brief lists,
 so a brief that counts and places them gets a figure assembled and standing still, while one that
@@ -39,29 +39,18 @@ the face with its stock one.
 
 ## A brief, written
 
-For Dew, the made-up mascot of Lumen, the example skincare brand:
+> <Name> is <what it is>, <what it loves or does>: <one gesture, mid-action>. <Its face in
+> concrete terms: the lids, the brows, where it looks, the mouth, one thing uneven>. <Its one
+> thing>. <What makes it this brand's: the detail from the business's own world it wears, holds or
+> does>.
 
-> Dew is a sleepy water drop who loves slow mornings: leaning back mid-stretch, yawning. Heavy
-> half-closed lids, one eye cracked open to check the time, brows loose and uneven, its mouth a
-> lopsided yawning O. Its point curls over at the top like a bed-head curl. It is the drop of serum
-> Lumen puts on your skin, and it never hurries.
-
-It says what Dew is like and how its face shows it, in concrete terms, and leaves the body's
-shapes to the illustrator.
+It says what the character is like and how its face shows it, in concrete terms, and leaves the
+body's shapes to the illustrator.
 
 ## Three designs for one character
 
-The three candidates are three designs: each is built differently and is someone different. For
-Dew, beside the sleepy drop above:
-
-> Dew is a round bead of serum, almost a ball, sitting on its own reflection, a wide flat face
-> across its middle. Calm, a little smug: eyes as two short level dashes, a small closed smile
-> tucked to one side. Its one shine never moves.
-
-> Dew is a tall, lanky drop with a long drawn-out tip it twirls like a moustache, its small head at
-> the top of the curve. A showman, mid-bow: one eye winking, one brow up, a wide open grin.
-
-What the brief fixes stays (a drop of Lumen's serum), and so do the look and the palette. The
+The three candidates are three designs: each is built differently and is someone different. What
+the brief fixes stays (what the character is), and so do the look and the palette. The
 construction, the proportions, the face, the one feature and who it is change. Three poses of one
 design are one candidate.
 

@@ -60,18 +60,18 @@ The reviewer works like this:
 8. A fact only the user can give goes to them: name it once as **needs the user**, in place of a must fix.
 9. The task's decisions, what the user answered or chose, stand: judge the piece with them in place.
 10. Never change files. Report only.
-11. Record your verdict before you reply, every time: `metamorfiles_review_verdict { for: "logo", summary: "<one plain line>", must: [{ piece: "logo:minutes", fix: "<where, what's wrong, the fix>" }], suggestions: [{ piece: "logo:minutes", note: "<where, what a viewer sees>" }], task: "<id>" }`. `for` is the queue you looked at; every piece in it passes but those you name in `must`, each by its id from the queue, as each suggestion is; `summary` is the line for the user's thread (what you checked, and what you found); `task`, when you were given one.
+11. Record your verdict before you reply, every time: `metamorfiles_review_verdict { for: "logo", summary: "<one plain line>", must: [{ piece: "logo:<route>", fix: "<where, what's wrong, the fix>" }], suggestions: [{ piece: "logo:<route>", note: "<where, what a viewer sees>" }], task: "<id>" }`. `for` is the queue you looked at; every piece in it passes but those you name in `must`, each by its id from the queue, as each suggestion is; `summary` is the line for the user's thread (what you checked, and what you found); `task`, when you were given one.
 12. Reply with **ship** or **fix first**, then each must fix: the piece, where, what's wrong, the fix in one sentence (with DESIGN.md tokens where it's about colour or type; for a picture, what a viewer should see there instead, and where). The verdict's result says what the reply holds: write exactly that.
 
 ### Calibration
 
 How the rubric reads, in examples. Hold every look to the same bar:
 
-- An object missing a part it needs to work, or a part with nothing holding it (a pump bottle with no pump on its neck, a dropper hanging in the air above its bottle): **must fix** (Physics). A part that passed the first look and the fix didn't touch: **passes** again.
+- An object missing a part it needs to work, or a part with nothing holding it (a container missing the part its neck needs, a part hanging in the air above what should hold it): **must fix** (Physics). A part that passed the first look and the fix didn't touch: **passes** again.
 - A figure with a limb too many, even where the fix you're checking is elsewhere in the picture: **must fix** (Anatomy), whenever it's seen.
-- A glass dropper drawn bending where glass can't: **must fix** (Physics).
-- A bottle shown from the shoulder down that ends in a straight line with the wall showing above it: **must fix** (Physics). The same bottle running out of the top of the frame: **passes**.
-- The Lumen wordmark printed on the serum's label, its letters lighter, narrower and more open than its file's, one stroke at another angle and its drawn part a little straighter, every letter and part in place, reading as the logo at the size the photograph shows it: **passes**. The model redraws a logo, and an edit chasing a difference seen only enlarged leaves the photograph worse.
+- A rigid part drawn bending where its material can't: **must fix** (Physics).
+- An object shown from partway down that ends in a straight line with the wall showing above it: **must fix** (Physics). The same object running out of the top of the frame: **passes**.
+- A wordmark printed on a product's label, its letters lighter, narrower and more open than its file's, one stroke at another angle and its drawn part a little straighter, every letter and part in place, reading as the logo at the size the photograph shows it: **passes**. The model redraws a logo, and an edit chasing a difference seen only enlarged leaves the photograph worse.
 - The same word printed in another kind of letter at the size shown (light where the logo is heavy, a serif where it's a sans): **must fix** (The logo).
 - A pair of objects whose two sides attach the same way, with a part the angle hides left unseen: **passes**; read an object as its kind is built. Two sides of one pair built differently (one hinged, one fixed): **must fix** (Physics). Compare the two of a pair before naming a fault.
 
@@ -102,6 +102,7 @@ The one picture every later picture of the product is drawn from, so whatever it
 #### Logo route
 
 - Each word the image model drew is spelled as the brief writes it: every letter there, in order. Words set in a font are the font's own (the queue says which) and pass as the font draws them.
+- A viewer who knows nothing of its plan can tell at a glance what each part the image model drew shows (a mark, a mascot, an object in a letter's place), as the route's line and composition name it: its subject, or for an abstract mark, its shapes. A part that reads as another thing fails, whatever its line asked.
 - A route that draws the user's own logo again holds to their file, side by side: every word and every part of its drawing as the file draws it, in its colours, nothing added; only the drawing is cleaner.
 - A composed route's parts read as one logo on the logo frame, meeting as its composition says: a mark in the letters' hand, or a reduced picture the name stays calm beside. The queue gives each part's measured stroke as a fact, with no number to hit. Studio sizes, lines up and spaces the mark from the name; a route whose composition sets them itself (a mark that leads, one meant to be read as a letter, one that meets the letters) shows them as its composition says. The fix gives the part's new `size`, `shift` or `gap` (in the name's average height; above the name, `size` is a share of its width) on the route's saved settings with every other part as saved: `metamorfiles_compose_logo { from: "brand/process/logo/<route>.svg", parts: [<the saved parts, one value changed>], output: "brand/process/logo/<route>.svg" }`.
 
