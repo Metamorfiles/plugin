@@ -12,13 +12,12 @@ the `studio` skill; this is the shape of this particular message.
    that is yours to write, and it is what makes the kit feel made rather than extracted.
 3. **What you decided for them.** Up to four, the ones that would surprise them, in plain words, no
    values. What you supplied where the brand's sources were silent (a theme, a scale, a stand-in
-   face, a clear space, a proposed name) is said here, its one place. End with one line telling them a sentence is enough to
-   change any of it.
-4. **What genuinely needs them.** At most two, and only real ones: a gap you cannot fill, a fact
-   only they have, each said as what the kit does until they answer. If there is nothing, say
-   nothing. A choice that is theirs was already asked with `metamorfiles_ask_user` before the
-   handover.
-5. **What they can do next,** as a stated offer: the kit downloads from the brand board (or `metamorfiles_export_kit {}` writes it into `kit/`), with the logos for print and screens, the
+   face, a clear space, a proposed name) is said here, its one place, and so is a fact only they
+   know that the kit stood in for (the language its words are in, what the product is made of),
+   said as what the kit does now. The kit is finished: a choice that was theirs was asked with
+   `metamorfiles_ask_user` while you worked, so each of these reads as done, never as waiting on
+   them. End with one line telling them a sentence is enough to change any of it.
+4. **What they can do next,** as a stated offer: the kit downloads from the brand board (or `metamorfiles_export_kit {}` writes it into `kit/`), with the logos for print and screens, the
    website's fonts and colours, the guidelines and the brand's words; and the team can make anything
    with the brand, first the pieces the brief's "What they asked for" names, else posts, a business
    card, covers, a flyer. Studio shows the same offer at the top of the panel, so
@@ -32,10 +31,8 @@ The shape above, handed over the way a designer would:
 >
 > <What the brand is, in two or three sentences, in its own materials.>
 >
-> **I decided a few things for you.** <What you supplied, in plain words.> Say the word and I'll
-> change any of it.
->
-> **One for you.** <The gap only they can fill, as what the kit does until they answer.>
+> **I decided a few things for you.** <What you supplied, and what the kit stood in for, in plain
+> words.> Say the word and I'll change any of it.
 >
 > The kit downloads from the brand board, and I can make the first posts whenever you like.
 
@@ -47,8 +44,7 @@ task Studio started it is the whole handover; from the user's own app, your repl
 one and the summary is its short form. The same shape, much shorter:
 
 1. **What the brand is**, in two sentences at most. No link: they are on the board.
-2. **What you decided for them**, in one sentence.
-3. **What needs them**, each a short line of its own, at most two.
+2. **What you decided for them**, what the kit stood in for among it, in one or two sentences.
 
 The offer is Studio's: it shows "<Brand> is ready" with **Make the first posts** at the top.
 Short: a few plain sentences the user reads at a glance.
