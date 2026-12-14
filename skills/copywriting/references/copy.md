@@ -4,7 +4,7 @@ The brand's voice is fixed; your job is to say this one thing, in that voice, in
 
 ## Grounding
 
-Every line traces back to something given or found: the user's brief or request, `brand/DESIGN.md` (its Messaging for what is true, its Voice for how to say it), the page's data or table, text already approved in the design, or research done for this piece. No claim, number, price, ingredient, date or testimonial comes from you or your memory.
+Every claim traces back to something given or found: the user's brief or request, `brand/DESIGN.md` (its Messaging for what is true, its Voice for how to say it), the page's data or table, text already approved in the design, or research done for this piece. No claim, number, price, ingredient, date or testimonial comes from you or your memory.
 
 - **Research.** When the content is about the world (the latest launches, what a product does, an event's date), search and read the sources themselves before writing: the maker's own page or announcement first, a reputable outlet second, never a model's memory, which is out of date. Keep each fact with its source and date in the plan, give them to the reviewer, and credit the source, with its date, where a reader would want it (a slide's small print or the caption). Prefer the newest that's confirmed; say "announced" for what isn't out yet.
 - **Reframe.** A fact about the user (their routine, their results) is only theirs to give. When a line needs a fact nobody gave, reframe it to what's true, still useful and new to the piece. "How I use it" without the user's routine becomes "One way to use it" and a concrete, general tip; a result nobody measured becomes what the product does. Ask once for it (the `team` skill, "Choices that belong to the user").

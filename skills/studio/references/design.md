@@ -48,8 +48,8 @@ know or do), its format and how it's met (a feed post judged in a second, a stor
 carousel swiped on purpose, a print held in the hand, a sign read across a room), and the story it
 tells (one beat, or a sequence with a cover, a build and an end). Then build it with the tools.
 
-**The subject.** Ideas come from what only this business has: its name and what it means, its place,
-what it makes and from what, its rituals and its people, the printed things of its world (a tag, a
+**The subject.** The material is what this piece says and the business's world: the business's name
+and what it means, its place, what it makes and from what, its rituals and its people, the printed things of its world (a tag, a
 receipt, a crate's stamp). Note the few that fit this piece. The category's usual symbol is what
 every competitor already has.
 
