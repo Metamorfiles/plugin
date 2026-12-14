@@ -59,6 +59,6 @@ prices, awards or tagline: a tagline is a piece, made when the user asks.
 
 | It's about | It goes in |
 |---|---|
-| What the team supplied or decided, and what it still needs from the user | the handover message (`references/presenting.md` of the `brand` skill) |
+| What the team supplied or decided, and what the kit stood in for | the handover message (`references/presenting.md` of the `brand` skill) |
 | A rule from guidelines the brand was brought in with, quoted as theirs | Do's and Don'ts |
 | A file's path | `logos` and `assets` |
