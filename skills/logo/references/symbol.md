@@ -3,7 +3,7 @@
 What is drawn to go with a name set in real type: a mark or a mascot, and now and then a drawn part
 in a letter's place or its mark's. The name is set first (`wordmark.md`); the image model draws the part from it;
 Studio traces it (`vector.md`); it is composed with the name (`lockups.md`) or drawn onto it (below).
-Its idea comes from the brief (`SKILL.md`, step 1).
+Its idea is the route's (`SKILL.md`, step 3).
 
 A mark and a set name make one logo when they carry one idea and read as one design, never a
 picture placed beside a word. How they meet is the route's to decide, in its composition

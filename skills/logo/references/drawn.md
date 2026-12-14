@@ -10,9 +10,9 @@ belongs to the others.
   hand's irregularity is part of the look.
 - **Precise lettering** (carved or faceted strokes, engraved capitals, fine hairline serifs,
   perfectly even geometric capitals) belongs to the routes set in type: the model draws it nearly
-  right, and a trace keeps every flaw. In a direction whose type is precise, the drawn route finds
-  its idea where a hand shows in the brand's world (its signs, labels, packaging and marks, as the
-  brief's research names them), lettered in a kind the model draws well.
+  right, and a trace keeps every flaw. In a direction whose type is precise, the drawn route is
+  lettered in a hand the model draws well (a painted sign's, a label's, a stamp's), in the direction's
+  register.
 - **Supporting words** (a tagline, the trade, the place), when the route has them, are set in real
   type and composed with the traced drawing (`lockups.md`).
 

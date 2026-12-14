@@ -9,7 +9,7 @@ results and never a score: once made, a piece is the reviewer's to judge and the
 Each brief adds what is only true of it (`research.md`). These are the floor, not the ceiling.
 
 ## Contents
-- 1. One idea, taken from the business's own reality
+- 1. One idea the whole identity is built around
 - 2. A position on the category's codes
 - 3. An asset only this brand could own
 - 4. A mark with one idea
@@ -24,13 +24,13 @@ Each brief adds what is only true of it (`research.md`). These are the floor, no
 - 13. Craft that looks labored over
 - 14. Fit
 
-## 1. One idea, taken from the business's own reality
+## 1. One idea the whole identity is built around
 
-A studio identity starts from one concrete thing the business owns, does or is: its name, material,
-process, tools, place, people, archive, unit of measure, hours, habits. Everything else derives
-from it, so a many-part system feels inevitable.
+A studio identity is built around one idea that lets people see the business, its name or its world
+in a way they hadn't, which is what they remember. The brief and its research are the material; the
+idea is what the team makes of them.
 
-**Ask of the plan:** say the idea in one sentence, then point to the fact in the brief it comes from.
+**Ask of the plan:** say the idea in one sentence. What does it let people see that they hadn't?
 
 **Studio work:** the idea is in the construction: it shapes the mark, the type, the colour, the device
 and how pictures are taken, and each application wears that system around its own subject and its own

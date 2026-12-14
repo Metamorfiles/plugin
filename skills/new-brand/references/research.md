@@ -7,7 +7,7 @@ its category looks like, three paths into it, and the directions their reference
 - The subject, first
 - The brief
 - Touchpoints
-- Where ideas come from
+- Material for ideas
 - Three paths
 - The reference hunt
 - Directions
@@ -35,7 +35,7 @@ them Studio writes the team's research, which you send briefly, from the subject
   languages it speaks to its customers in, and anything true and specific: hours, process, tools,
   materials, founders, rituals, a word the customers use: three to five phrases from the subject's
   own pages or reviews, and one odd fact, each with its source and the date you read it ("(their
-  menu page, 9 Oct)"): prices, hours and offers change. That fact is often the idea. A line that only
+  menu page, 9 Oct)"): prices, hours and offers change. A line that only
   repeats the user's request isn't a fact.
 - **World:** the place, when there is one: its signs, materials, colours and light, and two or three
   things only it has. An online business has a world instead: its customers' homes, their commute,
@@ -62,29 +62,29 @@ scene the brief's "What they asked for" names:
 
 They decide what the kit shows the brand on (`mockups.md`) and which templates come first.
 
-## Where ideas come from
+## Material for ideas
 
-A direction starts from something only this business has, which gives it something to draw from.
+The research is the material ideas are made from. Places to look in it:
 
-| Source | Look for | It becomes |
-|---|---|---|
-| The name | its meaning, sound, letters, an accent, a word inside it | a wordmark with one tweak |
-| The craft | the material, the tool, the process, the mark it leaves | a drawn part, a texture, a device |
-| The place | its signs, streets, light, its own palette | named colours, lettering, a pattern |
-| The people | who runs it, who comes in | a hand, a character, portraits, a voice |
-| The moment | the hour, the ritual, the season, the queue | a number, a colour of that hour |
-| A reversal | the category's habit, and its considered opposite | a palette or register nobody uses |
+| Where | Look for |
+|---|---|
+| The name | its meaning, sound, letters, an accent, a word inside it |
+| The craft | the material, the tool, the process, the mark it leaves |
+| The place | its signs, streets, light, its own palette |
+| The people | who runs it, who comes in |
+| The moment | the hour, the ritual, the season, the queue |
+| A reversal | the category's habit, and its considered opposite |
 
 ## Three paths
 
-The research ends with three paths: three ways into the brand, each from a different source above,
-so each search looks for something different. They differ in feel: in register (vernacular,
+The research ends with three paths: three ways into the brand, so each search looks for
+something different. They differ in feel: in register (vernacular,
 heritage, minimal, loud, hand-made, character-led, editorial, material), in how the mark is made and
 in what the imagery is. Once the brief's research is written, and before any search, record them
 with Studio, which shows them under the brief and starts the directions from them: each with its
-name, what it takes from the brief and which of the category's codes it avoids or keeps, and the
+name, the feel it gives the brand and which of the category's codes it avoids or keeps, and the
 plain words to search for it:
-`metamorfiles_change_step { step: "direction", changes: [{ do: "paths", paths: [{ name: "<the path's name>", line: "<what it takes from the brief; the code it avoids or keeps>", search: "<the plain words to search for it>" }, ...] }] }`,
+`metamorfiles_change_step { step: "direction", changes: [{ do: "paths", paths: [{ name: "<the path's name>", line: "<the feel it gives the brand; the code it avoids or keeps>", search: "<the plain words to search for it>" }, ...] }] }`,
 all three at once. Studio collects references only for the paths it holds.
 
 A path is a guess the research tests: one that finds nothing good changes or gives way to a better
@@ -133,9 +133,8 @@ Each path that holds up becomes a direction, the references showing what it real
 path may serve another; each is one option of the direction step, with its palette and faces from
 `look.md`. A direction is the brand's look and feel: one feeling a reference set agrees on, carried by
 a register, how the brand's own pages, objects and pictures are set, coloured and lit and how it
-speaks (each identity in `library/` names its own under Register). Its source is why that register
-fits the brief. Every later picture, object and page takes the register on around its own subject
-from the business, so say it as a way of setting things any of them can take:
+speaks (each identity in `library/` names its own under Register). Every later picture, object and page
+takes the register on around its own subject from the business, so say it as a way of setting things any of them can take:
 - **Title:** the direction's name, in a few words.
 - **Line:** what meeting this brand feels like, said as its register and why it fits the brief, and
   where it takes a risk.

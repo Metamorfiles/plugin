@@ -63,7 +63,7 @@ the reviewer's to judge.
 ### 3. Three designs, then draw
 
 In the notes, name the character the category always gets (its codes in `research.md` of
-the `new-brand` skill), so the three designs start from what only this business has instead. Then
+the `new-brand` skill), so the three designs can be characters no other business would have. Then
 write three briefs, each a
 different design (`references/design.md`, "Three designs for one character"), and draw the three
 together, each from its own prompt (`references/styles.md`, "The prompt"), each with `wait: false`,

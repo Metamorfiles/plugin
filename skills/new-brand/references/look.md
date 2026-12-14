@@ -9,8 +9,8 @@ Each direction has a complete palette, not a swatch list:
 - **Colours named from the brand's world**, each named so it reads as a
   colour, since the name travels into the guide and every later piece; the one the brand is known by
   first.
-- **Differ in logic, not in hue.** Each palette's logic comes from its path's source: the place's
-  own colours, the product's material, the category's habit reversed. Two palettes one tint apart
+- **Differ in logic, not in hue.** Each palette has its own logic, such as the place's own
+  colours, the product's material or the category's habit reversed. Two palettes one tint apart
   are one direction.
 
 ## Type

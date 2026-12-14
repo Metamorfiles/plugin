@@ -9,7 +9,6 @@ looks, and let the drawing find the body's shapes.
 - **Its name**, and **who it is**, as behaviour rather than an adjective: what it's doing and feeling right now.
 - **The one thing** that makes it itself: a feature, a habit, a prop it's never without. It sets each
   candidate apart from the category's mascot.
-- **What makes it this brand's**: the detail from the business's own world it wears, holds or does.
 - **Its face**, from its attitude: the lids, the brows, where it looks, the mouth, in three to five
   concrete terms, with one thing uneven. The face is where a character's personality reads.
 - **Its pose**: one gesture, what it's doing; an object only when the idea needs one
@@ -41,8 +40,7 @@ the face with its stock one.
 
 > <Name> is <what it is>, <what it loves or does>: <one gesture, mid-action>. <Its face in
 > concrete terms: the lids, the brows, where it looks, the mouth, one thing uneven>. <Its one
-> thing>. <What makes it this brand's: the detail from the business's own world it wears, holds or
-> does>.
+> thing>.
 
 It says what the character is like and how its face shows it, in concrete terms, and leaves the
 body's shapes to the illustrator.

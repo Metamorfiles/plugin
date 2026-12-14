@@ -28,10 +28,9 @@ Copy it into your notes and tick each step as you go:
 ### 1. What the brand already decided
 
 Read `brand/process/brief.md` and the chosen option of `brand/process/direction.md`, and look at its
-reference images with `metamorfiles_read_file`. They set the look. The logo's idea comes from the
-brief: the business's own reality (its product, place, process, people) seen through the
-direction's look. The category's usual symbol comes in only when the direction chose it, since the
-image model reaches for it unasked. Outside a new brand, the
+reference images with `metamorfiles_read_file`. They set the look. The brief says what the business is,
+who it's for and how it should feel; the ideas are the team's to find (step 3). The category's usual
+symbol comes in only when the direction chose it, since the image model reaches for it unasked. Outside a new brand, the
 user's request and the brand's DESIGN.md do the same. With neither a brief nor a DESIGN.md, the
 brand is new: follow the `new-brand` skill instead, which comes back here for its logo step. Read
 `references/taste.md` before writing the ideas (step 3), for what a strong version of that look is;
@@ -52,10 +51,9 @@ Study and choose each route's face: `references/wordmark.md`.
 Before anything is drawn, write each route's idea and composition in one line in your notes. Three
 different ideas, one for each method (step 4): the user chooses between kinds of logo as well as
 ideas, so each idea is found for what its method does best, a drawing, type alone, or type with a
-drawn part. Drawing them from different sources (the name's sound and letters, the product and how
-it's made or used, the place, the people or the feeling it promises) keeps them apart, a habit
-rather than a quota. What the brief asks for (a symbol, a badge, the name on one line) shapes every
-route, each answering it by its own method. How studios find such ideas: `references/principles.md` of the `new-brand`
+drawn part. Each is an idea of its own: it lets people see the name or the business in a way they
+hadn't, which is what makes a logo remembered. What the brief asks for (a symbol, a badge, the name
+on one line) shapes every route, each answering it by its own method. How studios find such ideas: `references/principles.md` of the `new-brand`
 skill. The composition says how the logo is built, in words: what leads, and how the other parts
 meet the word (on its baseline, over it, tucked into a letter, or apart from it), and for a mark,
 how it meets the letters (`references/symbol.md`). It's the plan;
@@ -64,8 +62,8 @@ words. A logo carries the name, every word of it, and the route decides how they
 or one word leading and another small beside it. Other words (a tagline, the trade, a place, a date)
 join only when they are part of what the logo physically is, as the ring of a seal is, or when the
 name alone wouldn't make sense to someone meeting it: a line says more on the brand's signs, posts
-and messaging, and can change there without changing the logo. Then read the three together: each comes from this business's own
-reality, each is built its own way (the parts meet differently), and each has letters made for its
+and messaging, and can change there without changing the logo. Then read the three together: each is its own
+idea, each is built its own way (the parts meet differently), and each has letters made for its
 idea: drawn, or set in the face its composition names, chosen for it from the type study
 (`references/wordmark.md`, "A route's face"). A route that shares its idea or its build with another is rewritten now, while it is a line.
 
