@@ -24,21 +24,18 @@ the `studio` skill; this is the shape of this particular message.
    card, covers, a flyer. Studio shows the same offer at the top of the panel, so
    nothing waits for an answer.
 
-## Worked example
+## Written out
 
-For Lumen Skincare, Studio's fictional example brand, handed over the way a designer would:
+The shape above, handed over the way a designer would:
 
-> **Lumen Skincare**: your brand board is in the control panel, http://127.0.0.1:4747/_studio/?item=templates/brand-board
+> **<Name>**: your brand board is in the control panel, <the link from the result>
 >
-> Warm paper, ink type and one clay accent, with walnut for the night range. Fraunces carries the
-> headlines, Inter everything that informs. It reads like an honest label in low morning light:
-> calm, specific, every ingredient set plainly.
+> <What the brand is, in two or three sentences, in its own materials.>
 >
-> **I decided a few things for you.** A dark theme for the night range, built from your walnut and
-> ink, and a spacing scale around the one step your site uses. Say the word and I'll change either.
+> **I decided a few things for you.** <What you supplied, in plain words.> Say the word and I'll
+> change any of it.
 >
-> **One for you.** Your site never says where Lumen ships, so the kit's words leave delivery out
-> until you tell me.
+> **One for you.** <The gap only they can fill, as what the kit does until they answer.>
 >
 > The kit downloads from the brand board, and I can make the first posts whenever you like.
 

@@ -4,11 +4,11 @@ For `flux` models, reached through Black Forest Labs, fal, Replicate, Together o
 
 - **Word order is everything.** The main subject first, then what it does, the style, the setting, the light, the technical details. What comes early wins.
 - Describe what is there: FLUX has no negative prompt, and a negation tends to add the thing.
-- **Brand colors by hex work** after the word "color", tied to one object ("the backdrop in color #e9dccb").
+- **Brand colors by hex work** after the word "color", tied to one object ("the backdrop in color <its hex>").
 - **Length.** 30 to 80 words for most images.
 - **Photography.** Camera, lens and film names are welcome and help realism.
 - **Words in an image that carries them**: the exact words in quotes.
-- **References.** "image 1", "image 2", each with a role ("the bottle from image 1, the light from image 2"). For an edit from one image, say what changes and that everything else stays as it is.
+- **References.** "image 1", "image 2", each with a role ("the product from image 1, the light from image 2"). For an edit from one image, say what changes and that everything else stays as it is.
 
 ## Model notes
 

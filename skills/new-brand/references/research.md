@@ -64,8 +64,7 @@ They decide what the kit shows the brand on (`mockups.md`) and which templates c
 
 ## Where ideas come from
 
-A direction starts from something only this business has, which gives it something to draw from:
-"the two minutes of a morning routine are the brand's number".
+A direction starts from something only this business has, which gives it something to draw from.
 
 | Source | Look for | It becomes |
 |---|---|---|
@@ -85,7 +84,7 @@ in what the imagery is. Once the brief's research is written, and before any sea
 with Studio, which shows them under the brief and starts the directions from them: each with its
 name, what it takes from the brief and which of the category's codes it avoids or keeps, and the
 plain words to search for it:
-`metamorfiles_change_step { step: "direction", changes: [{ do: "paths", paths: [{ name: "Morning shelf", line: "The two-minute morning routine as the brand's number; avoids blush pink with gold.", search: "skincare packaging" }, ...] }] }`,
+`metamorfiles_change_step { step: "direction", changes: [{ do: "paths", paths: [{ name: "<the path's name>", line: "<what it takes from the brief; the code it avoids or keeps>", search: "<the plain words to search for it>" }, ...] }] }`,
 all three at once. Studio collects references only for the paths it holds.
 
 A path is a guess the research tests: one that finds nothing good changes or gives way to a better
@@ -95,7 +94,7 @@ one the references show, recorded again with all three.
 
 Designers start from the best of what exists, the way they browse it, one hunt for each path:
 - **Search** Studio's index of the design press (BP&O's reviews, logos and collections, Identity
-  Designed) with `metamorfiles_search_references { query: "skincare packaging" }`, in plain words: the
+  Designed) with `metamorfiles_search_references { query: "<the kind of business> <the kind of work>" }`, in plain words: the
   kind of business, the kind of work (packaging, mascot, lettering, signage, menu), a colour, a type
   style or a place. It answers in words and downloads nothing: the best matches, each with what its
   site files it under (its industry, colours, typefaces, kind of work) and its pictures numbered (2.4
@@ -105,7 +104,7 @@ Designers start from the best of what exists, the way they browse it, one hunt f
   whatever their category, then about six pictures across them chosen by what each shows (the
   lettering or logo, a pack or object, the colour, the imagery, the brand in use), so the moodboard
   shows a whole brand. Keep them with the path's name:
-  `metamorfiles_collect_references { pictures: ["2.4", "3.1"], path: "Morning shelf" }`. Only those
+  `metamorfiles_collect_references { pictures: ["2.4", "3.1"], path: "<the path's name>" }`. Only those
   are downloaded, and it returns them on one sheet: look at it, and swap any picture that doesn't
   serve the path for another from the list.
 - **The work the user loves** (the brief's "Work they love") comes first, with no path: it is their

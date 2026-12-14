@@ -16,7 +16,7 @@ grown from them.
 
 Decide it from the chosen direction and the brief, and say it in the thread:
 - **Illustration:** drawings carry the brand.
-- **Photography:** real product, place and people. Lumen, the example brand, is photographic.
+- **Photography:** real product, place and people.
 - **A character:** the brand's mascot hosts its pictures. Only when the logo step gave the brand one
   (step 8 of the `logo` skill); otherwise the imagery takes another mode.
 - **Graphic:** shapes, a pattern, or type itself as the image, with no pictures at all. Seeds are compositions:
@@ -56,8 +56,8 @@ character (`references/sheet.md` of the `character` skill), a model given one pi
 angle and all; given every side, it learns the thing.
 
 1. **Its lines,** recorded once: its parts, what each is made of and how each joins the next, as
-   one build, with a part the product repeats said once for all of it ("a frosted glass bottle; a
-   white pump screwed onto its neck, its nozzle facing the label"), the real product in its real
+   one build, with a part the product repeats said once for all of it ("<a part> in <its material>; <the
+   next part>, <how it joins the first>"), the real product in its real
    materials as it's made before anything is printed on it, since what goes on it is each mockup's
    design and how it's drawn is each picture's style:
    `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", text: "<its lines>" }] }`.
@@ -69,8 +69,8 @@ angle and all; given every side, it learns the thing.
    own style from it, and a mockup, a photograph of the real thing, takes it as it is, so a drawn
    sheet would put its drawing into every mockup.
    `metamorfiles_generate_image { prompt, width: 1536, height: 1024, folder: "brand/product", name: "sheet" }`,
-   the prompt saying only what the sheet is ("A studio product photograph of Lumen's serum bottle:
-   the front, the back, the side, and close on the pump, on a plain grey backdrop"). Set it,
+   the prompt saying only what the sheet is ("A studio product photograph of <the product>:
+   the front, the back, the side, and close on <each join>, on a plain grey backdrop"). Set it,
    `metamorfiles_change_step { step: "imagery", changes: [{ do: "product", sheet: "<its path>" }] }`,
    and have it reviewed alone in the `imagery` queue: Studio draws no seed before it passes. A
    sheet sent back for a part or a join that reads two ways is fixed in its lines first, the join
@@ -101,9 +101,9 @@ angle and all; given every side, it learns the thing.
      a model shown a logo draws it into the picture.
    - **Collecting:** each with `metamorfiles_image_status { id }`; the step's frame fills as each
      arrives.
-2. Each seed is one option of the imagery step, titled by what it shows ("The serum close-up"). The
-   user uses them all, or has single ones redone or edited first ("Redo the serum close-up", "Edit
-   the serum close-up …: warmer light"), each the seed's new take with `replaces` (`SKILL.md`,
+2. Each seed is one option of the imagery step, titled by what it shows. The
+   user uses them all, or has single ones redone or edited first ("Redo <the seed>", "Edit
+   <the seed> …: warmer light"), each the seed's new take with `replaces` (`SKILL.md`,
    "At every step"). A redo takes as references only images the user approved or the reviewer
    passed (`images.md` of the `studio` skill): the other seeds the reviewer passed, or for a seed
    with the character its sheet alone, since a seed passed in brings its figure's face with it;

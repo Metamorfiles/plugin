@@ -25,7 +25,7 @@ The brand's files come from its exported kit; the edits are yours, with your own
    - **shadcn**: map the brand's roles onto its variables in `:root` (`--background`, `--foreground`, `--primary`, `--primary-foreground`, `--muted`, `--border`, `--radius`…) from `brand-web.css`'s `--brand-*` values, and keep its `@theme inline` mapping.
    - **CSS variables**: link or copy `brand-web.css` and use its `--brand-*` variables.
    - **Design tools that import tokens** (Figma variables, Style Dictionary): `brand.tokens.json`, in the W3C Design Tokens format.
-   Use the brand's names for its colours in what you write (`--brand-clay`), so components follow the brand when it changes.
+   Use the brand's names for its colours in what you write (`--brand-<name>`), so components follow the brand when it changes.
 4. **The fonts**: copy `Website/fonts/` into the project's public or assets folder and load them with `@font-face` (as in `brand-web.css`), or with the framework's own loader (`next/font/local` in Next.js). Fonts from the user's own files keep their own licence: say which ones you used.
 5. **Check it**: build or run the project, open a page, and confirm the brand's fonts load (no fallback) and the colours read. Tell the user what changed, in plain words, and what they should look at.
 

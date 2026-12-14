@@ -1,6 +1,6 @@
 ---
 name: new-brand
-description: Creates a new brand from nothing in Metamorfiles Studio: three choices the user makes on the brand board (direction, logo, imagery), then the kit, its mockups last. Use when the user asks for a new brand or identity, says there is nothing to translate, or the project holds a brief in brand/process/brief.md (Studio's "New brand"), and for "make me a brand", "I'm starting a skincare line and need everything", "we need a logo" for a business with no logo, site or files yet, or a business name alone. Not for an existing company, website, logo or guidelines, which are translated (the brand skill).
+description: Creates a new brand from nothing in Metamorfiles Studio: three choices the user makes on the brand board (direction, logo, imagery), then the kit, its mockups last. Use when the user asks for a new brand or identity, says there is nothing to translate, or the project holds a brief in brand/process/brief.md (Studio's "New brand"), and for "make me a brand", "I'm starting a business and need everything", "we need a logo" for a business with no logo, site or files yet, or a business name alone. Not for an existing company, website, logo or guidelines, which are translated (the brand skill).
 license: MIT
 ---
 
@@ -17,8 +17,6 @@ A created brand is made the way a studio makes one: real references first, then 
 chosen from three different ideas, each made a different way, imagery from a few approved anchors, and a kit that works in
 production. The user's taste decides every step. You prepare two or three strong
 options, recommend one with a reason, and do what they choose. You never judge taste for them.
-
-The examples below use Lumen Skincare, Studio's made-up example brand.
 
 ## Checklist
 
@@ -120,7 +118,7 @@ change that line.
   as planned.
 - **An answer in their own words is the answer.** "A is better but not good enough" means rework A
   and ask again; "the palette of A with the type of B" means write that option and ask again; "C's
-  dropper floats above the bottle" means C is fixed before anything else.
+  <part> floats above <what holds it>" means C is fixed before anything else.
 - **From the frame** the answer can also be:
   - "Redo <title>" on a sample image: that seed made again from its own scene, with the references
     `references/imagery.md` ("Seeds, then anchors", step 2) allows, as its new take,
@@ -194,13 +192,13 @@ and adds its drawn mark):
 
 ```
 metamorfiles_change_step { step: "logo", changes: [
-  { do: "option", id: "list", title: "The full list", line: "The name set as the first line of an ingredient list, because Lumen lists every one.", composition: "The name alone in Schibsted Grotesk bold, set plainly like a list's heading.", recommended: true },
-  { do: "option", id: "minutes", title: "Two minutes", line: "A dial filled to two minutes beside the name, the morning routine the brand is made for.", composition: "The dial stands before the name, set in Host Grotesk, on its baseline, read first." },
-  { do: "option", id: "shelf", title: "The shelf", line: "The name resting on the edge of a bathroom shelf, where every Lumen routine starts.", composition: "Drawn whole in one hand-cut style, the name standing on the shelf's line." }
+  { do: "option", id: "<route>", title: "<its title>", line: "<the idea, for the user>", composition: "<how it is made and how its parts meet, for the reviewer>", recommended: true },
+  { do: "option", id: "<route>", title: "<its title>", line: "<the idea, for the user>", composition: "<how it is made and how its parts meet, for the reviewer>" },
+  { do: "option", id: "<route>", title: "<its title>", line: "<the idea, for the user>", composition: "<how it is made and how its parts meet, for the reviewer>" }
 ] }
 
 metamorfiles_change_step { step: "logo", changes: [
-  { do: "option", id: "minutes", files: [{ file: "brand/process/logo/minutes.svg", ground: "#f4f3ef" }] }
+  { do: "option", id: "<route>", files: [{ file: "brand/process/logo/<route>.svg", ground: "<the ground's hex>" }] }
 ] }
 ```
 

@@ -5,7 +5,7 @@ draws its name (`drawn.md`).
 
 ## The type study
 
-`metamorfiles_type_study { text: "Lumen", faces: ["Host Grotesk", { family: "Schibsted Grotesk", weight: 700 }] }`
+`metamorfiles_type_study { text: "<name>", faces: ["<family>", { family: "<family>", weight: 700 }] }`
 sets the name in many faces on one sheet, one row each. Faces the brand has are used from
 `brand/fonts/`; any other open-licence Google Fonts family is fetched into a study folder and
 becomes part of the brand only when you add it.
@@ -23,12 +23,12 @@ Each route set in type chooses its own face from the study once its idea is writ
 sets one word, so it is chosen for that word and that idea and can be louder than anything the brand
 sets as text, and the user sees each idea in its own letters. In a direction held to one family, the
 routes set that family differently (its width, weight or case). Add a face with
-`metamorfiles_add_font { family: "Host Grotesk" }`: the file it returns is the `font` the name is set
+`metamorfiles_add_font { family: "<family>" }`: the file it returns is the `font` the name is set
 from. Studio reads the chosen logo's face from its files and keeps it in the kit for the logo.
 
 ## Setting the name
 
-`metamorfiles_make_wordmark { text: "Lumen", font: "brand/fonts/HostGrotesk.woff2", color: "#1b1d1f", output: "brand/process/logo/minutes-word.svg" }`
+`metamorfiles_make_wordmark { text: "<name>", font: "brand/fonts/<Family>.woff2", color: "<its hex>", output: "brand/process/logo/<route>-word.svg" }`
 sets the name as outlined letters, spaced optically for a logo, and lists the face's axes, features
 and the alternates it has for these letters.
 
@@ -45,7 +45,7 @@ first setting listed), then compose them: the face was chosen before the mark ex
 step lighter or wider is often what makes the two one logo.
 
 Every wordmark keeps its settings beside it (`<file>.svg.json`). Change one thing without restating
-the rest: `metamorfiles_make_wordmark { from: "brand/process/logo/minutes-word.svg", kerning: { "Lu": -0.02 }, output: "brand/process/logo/minutes-word.svg" }`.
+the rest: `metamorfiles_make_wordmark { from: "brand/process/logo/<route>-word.svg", kerning: { "<pair>": -0.02 }, output: "brand/process/logo/<route>-word.svg" }`.
 Objects merge key by key, so one kerning pair changes and the others stay.
 
 ## Supporting words
@@ -53,6 +53,6 @@ Objects merge key by key, so one kerning pair changes and the others stay.
 A tagline, the trade, the place, the words around a seal: real type, set as text parts of
 `metamorfiles_compose_logo`, flat, with the wordmark's controls beside the part's own, and `curve`
 to set them on an arc, each letter whole (a line under an arched drawing):
-`{ text: "SKINCARE", font: "brand/fonts/HostGrotesk.woff2", color: "#1b1d1f", tracking: 0.12 }`.
+`{ text: "<the words>", font: "brand/fonts/<Family>.woff2", color: "<its hex>", tracking: 0.12 }`.
 Where they sit and how large is a design decision for this logo, set from the word's axis and the
 spacing the lockup's result reports (`lockups.md`).

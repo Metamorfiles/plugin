@@ -16,10 +16,10 @@ The guide changes only through `metamorfiles_change_guide`, so every value lands
 and the file never holds an error: each change sets or removes one token, or writes one section's
 words, and Studio applies a call's changes in order, all or none, checking the whole guide before
 it writes anything. A colour is set as a reference to one the guide already has
-(`{colors.paper}`), which Studio writes as its value, so no value is typed twice; a colour new to
+(`{colors.<name>}`), which Studio writes as its value, so no value is typed twice; a colour new to
 the guide is set as its hex.
 
-`metamorfiles_change_guide { changes: [{ do: "set", key: "colors.primary", value: "{colors.clay}" }, { do: "set", key: "typography.display", value: { fontFamily: "Fraunces", fontSize: "64px", fontWeight: 400, lineHeight: 1.02, letterSpacing: "-0.015em" } }, { do: "set", key: "rounded", value: { lg: "18px", full: "9999px" } }, { do: "section", name: "Overview", text: "Lumen makes calm, specific skincare for a two-minute morning." }] }`
+`metamorfiles_change_guide { changes: [{ do: "set", key: "colors.primary", value: "{colors.<name>}" }, { do: "set", key: "typography.display", value: { fontFamily: "<family>", fontSize: "64px", fontWeight: 400, lineHeight: 1.02, letterSpacing: "-0.015em" } }, { do: "set", key: "rounded", value: { lg: "18px", full: "9999px" } }, { do: "section", name: "Overview", text: "<the section's words>" }] }`
 
 A section is sent whole, without its heading, and takes its place in the file's order; empty text
 removes it. The result is the guide as written, its check and, in a new brand, what it still needs.
@@ -36,10 +36,10 @@ the palette lacks, `typography`, `rounded`, `spacing`, a folder's `title` and `n
 ## Tokens
 
 - **`colors`**, hex, in two layers:
-  - the source's own names for its palette (`paper`, `ink`, `clay`);
-  - the role keys every design.md tool expects: `primary` (the main brand and action color, as in Material 3, shadcn and Stitch), `secondary`, `tertiary`, `background`, `surface`, `outline` and `error`. A role is set as a reference to its brand color (`{colors.ink}`), and Studio writes that color's value.
+  - the source's own names for its palette, as the source writes them;
+  - the role keys every design.md tool expects: `primary` (the main brand and action color, as in Material 3, shadcn and Stitch), `secondary`, `tertiary`, `background`, `surface`, `outline` and `error`. A role is set as a reference to its brand color (`{colors.<name>}`), and Studio writes that color's value.
   - Text colors are `on-<surface>` (Material's naming), never `<surface>-foreground`. In a new brand they are Studio's (above): set the roles alone. A brand brought in sets those its source defines; from shadcn, map by the source's own meaning: `--background` → `background`, `--foreground` → `on-background`, `--card` → `surface`, `--card-foreground` → `on-surface`, `--primary-foreground` → `on-primary`, `--muted-foreground` → `on-muted`, `--border` → `outline`, `--destructive` → `error`.
-  - A dark theme the brand defines (a `.dark` block) becomes a group with the same names: `colors.dark.paper`, `colors.dark.primary`.
+  - A dark theme the brand defines (a `.dark` block) becomes a group with the same names: `colors.dark.<name>`, `colors.dark.primary`.
   - Numeric scales stay scales (`blue-50` … `blue-900`).
 - **`typography`**: the roles the source actually uses (such as `display`, `headline-lg`, `body`, `label`, `code`), in px as the source defines them (1rem is 16px). `lineHeight` unitless or in px, `letterSpacing` in em. Only the spec's properties: fontFamily, fontSize, fontWeight, lineHeight, letterSpacing, fontFeature and fontVariation. Letter case goes in `casing`.
 - **`rounded`** and **`spacing`**: as the source defines them, whole scales. When the source shows only one or two steps, derive the rest around them; when the brand truly has none (square corners everywhere), list the key in `omitted` with a reason. Only colors, typography, spacing, rounded and components can be omitted.
@@ -63,20 +63,20 @@ Never write vmin, vw or any image-frame size in DESIGN.md. Studio adapts the bra
 ```md
 ---
 version: alpha
-name: Lumen Skincare
-description: Calm, specific skincare for a short morning routine.
+name: <name>
+description: <what the brand is, in one line>
 colors:
-  paper: "#f6f1ea"
-  ink: "#1f1a17"
-  clay: "#c9785b"
-  primary: "#c9785b"
-  on-primary: "#1f1a17"
-  background: "#f6f1ea"
-  on-background: "#1f1a17"
+  <colour>: "<hex>"
+  <colour>: "<hex>"
+  <colour>: "<hex>"
+  primary: "<hex>"
+  on-primary: "<hex>"
+  background: "<hex>"
+  on-background: "<hex>"
 typography:
-  display: { fontFamily: Fraunces, fontSize: 64px, fontWeight: 400, lineHeight: 1.02, letterSpacing: -0.015em }
-  body: { fontFamily: Inter, fontSize: 17px, fontWeight: 400, lineHeight: 1.5 }
-  label: { fontFamily: Inter, fontSize: 12px, fontWeight: 600, lineHeight: 1.2, letterSpacing: 0.12em }
+  display: { fontFamily: <family>, fontSize: 64px, fontWeight: 400, lineHeight: 1.02, letterSpacing: -0.015em }
+  body: { fontFamily: <family>, fontSize: 17px, fontWeight: 400, lineHeight: 1.5 }
+  label: { fontFamily: <family>, fontSize: 12px, fontWeight: 600, lineHeight: 1.2, letterSpacing: 0.12em }
 rounded:
   lg: 18px
   full: 9999px
@@ -86,10 +86,10 @@ omitted:
 components:
   button-primary: { backgroundColor: "{colors.primary}", textColor: "{colors.on-primary}", typography: "{typography.label}", rounded: "{rounded.full}" }
 fonts:
-  - { family: Fraunces, file: fonts/Fraunces.woff2, weight: 100 900 }
-  - { family: Inter, file: fonts/Inter.woff2, weight: 100 900 }
+  - { family: <family>, file: fonts/<Family>.woff2, weight: 100 900 }
+  - { family: <family>, file: fonts/<Family>.woff2, weight: 100 900 }
 assets:
-  - { folder: refs, kind: imagery, title: Photographs, anchors: [serum-morning.jpg] }
+  - { folder: refs, kind: imagery, title: Photographs, anchors: [<file>.jpg] }
 logos:
   primary: { file: logos/logo.svg, background: "{colors.background}" }
   mark: { file: logos/mark.svg, background: "{colors.background}", mark: true }

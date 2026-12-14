@@ -76,11 +76,11 @@ is never reviewed.
 | Code theme: shadcn or Tailwind CSS, CSS variables, `tokens.json`, Figma variables | Read the exact values, following `var()` chains to the literal value. |
 | Website | `metamorfiles_look_at_page { collect: true }`: the computed colours of its body, headings, links, buttons and bands, and the fonts it renders, with whether each is on Google Fonts. Its saved logo candidates and icons read with `metamorfiles_extract_brand_values`. |
 | Guidelines PDF | Values as stated. A CMYK or Pantone value without its RGB or hex is asked of the user. |
-| Images, screenshots, logo files | `metamorfiles_extract_brand_values { path: "brand/refs/serum-morning.jpg" }`: exact pixel colors with their coverage, and SVG fill and stroke values. Never pick a color by eye. |
+| Images, screenshots, logo files | `metamorfiles_extract_brand_values { path: "brand/refs/<file>" }`: exact pixel colors with their coverage, and SVG fill and stroke values. Never pick a color by eye. |
 | Fonts recognized by eye | "Looks like X". Ask for the files. |
 
 Evidence rules:
-- A value seen once is a value. A literal color in a component (for example `text-[#e9dccb]` on a band) belongs in `components`.
+- A value seen once is a value. A literal color in a component (for example `text-[#<hex>]` on a band) belongs in `components`.
 - Take the whole scale a source defines, not only the steps it happens to use. A radius scale with a step missing is a hole a template will fill badly.
 - What the source leaves open, derive in proportion to what it shows. What the source contradicts, don't.
 - When sources disagree, the brand's own files win over the website, and the website over screenshots.
@@ -102,14 +102,14 @@ When the source is thin — a photograph, a screenshot, a one-page brief, a site
 
 - The kit's logo files are the official files, copied unchanged: never recolor, redraw, retype, stretch or crop one, add effects, or place it on a background it isn't made for. A logo its owner asks to have drawn again is a route of the `logo` skill.
 - A colour an official file paints is the brand's, even when another file has a near one (a favicon's off-white beside the logo's): name it in `colors`, and never recolour a file to match another.
-- **Variants the brand defines are official.** For example, a logo component drawn with CSS variables (`fill="var(--clay)"`, `currentColor`) has one version per theme: call `metamorfiles_make_logo_variant { file: "brand/sources/yours/logo.tsx", output: "brand/logos/logo-dark.svg", colors: { "var(--ink)": "#f6f1ea" }, background: "#1f1a17" }` with that theme's exact values, one file per theme.
+- **Variants the brand defines are official.** For example, a logo component drawn with CSS variables (`fill="var(--<name>)"`, `currentColor`) has one version per theme: call `metamorfiles_make_logo_variant { file: "brand/sources/yours/logo.tsx", output: "brand/logos/logo-dark.svg", colors: { "var(--<name>)": "<its hex in that theme>" }, background: "<that theme's background hex>" }` with that theme's exact values, one file per theme.
 - **Generated logo files are made only on the user's yes, each one.** Offer only what's missing, with `metamorfiles_ask_user`:
   - one-color black and white versions (map `"*"` to the color, and paper-colored inner shapes to `"knockout"`);
   - a dark or light version from the brand's palette.
 
   On a yes, make it with `metamorfiles_make_logo_variant`, check that its colors meeting the background reach 3:1, and show it. Palette tokens the brand leaves open, a dark theme included, are not files: derive them ("Complete the kit").
 - When no file suits a background and the user declines a variant, the official logo sits on a plate of its own background color.
-- A logo the brand has only as a picture (a PNG or JPEG) stays as it is: the kit gives it no print file. Offer once to trace it into a vector for print, with `metamorfiles_ask_user`; on a yes, `metamorfiles_import_image { path: "brand/sources/yours/logo.png", name: "logo", folder: "brand/logos", trace: { colors: ["#1f1a17"] } }` with the logo's exact colours, show the result beside the original.
+- A logo the brand has only as a picture (a PNG or JPEG) stays as it is: the kit gives it no print file. Offer once to trace it into a vector for print, with `metamorfiles_ask_user`; on a yes, `metamorfiles_import_image { path: "brand/sources/yours/logo.png", name: "logo", folder: "brand/logos", trace: { colors: ["<each of the logo's hexes>"] } }` with the logo's exact colours, show the result beside the original.
 - A brand with no logo at all gets one designed with the `logo` skill, only when the user asks for it.
 - The clear space is the brand's own rule; when its guidelines give none, propose one as a guide for layouts rather than a rule of the brand, and name it in the handover.
 

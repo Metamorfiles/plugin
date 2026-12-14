@@ -1,7 +1,5 @@
 # The voice chart
 
-The examples below come from Lumen Skincare, Studio's fictional example brand.
-
 `## Voice` in DESIGN.md is a chart, not a paragraph.
 
 ## Shape
@@ -11,23 +9,23 @@ Three concepts, each a real principle of this brand in a word or two.
 ```md
 ## Voice
 
-### Calm
-Unhurried, warm, never urgent.
+### <Concept>
+<Its characteristics.>
 
-Do: "Two minutes in the morning. Then get on with your day."
-Don't: "Hurry, your skin can't wait!"
+Do: "<a line the brand says>"
+Don't: "<the plausible wrong version>"
 
-### Specific
-One benefit, with a number or a time.
+### <Concept>
+<Its characteristics.>
 
-Do: "Brighter skin in two weeks."
-Don't: "Unlock your most radiant glow ever."
+Do: "<a line the brand says>"
+Don't: "<the plausible wrong version>"
 
-### Honest
-Says what the product does, and stops there.
+### <Concept>
+<Its characteristics.>
 
-Do: "Invisible protection with no white cast."
-Don't: "A clinically proven miracle for flawless skin."
+Do: "<a line the brand says>"
+Don't: "<the plausible wrong version>"
 ```
 
 The line under each concept is its characteristics: three adjectives, or one short sentence.
@@ -54,9 +52,9 @@ own colour and layout.
 ```md
 | Context | Tone |
 |---|---|
-| Launch | Plain. Names the product and its one benefit. |
-| Ad | Shorter still. One claim, one price. |
-| Night range | Quieter. Fewer words, softer verbs. |
+| <Context> | <How the words land there.> |
+| <Context> | <How the words land there.> |
+| <Context> | <How the words land there.> |
 ```
 
 ## When a brand has no copy to quote

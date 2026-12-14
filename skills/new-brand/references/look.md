@@ -6,7 +6,7 @@ references and set in the brand's own words.
 ## Palettes
 
 Each direction has a complete palette, not a swatch list:
-- **Colours named from the brand's world** (`paper`, `ink`, `clay`), each named so it reads as a
+- **Colours named from the brand's world**, each named so it reads as a
   colour, since the name travels into the guide and every later piece; the one the brand is known by
   first.
 - **Differ in logic, not in hue.** Each palette's logic comes from its path's source: the place's
@@ -23,26 +23,24 @@ Each direction has a complete palette, not a swatch list:
 ## The option
 
 With its references from `research.md`, a direction is one option. Each file is the path the tool
-returned, as it returned it. One direction for Lumen, from the path "every ingredient listed"; a
-direction proposes its own colours and names, so this one isn't the example kit's palette:
+returned, as it returned it:
 
 ```
 metamorfiles_change_step { step: "direction", changes: [{
-  do: "option", id: "label", title: "The full label", recommended: true,
-  line: "Lumen lists every ingredient, so the brand reads like an honest label, with the amber of its bottles as the one signal.",
+  do: "option", id: "<direction>", title: "<its title>", recommended: true,
+  line: "<the direction and why it fits this brand, for the user>",
   files: [
-    { file: "brand/process/references/label-works/1.jpg", caption: "Label Works · the list itself set as the design" },
-    { file: "brand/process/references/glass-study/2.jpg", caption: "Glass Study · one colour taken from the product's own glass" }
+    { file: "brand/process/references/<project>/<n>.jpg", caption: "<the project> · <what to take from it>" },
+    ...
   ],
   colors: [
-    { name: "Amber", hex: "#b4621b" }, { name: "Tile", hex: "#f4f3ef" },
-    { name: "Ink", hex: "#1b1d1f" }, { name: "Grout", hex: "#c9cac6" }
+    { name: "<colour>", hex: "#rrggbb" }, ...
   ],
   fonts: [
-    { family: "Host Grotesk", role: "everything, in a few sizes: plain, so every line reads as fact" },
-    { family: "Chivo Mono", role: "the ingredient lists and the minutes, set like a label's data" }
+    { family: "<family>", role: "<its job>" },
+    { family: "<family>", role: "<its job>" }
   ],
-  sample: "Two minutes in the morning. Then get on with your day."
+  sample: "<a line from the brief or the brand's voice>"
 }] }
 ```
 

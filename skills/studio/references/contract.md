@@ -26,11 +26,11 @@ A template is one HTML file. It declares formats and variables in a JSON script 
       {
         "formats": ["instagram-post", "instagram-story", "linkedin-link"],
         "variables": [
-          { "id": "headline", "type": "string", "label": "Headline", "default": "Brighter skin in two weeks", "maxLength": 60,
+          { "id": "headline", "type": "string", "label": "Headline", "default": "<the headline>", "maxLength": 60,
             "source": { "kind": "ai", "instruction": "Benefit-led hook, max 6 words" } },
-          { "id": "price", "type": "string", "label": "Price", "default": "$38", "source": { "kind": "table", "column": "price" } },
+          { "id": "price", "type": "string", "label": "Price", "default": "<the price>", "source": { "kind": "table", "column": "price" } },
           { "id": "photo", "type": "image", "label": "Photo", "default": "photo.jpg" },
-          { "id": "accent", "type": "color", "label": "Accent", "default": "#c9785b" },
+          { "id": "accent", "type": "color", "label": "Accent", "default": "<a brand colour's hex>" },
           { "id": "headlineSize", "type": "number", "label": "Headline size", "default": 9, "min": 5, "max": 14, "step": 0.5, "unit": "vmin" },
           { "id": "showPrice", "type": "boolean", "label": "Show price", "default": true },
           { "id": "layout", "type": "enum", "label": "Layout", "default": "split",
@@ -50,8 +50,8 @@ A template is one HTML file. It declares formats and variables in a JSON script 
   </head>
   <body>
     <img class="photo" data-var-src="photo" src="photo.jpg" alt="" />
-    <h1 class="headline" data-var-text="headline">Brighter skin in two weeks</h1>
-    <span class="price" data-var-show="showPrice" data-var-text="price">$38</span>
+    <h1 class="headline" data-var-text="headline">…</h1>
+    <span class="price" data-var-show="showPrice" data-var-text="price">…</span>
     <img class="logo" data-var-anchor="logoPosition" src="../../brand/logos/logo.svg" alt="" />
   </body>
 </html>
@@ -120,7 +120,7 @@ These keep every format working.
 
 ## The checks
 
-Every `metamorfiles_render_preview { item: "templates/launch-post", format: "instagram-story" }` (add `variant` for a page, `values` to try copy) returns design checks measured on the rendered image:
+Every `metamorfiles_render_preview { item: "templates/<id>", format: "instagram-story" }` (add `variant` for a page, `values` to try copy) returns design checks measured on the rendered image:
 - **Errors:** clipped text, text that spills out of its box, text outside the image or the safe margin, fonts that fell back, broken or stretched images, contrast below 3:1 against what's actually behind the text, photo included.
 - **Warnings:** upscaled images, small text below 4.5:1.
 

@@ -39,7 +39,7 @@ the result is the reviewer's to judge.
 
 When a route needs a part the references don't show well (the lettering, a mascot, a mark), start a
 search for it in the background as you begin, with the category and the part:
-`metamorfiles_search_references { query: "skincare lettering", wait: false }`.
+`metamorfiles_search_references { query: "<the category> <the part>", wait: false }`.
 Read it when you reach that route (`metamorfiles_search_references { id }`), and keep the pictures
 that show the part as `references/research.md` of the `new-brand` skill says.
 
@@ -70,8 +70,8 @@ idea: drawn, or set in the face its composition names, chosen for it from the ty
 (`references/wordmark.md`, "A route's face"). A route that shares its idea or its build with another is rewritten now, while it is a line.
 
 Each line goes on its route's option as `composition`, for the reviewer; the user sees the route's
-`line`, written for them. Name each route now with one lowercase word, its option's `id` (`list`,
-`minutes`): every file of the route starts with it (step 6), so the
+`line`, written for them. Name each route now with one lowercase word, its option's `id`: every file
+of the route starts with it (step 6), so the
 board shows each route's work in its own band as it arrives.
 
 In a new brand, put the three on the logo step now, before anything is drawn: each option's `id`,
@@ -127,8 +127,8 @@ the route means to show them. Studio adds, for a logo composed from a drawn part
 mark. The chosen logo's other versions are made after the choice (step 8).
 
 Save every file under `brand/process/logo/`, its name starting with its route's id and a hyphen:
-`folder: "brand/process/logo"` and `name: "shelf-drawn"` for an image, an `output` such as
-`brand/process/logo/minutes-lockup.svg` for the other tools.
+`folder: "brand/process/logo"` and `name: "<route>-drawn"` for an image, an `output` such as
+`brand/process/logo/<route>-lockup.svg` for the other tools.
 
 ### 7. Show them
 

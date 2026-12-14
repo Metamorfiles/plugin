@@ -104,7 +104,8 @@ deliberate, and the lockup stays the same in every file.
 - **Same hand as the letters.** A cut-paper name gets a cut-paper mark; a monoline script gets a
   monoline mark. The hand is the line weight, the edges and the corners; a character keeps its face
   and its drawing beside a heavy face too.
-- **One idea, simple enough to cut out,** and still itself in one colour.
+- **A strong silhouette:** clean, vector-like shapes and balanced negative space, simplicity over
+  detail while the silhouette stays recognisable as what it shows, and still itself in one colour.
 
 ## Colour in the logo
 
