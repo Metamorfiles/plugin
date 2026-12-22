@@ -105,7 +105,7 @@ End the task with `metamorfiles_team_update { task, role: "designer", finished: 
 The summary is a few plain sentences, as a message reads. In a task Studio started it shows in a small thread beside the canvas, where the user already sees the frames; anywhere, every extra line buries the answer. It says:
 - what changed and where, in a sentence or two;
 - in Auto, the option you picked for them, in your own voice, as your choice ("I went with …"), the mode left unnamed since it's Studio's word, not theirs; a fact you didn't have, said as missing;
-- a piece the reviewer looked at twice without passing, as the `review` skill's "After the verdict" says;
+- a piece that stays as it is with a fault the reviewer named, as the `review` skill's "After the verdict" says;
 - one next step the user can take, as an offer, as the `studio` skill's How you talk says. A choice for them is asked with `metamorfiles_ask_user` before you finish.
 
 It covers only the frames and items the task changed.
