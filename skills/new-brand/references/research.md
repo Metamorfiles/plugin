@@ -14,8 +14,18 @@ its category looks like, three paths into it, and the directions their reference
 
 ## The subject, first
 
-Read everything the user gave about the brand itself before any reference: the brief's "Where it is
-today" links, and any site, profile or handle in their words. Open each with
+Read everything the user gave about the brand itself before any reference: their own files, the
+brief's "Where it is today" links, and any site, profile or handle in their words.
+
+**Their files** are in the folder they work in and in `brand/sources/yours`. The folder may hold what
+the brand is for (a game, a site's code, a product's documents), so look through it and open what tells
+you what this is and how it looks: its README and notes, its own words and data, its screens and
+pictures. Files about something else, and private ones (keys, accounts, people's records), stay closed.
+Where a picture shows something real that the brand will show too (a product, a screen, a place, a
+world), bring it in, `metamorfiles_write_file { path: "brand/sources/yours/<name>.png", from: "<absolute path>" }`,
+so the brand's pictures are made from it (`images.md` of the `studio` skill, References).
+
+**Their links:** open each with
 `metamorfiles_look_at_page { url: "<the page>" }` (it spends the daily page budget, as collecting
 references does) or a web fetch.
 - **A person:** what they've made, the words they use about themselves, what they post and how their
@@ -29,12 +39,14 @@ theirs to give. With nothing given, build from their words and the category.
 ## The brief
 
 `brand/process/brief.md` starts with the user's answers: they are theirs, never rewritten. Below
-them Studio writes the team's research, which you send briefly, from the subject's pages, with
+them Studio writes the team's research, which you send briefly, from the subject's files and pages, with
 `metamorfiles_change_step { step: "direction", changes: [{ do: "research", facts, world, category, avoid, keep, touchpoints }] }`:
-- **Facts** (only when the user gave pages): what it makes, for whom, where, at what price, the
+- **Facts** (only when the user gave files or pages): what its own places, products, features and
+  people are called, as it writes them, the main ones with the file they're in: a piece that shows
+  more of them (a menu, a price list, a map) takes the rest from that file; what it makes, for whom, where, at what price, the
   languages it speaks to its customers in, and anything true and specific: hours, process, tools,
   materials, founders, rituals, a word the customers use: three to five phrases from the subject's
-  own pages or reviews, and one odd fact, each with its source and the date you read it ("(their
+  own files, pages or reviews, and one odd fact, each with its source, and for a page the date you read it ("(their
   menu page, 9 Oct)"): prices, hours and offers change. A line that only
   repeats the user's request isn't a fact.
 - **World:** the place, when there is one: its signs, materials, colours and light, and two or three

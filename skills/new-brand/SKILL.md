@@ -24,7 +24,7 @@ Copy it into your notes and tick each step as you go:
 
 ```
 - [ ] Brief: brand/process/brief.md, the user's answers and the research below them
-- [ ] 1. Direction: the brief's research, its three paths recorded, references collected for each, directions written, asked, chosen
+- [ ] 1. Direction: the user's files and links read, the brief's research, its three paths recorded, references collected for each, directions written, asked, chosen
 - [ ] 2. Logo: three routes with the `logo` skill, reviewed, asked, chosen; then its step 8: the mascot when the brand has one (`step: "character"`), reviewed
 - [ ] 3. Imagery: mode, style recorded, four seeds, reviewed, asked, anchors kept
 - [ ] Kit: the library started; the guide finished (its sections by the copywriter) while it's drawn; the library reviewed once it's in
@@ -65,7 +65,9 @@ the brand board.
   in the panel already, so the questions open in front of them.
 - **The user's own app** (a terminal, a desktop app, any chat with Studio's tools). Call
   `metamorfiles_get_project { create: true, name: "<brand>" }`, then ask for the brief as below: the
-  question starts the brand's task.
+  question starts the brand's task. Studio's team can read the folder the project was
+  made in; a file the user gave from anywhere else goes in before the brief,
+  `metamorfiles_write_file { path: "brand/sources/yours/<file>", from: "<absolute path>" }`.
 - **Continuing**, in a new chat, another app, or after Studio restarted. `metamorfiles_get_project`
   says the brand is being made, with its `task` and where each step stands in `creating`. Pass that
   id as `task` to every `metamorfiles_team_update` and `metamorfiles_ask_user`, never start a second

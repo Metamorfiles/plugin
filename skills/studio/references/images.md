@@ -81,6 +81,9 @@ labelled lines, in this order, each holding only its own:
      for their look show no product, since the model copies a product it's shown, its surface too,
      over the sheet. When every picture of the brand shows the product, the sheet goes alone and words
      carry the look: the Style block, or a mockup's Scene;
+   - a real thing the user has a picture of (their product, a screen, a place, a world they made):
+     that picture, from `brand/sources/yours`: "Image 1 is <the thing> as it really is: take how it's
+     built, its parts and its colours from it", the look still the Style block's;
    - a source image: what must stay exactly as it is.
 
    A generated image is a reference only once the user approved it or the reviewer passed it, since
