@@ -111,7 +111,7 @@ logos:
 
 The tokens become CSS variables in `brand/brand.css`:
 - `--brand-<color>`, such as `--brand-on-primary`; grouped colors join with a dash, like `--brand-dark-paper`;
-- `--brand-<role>-font`, `-size`, `-weight`, `-line-height`, `-tracking` and `-case` (from `casing`); `--brand-font` and `--brand-font-display` for the body and display families;
+- `--brand-<role>-font`, `-size`, `-weight`, `-line-height`, `-tracking` and `-case` (from `casing`), plus `-variation` (its width or another axis) and `-features` where the role sets them; `--brand-font` and `--brand-font-display` for the body and display families;
 - `--brand-radius-<name>` and `--brand-space-<name>`;
 - `--brand-<component>-background`, `-text`, `-radius` and `-padding`;
 - Studio's frame values: `--brand-type-base`, `--brand-unit` (one source px), `--brand-safe-margin` and `--brand-gap`.
