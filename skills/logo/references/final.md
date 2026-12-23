@@ -42,3 +42,6 @@ files from them:
 
 Once every cleaner has replied and nothing is owed, the final files wait for the reviewer in the
 `logo` queue (the `review` skill); the mockups carry them, so no mockup starts before they've passed.
+A must fix on a final file is made in what it comes from, the cleaned copy or the one-ink version, and
+Studio makes the file again. When neither holds the fault, it goes on as the `review` skill's "After
+the verdict" says.

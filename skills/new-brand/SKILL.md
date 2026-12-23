@@ -113,14 +113,17 @@ change that line.
   it returns at once: write the panel link and the options in your reply as Studio lettered them,
   the recommended one first with its reason, then wait as the `team` skill says ("Choices that
   belong to the user").
-- **Studio records the choice** in the step's file, however the user made it, and the next step's
-  frame appears. The choice is the option as the user saw it, and the
+- **Studio records an option they pick** in the step's file, wherever they pick it, and the next
+  step's frame appears. The choice is the option as the user saw it, and the
   next step is made from it as it is: it changes only when the user asks for a change in their own
   words. The versions its skill makes from it after the choice (a logo's one-ink versions) join it
   as planned.
-- **An answer in their own words is the answer.** "A is better but not good enough" means rework A
-  and ask again; "the palette of A with the type of B" means write that option and ask again; "C's
-  <part> floats above <what holds it>" means C is fixed before anything else.
+- **An answer in their own words is yours to read.** Studio records nothing from a sentence, since
+  one that names an option may be turning it down. When it chooses, record it before you go on:
+  `metamorfiles_change_step { step: "logo", changes: [{ do: "choose", ids: ["<id>"] }] }` (each seed
+  they keep, on the imagery step; a mascot's file, on the logo step), then make any change they asked
+  of it. When it asks for something else, make that and ask again: "A is better but not good enough"
+  means rework A; "the palette of A with the type of B" means write that option.
 - **From the frame** the answer can also be:
   - "Redo <title>" on a sample image: that seed made again from its own scene, with the references
     `references/imagery.md` ("Seeds, then anchors", step 2) allows, as its new take,
@@ -166,15 +169,15 @@ the `review` skill on each as its pieces are made, and wait for its verdict.
 
 Report the reviewer's turn as the `team` skill says, and fix as the `review` skill's "After the verdict"
 says, as the role that made the piece. Nothing reaches the user with a must fix standing: Studio
-won't ask a step, or hand the brand over, while a piece waits. The brief and the directions aren't
+won't ask a step, or hand the brand over, while a piece waits. One that won't change goes on as that
+section says, and the user is never asked to settle it. The brief and the directions aren't
 reviewed: they are the user's taste.
 
 ## The steps' files
 
 The brief and every step live in `brand/process/`: `direction.md`, `logo.md` and `imagery.md`. Studio
 is a step's only writer: change it with `metamorfiles_change_step { step: "logo", changes: [...] }` and
-read it with `metamorfiles_read_file`. The user's choice and a logo route's earlier versions are
-Studio's.
+read it with `metamorfiles_read_file`. A logo route's earlier versions are Studio's.
 
 Each change is one of:
 - `{ do: "option", id, title, line, composition, recommended, mascot, files, colors, fonts, sample }`:

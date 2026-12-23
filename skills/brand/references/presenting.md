@@ -14,7 +14,8 @@ the `studio` skill; this is the shape of this particular message.
    values. What you supplied where the brand's sources were silent (a theme, a scale, a stand-in
    face, a clear space, a proposed name) is said here, its one place, and so is a fact only they
    know that the kit stood in for (the language its words are in, what the product is made of),
-   said as what the kit does now. The kit is finished: a choice that was theirs was asked with
+   said as what the kit does now, and so is a piece that stayed as it is after the review, with why.
+   The kit is finished: a choice that was theirs was asked with
    `metamorfiles_ask_user` while you worked, so each of these reads as done, never as waiting on
    them. End with one line telling them a sentence is enough to change any of it.
 4. **What they can do next,** as a stated offer: the kit downloads from the brand board (or `metamorfiles_export_kit {}` writes it into `kit/`), with the logos for print and screens, the

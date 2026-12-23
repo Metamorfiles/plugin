@@ -38,7 +38,14 @@ A piece changes only for a **must fix** or the user's word, in the piece itself:
 - a new brand's step with `metamorfiles_change_step`;
 - an image or drawing as `references/images.md` of the `studio` skill says ("Edit or redraw").
 
-Then it is looked at again: only what changed waits, and a piece sent back that hasn't changed isn't looked at again. A piece looked at twice without passing, or one whose fix its maker can't make, goes to the user as it is, the reviewer or the maker naming what the reviewer still sees, as the reviewer's view: a step is asked with `cannot`, one plain line on what couldn't be made; a page or template names it in the summary.
+Then it is looked at again: only what changed waits, and a piece sent back that hasn't changed isn't looked at again.
+
+A piece goes on as it is when it was looked at twice without passing, when nobody on the team can make its fix, or when the user wants it as it is. Say so in one plain line, what stays and why, as the reviewer's view where the reviewer still sees a fault:
+
+- a piece of the step being asked: `cannot` on that question;
+- any other piece sent back and left as it was: `metamorfiles_team_update { task, role: "designer", status: "working", cannot: [{ piece: "<its id in the queue>", why: "<what stays, and why>" }] }`, and it holds the mockups and the handover no more. The closing summary names it too.
+
+A fix the team can make is made first: this is for the ones it can't, or the user doesn't want.
 
 Studio shows the reviewer's suggestions to the user in its words, on the review in the task's thread: that is their one place, and whatever you say of a piece, in the thread or in your own reply, is the piece as it is. They reach you with the user's own words when the user answers one. With no task, your reply gives them as the reviewer wrote them.
 
