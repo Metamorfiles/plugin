@@ -18,8 +18,9 @@ the `studio` skill; this is the shape of this particular message.
    The kit is finished: a choice that was theirs was asked with
    `metamorfiles_ask_user` while you worked, so each of these reads as done, never as waiting on
    them. End with one line telling them a sentence is enough to change any of it.
-4. **What they can do next,** as a stated offer: the kit downloads from the brand board (or `metamorfiles_export_kit {}` writes it into `kit/`), with the logos for print and screens, the
-   website's fonts and colours, the guidelines and the brand's words; and the team can make anything
+4. **What they can do next,** as a stated offer: the kit downloads from the brand board (or `metamorfiles_export_kit {}` writes it into `kit/`), with the logos for print and screens,
+   the mascot's drawings and character sheet when the brand has one, the website's fonts and colours,
+   the guidelines and the brand's words; and the team can make anything
    with the brand, first the pieces the brief's "What they asked for" names, else posts, a business
    card, covers, a flyer. Studio shows the same offer at the top of the panel, so
    nothing waits for an answer.
